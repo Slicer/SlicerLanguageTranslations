@@ -31,62 +31,62 @@
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="109"/>
         <source>Outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>المخرجات</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="115"/>
         <source>Segmentation:</source>
-        <translation type="unfinished"></translation>
+        <translation>التجزئة:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="122"/>
         <source>This will store the segmentation result.</source>
-        <translation type="unfinished"></translation>
+        <translation>سيؤدي هذا إلى تخزين نتيجة التجزئة.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="148"/>
         <source>Create new segmentation on Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>إنشاء تجزئة جديدة على تطبيق</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="164"/>
         <source>Start segmentation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ابدأ عملية التجزئة.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="167"/>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>تطبيق</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="177"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>متقدم</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="186"/>
         <source>Use standard segment names:</source>
-        <translation type="unfinished"></translation>
+        <translation>استخدم أسماء المقاطع القياسية:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="193"/>
         <source>If enabled (default) then segment names are obtained from Slicer standard terminology files. If disabled then TotalSegmentator identifiers are used as segment names.</source>
-        <translation type="unfinished"></translation>
+        <translation>في حالة التفعيل (الإعداد الافتراضي)، يتم الحصول على أسماء المقاطع من ملفات المصطلحات القياسية لبرنامج Slicer. أما في حالة التعطيل، فيتم استخدام معرّفات TotalSegmentator كأسماء للمقاطع.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="206"/>
         <source>Force to use CPU: </source>
-        <translation type="unfinished"></translation>
+        <translation>إجبار وحدة المعالجة المركزية (CPU) على العمل: </translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="213"/>
         <source>Use CPU, even if GPU is available. Useful if the GPU does not have enough memory.</source>
-        <translation type="unfinished"></translation>
+        <translation>استخدم وحدة المعالجة المركزية (CPU)، حتى في حالة توفر وحدة معالجة الرسومات (GPU). وهذا مفيد إذا كانت ذاكرة وحدة معالجة الرسومات (GPU) غير كافية.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="223"/>
         <source>Robust cropping:</source>
-        <translation type="unfinished"></translation>
+        <translation>القصّ المتين:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="230"/>
