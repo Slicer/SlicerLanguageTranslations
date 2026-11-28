@@ -101,7 +101,7 @@ Closing the application will cancel all current computations.</source>
     <message>
         <location filename="Libs/Widgets/ctkCheckableComboBox.cpp" line="392"/>
         <source>None</source>
-        <translation>Нету</translation>
+        <translation>Нет</translation>
     </message>
 </context>
 <context>
