@@ -91,107 +91,107 @@
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="230"/>
         <source>Use 3mm model for cropping instead of default 6mm. More robust but slightly slower.</source>
-        <translation type="unfinished">استخدم النموذج 3 مم للتقسيم بدلاً من النموذج الافتراضي 6 مم. فهو أكثر موثوقية ولكنه أبطأ قليلاً.</translation>
+        <translation>استخدم نموذج 3 ملم للاقتصاص بدلاً من 6 ملم الافتراضي. إنه أقوى ولكنه أبطأ قليلاً.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="240"/>
         <source>Remove small blobs:</source>
-        <translation type="unfinished">إزالة النقاط الصغيرة:</translation>
+        <translation>إزالة البقع الصغيرة:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="247"/>
         <source>Remove small disconnected regions (less than 0.2 ml) from final segmentations.</source>
-        <translation type="unfinished">إزالة المناطق الصغيرة المنفصلة (أقل من 0.2 مل) من عمليات التجزئة النهائية.</translation>
+        <translation>إزالة المناطق الصغيرة المنفصلة (أقل من 0.2 مل) من عمليات التجزئة النهائية.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="257"/>
         <source>Higher-order resampling:</source>
-        <translation type="unfinished">إعادة التعيين من الدرجة العليا:</translation>
+        <translation>إعادة أخذ العينات من الرتب العليا:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="264"/>
         <source>Use higher order resampling for segmentations. Smoother results but more runtime and memory.</source>
-        <translation type="unfinished">استخدم إعادة التعيين من الدرجة الأعلى في عمليات التجزئة. ستحصل على نتائج أكثر سلاسة، لكن ذلك يتطلب وقت تشغيل أطول واستهلاكًا أكبر للذاكرة.</translation>
+        <translation>استخدم إعادة أخذ العينات من الدرجة الأعلى في عمليات التجزئة. ستحصل على نتائج أكثر سلاسة، لكن ذلك يتطلب وقت تشغيل أطول واستهلاكًا أكبر للذاكرة.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="274"/>
         <source>TotalSegmentator Python package:</source>
-        <translation type="unfinished">حزمة «TotalSegmentator» بلغة بايثون:</translation>
+        <translation>حزمة TotalSegmentator بلغة بايثون:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="281"/>
         <source>Force upgrade of TotalSegmentator Python package to the version required by this module.</source>
-        <translation type="unfinished">إجراء ترقية إجبارية لحزمة TotalSegmentator بلغة بايثون إلى الإصدار الذي تتطلبه هذه الوحدة النمطية.</translation>
+        <translation>الترقية الإجبارية لحزمة بايثون TotalSegmentator إلى الإصدار المطلوب بواسطة هذه الوحدة.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="284"/>
         <source>Force reinstall</source>
-        <translation type="unfinished">إعادة التثبيت قسريًّا</translation>
+        <translation>إعادة التثبيت قسريًّا</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="291"/>
         <source>TotalSegmentator license: </source>
-        <translation type="unfinished">ترخيص TotalSegmentator: </translation>
+        <translation>ترخيص TotalSegmentator: </translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="308"/>
         <source>Get metadata information for the TotalSegmentator package currently installed</source>
-        <translation type="unfinished">الحصول على معلومات البيانات الوصفية الخاصة بحزمة TotalSegmentator المثبتة حاليًا</translation>
+        <translation>الحصول على معلومات البيانات الوصفية الخاصة بحزمة TotalSegmentator المثبتة حاليًا</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="311"/>
         <source>Get TotalSegmentator package information</source>
-        <translation type="unfinished">الحصول على معلومات حول حزمة TotalSegmentator</translation>
+        <translation>الحصول على معلومات حول حزمة TotalSegmentator</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="298"/>
         <source>Set or update TotalSegmentator license key to allow running tasks that require a license. The registration has to be done only once, the license information is stored persistently in the TotalSegmentation configuration.</source>
-        <translation type="unfinished">قم بتعيين مفتاح ترخيص TotalSegmentator أو تحديثه للسماح بتشغيل المهام التي تتطلب ترخيصًا. يجب إجراء التسجيل مرة واحدة فقط، حيث يتم تخزين معلومات الترخيص بشكل دائم في إعدادات TotalSegmentation.</translation>
+        <translation>قم بتعيين مفتاح ترخيص TotalSegmentator أو تحديثه للسماح بتشغيل المهام التي تتطلب ترخيصًا. يجب إجراء التسجيل مرة واحدة فقط، حيث يتم تخزين معلومات الترخيص بشكل دائم في إعدادات TotalSegmentation.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="65"/>
         <source>Speed:</source>
-        <translation type="unfinished">السرعة:</translation>
+        <translation>السرعة:</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="74"/>
         <source>Full resolution output.</source>
-        <translation type="unfinished">إخراج بدقة كاملة.</translation>
+        <translation>إخراج بدقة كاملة.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="77"/>
         <source>Normal</source>
-        <translation type="unfinished">عادي</translation>
+        <translation>عادي</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="84"/>
         <source>Enable fast option to get less accurate results, faster (3mm resolution).</source>
-        <translation type="unfinished">قم بتفعيل الخيار «سريع» للحصول على نتائج أقل دقة، ولكن بشكل أسرع (دقة 3 مم).</translation>
+        <translation>قم بتفعيل الخيار سريع للحصول على نتائج أقل دقة، ولكن بشكل أسرع (دقة 3 مم).</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="87"/>
         <source>Fast</source>
-        <translation type="unfinished">ثابت</translation>
+        <translation>سريع</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="94"/>
         <source>Enable faster option for very low resolution (6mm) but very fast results. Only available for total and total_mr tasks.</source>
-        <translation type="unfinished">تمكين الخيار الأسرع للحصول على دقة منخفضة جدًّا (6 مم) مع نتائج سريعة جدًّا. متاح فقط لمهام «total» و«total_mr».</translation>
+        <translation>قم بتمكين خيار أسرع للحصول على دقة منخفضة جدًا (6 مم) ولكن نتائج سريعة جدًا. متاح فقط لمهام total و total_mr.</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="97"/>
         <source>Faster</source>
-        <translation type="unfinished">أسرع</translation>
+        <translation>أسرع</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/Resources/UI/TotalSegmentator.ui" line="301"/>
         <source>Set license key</source>
-        <translation type="unfinished">تعيين مفتاح الترخيص</translation>
+        <translation>إدخال مفتاح الترخيص</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="26"/>
         <source>Total Segmentator</source>
-        <translation type="unfinished">Total Segmentator</translation>
+        <translation>المُجزِّئ الشامل</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="30"/>
@@ -199,8 +199,8 @@
 3D Slicer extension for fully automatic whole body CT segmentation using &quot;TotalSegmentator&quot; AI model.
 See more information in the &lt;a href=&quot;https://github.com/lassoan/SlicerTotalSegmentator&quot;&gt;extension documentation&lt;/a&gt;.
 </source>
-        <translation type="unfinished">
-ملحق لبرنامج 3D Slicer لتقسيم صور الأشعة المقطعية لكامل الجسم بشكل آلي بالكامل باستخدام نموذج الذكاء الاصطناعي &quot;TotalSegmentator&quot;.
+        <translation>
+ملحق لبرنامج 3D Slicer لتقسيم صور الأشعة المقطعية لكامل الجسم بشكل آلي بالكامل باستخدام نموذج الذكاء الاصطناعي &quot;المُجزِّئ الشامل&quot;.
 يمكن الاطلاع على مزيد من المعلومات في &lt;a href=&quot;https://github.com/lassoan/SlicerTotalSegmentator&quot;&gt;وثائق الملحق&lt;/a&gt;.
 </translation>
     </message>
@@ -214,9 +214,9 @@ Wasserthal J., Meyer M., , Hanns-Christian Breit H.C., Cyriac J., Shan Y., Seger
 TotalSegmentator: robust segmentation of 104 anatomical structures in CT images.
 https://arxiv.org/abs/2208.05868
 </source>
-        <translation type="unfinished">
+        <translation>
 تم تطوير هذا الملف في الأصل بواسطة أندراس لاسو (PerkLab، جامعة كوينز).
-تستخدم الوحدة النمطية &lt;a href=&quot;https://github.com/wasserth/TotalSegmentator&quot;&gt;TotalSegmentator&lt;/a&gt;.
+تستخدم الوحدة النمطية &lt;a href=&quot;https://github.com/wasserth/TotalSegmentator&quot;&gt;المُجزِّئ الشامل&lt;/a&gt;.
 إذا استخدمت وظيفة TotalSegmentator nn-Unet من هذا البرنامج في بحثك، يرجى الإشارة إلى المرجع التالي:
 Wasserthal J., Meyer M., Hanns-Christian Breit H.C., Cyriac J., Shan Y., Segeroth, M.:
 TotalSegmentator: تقسيم قوي لـ 104 هيكلًا تشريحيًا في صور الأشعة المقطعية.
@@ -226,12 +226,12 @@ https://arxiv.org/abs/2208.05868
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="94"/>
         <source>{task_title} [license required]</source>
-        <translation type="unfinished">{task_title} [يلزم الحصول على ترخيص]</translation>
+        <translation>{task_title} [يلزم الحصول على ترخيص]</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="247"/>
         <source>Start segmentation</source>
-        <translation type="unfinished">بدء عملية التجزئة</translation>
+        <translation>بدء عملية التجزئة</translation>
     </message>
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="250"/>
