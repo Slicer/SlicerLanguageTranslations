@@ -486,7 +486,7 @@ Required: {requiredUrl}</source>
     <message>
         <location filename="TotalSegmentator/TotalSegmentator.py" line="27"/>
         <source>Segmentation</source>
-        <translation type="unfinished"></translation>
+        <translation>Segmentering</translation>
     </message>
 </context>
 </TS>
