@@ -6,7 +6,7 @@
     <message>
         <location filename="Modules/CLI/AddScalarVolumes/AddScalarVolumes_tr.h" line="5"/>
         <source>Add Scalar Volumes</source>
-        <translation>Lägg till skalär-volymer</translation>
+        <translation>Lägg till skalärvolymer</translation>
     </message>
     <message>
         <location filename="Modules/CLI/AddScalarVolumes/AddScalarVolumes_tr.h" line="6"/>
@@ -374,7 +374,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="14"/>
         <source>Fraction of voxels of the fixed image that will be used for registration. The number has to be larger than zero and less or equal to one. Higher values increase the computation time but may give more accurate results. You can also limit the sampling focus with ROI masks and ROIAUTO mask generation. The default is 0.002 (use approximately 0.2% of voxels, resulting in 100000 samples in a 512x512x192 volume) to provide a very fast registration in most cases. Typical values range from 0.01 (1%) for low detail images to 0.2 (20%) for high detail images.</source>
-        <translation>Voxelfraktion i den fixerade bilden som används för registrering. Siffran måste vara större än noll och mindre än eller lika med ett. Högre värden ökar beräkningstiden men kan ge mer exakta resultat. Du kan också begränsa samplingsfokus med ROI-masker och ROIAUTO-maskgenerering. Standardvärdet är 0,002 (använd ungefär 0,2% of voxlar, vilket resulterar i 100000 sampel i en 512x512x192-volym) för att ge en mycket snabb registrering i de flesta fall. Typiska värden sträcker sig från 0,01 (1 %) för bilder med låg detaljrikedom till 0,2 (20 %) för bilder med hög detaljrikedom.</translation>
+        <translation>Voxelfraktion i den fixerade bilden som används vid registreringen. Värdet måste vara större än noll och högst ett. Större värden ökar beräkningstiden men kan ge noggrannare resultat. Du kan även begränsa samplingsområdet med ROI-masker och ROIAUTO-maskgenerering. Standardvärdet är 0,002 (cirka 0,2 % av voxlarna, vilket motsvarar 100 000 prover i en volym på 512 × 512 × 192) för snabb registrering i de flesta fall. Vanliga värden sträcker sig från 0,01 (1 %) för bilder med få detaljer till 0,2 (20 %) för bilder med många detaljer.</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="15"/>
@@ -645,7 +645,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="69"/>
         <source>Remove very high and very low intensity voxels from the input volumes. The parameter specifies the half percentage to decide outliers of image intensities. The default value is zero, which means no outlier removal. If the value of 0.005 is given, the 0.005% of both tails will be thrown away, so 0.01% of intensities in total would be ignored in the statistic calculation.</source>
-        <translation>Ta bort voxlar med mycket hög och mycket låg intensitet från indatavolymerna. Parametern anger den halva procentsatsen för att avgöra avvikande bildintensiteter. Standardvärdet är noll, vilket innebär att inga avvikande värden tas bort. Om värdet 0,005 anges kommer båda svansarna på 0,005% of att kastas bort, så att totalt 0,01% of intensiteter ignoreras i den statistiska beräkningen.</translation>
+        <translation>Ta bort voxlar med mycket hög eller låg intensitet från indatavolymerna. Parametern anger den halva procentandel som används för att identifiera avvikande intensiteter. Standardvärdet är noll, vilket innebär att inget tas bort. Om värdet 0,005 anges tas 0,005 % bort från vardera änden av fördelningen, så att totalt 0,01 % av intensiteterna utelämnas från statistikberäkningen.</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="70"/>
@@ -858,7 +858,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="114"/>
         <source>The maximum number of iterations to try before stopping the optimization. When using a lower value (500-1000) then the registration is forced to terminate earlier but there is a higher risk of stopping before an optimal solution is reached.</source>
-        <translation>Det maximala antalet iterationer som ska prövas innan optimeringen stoppas. Om du använder ett lägre värde (500-1000) tvingas registreringen att avslutas tidigare, men det finns en högre risk att den stoppas innan en optimal lösning har uppnåtts.</translation>
+        <translation>Det högsta antalet iterationer som ska provas innan optimeringen stoppas. Ett lägre värde (500–1 000) gör att registreringen avslutas tidigare, men ökar risken att den avbryts innan en optimal lösning har nåtts.</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="115"/>
@@ -2024,7 +2024,7 @@ Tillåter casting till samma typ som indatavolymen.</translation>
     <message>
         <location filename="Modules/CLI/CheckerBoardFilter/CheckerBoardFilter_tr.h" line="10"/>
         <source>The pattern of input 1 and input 2 in the output image. The user can specify the number of checkers in each dimension. A checkerPattern of 2,2,1 means that images will alternate in every other checker in the first two dimensions. The same pattern will be used in the 3rd dimension.</source>
-        <translation>Mönstret för ingång 1 och ingång 2 i utmatningsbilden. Användaren kan ange antalet rutor i varje dimension. Ett checkerPattern på 2,2,1 innebär att bilderna kommer att alternera i varannan checker i de två första dimensionerna. Samma mönster kommer att användas i den 3:e dimensionen.</translation>
+        <translation>Mönstret för indata 1 och indata 2 i utmatningsbilden. Användaren kan ange antalet rutor i varje dimension. Värdet för checkerPattern 2,2,1 innebär att bilderna växlar i varannan ruta i de två första dimensionerna. Samma mönster används i den tredje dimensionen.</translation>
     </message>
     <message>
         <location filename="Modules/CLI/CheckerBoardFilter/CheckerBoardFilter_tr.h" line="11"/>
@@ -2740,7 +2740,7 @@ MCDE uppvisar inte de kantförstärkande egenskaperna hos klassisk anisotropisk 
     <message>
         <location filename="Modules/CLI/CurvatureAnisotropicDiffusion/CurvatureAnisotropicDiffusion_tr.h" line="16"/>
         <source>The time step depends on the dimensionality of the image. In Slicer the images are 3D and the default (.0625) time step will provide a stable solution.</source>
-        <translation>Tidssteget beror på bildens dimensionalitet. I Slicer är bilderna 3D och standardtidssteget (0,0625) ger en stabil lösning.</translation>
+        <translation>Tidssteget beror på bildens dimensionalitet. I Slicer är bilderna 3D, och standardtidssteget (0,0625) ger en stabil lösning.</translation>
     </message>
     <message>
         <location filename="Modules/CLI/CurvatureAnisotropicDiffusion/CurvatureAnisotropicDiffusion_tr.h" line="18"/>
@@ -3997,7 +3997,7 @@ Anisotropiska diffusionsmetoder reducerar brus (eller oönskade detaljer) i bild
     <message>
         <location filename="Modules/CLI/GradientAnisotropicDiffusion/GradientAnisotropicDiffusion_tr.h" line="15"/>
         <source>The time step depends on the dimensionality of the image. In Slicer the images are 3D and the default (.0625) time step will provide a stable solution.</source>
-        <translation>Tidssteget beror på bildens dimensionalitet. I Slicer är bilderna 3D och standardtidssteget (.0625) ger en stabil lösning.</translation>
+        <translation>Tidssteget beror på bildens dimensionalitet. I Slicer är bilderna 3D, och standardtidssteget (0,0625) ger en stabil lösning.</translation>
     </message>
     <message>
         <location filename="Modules/CLI/GradientAnisotropicDiffusion/GradientAnisotropicDiffusion_tr.h" line="16"/>
@@ -5036,7 +5036,7 @@ Filtret förutsätter att både källan och referensen är av samma typ och att 
     <message>
         <location filename="Modules/CLI/ModelMaker/ModelMaker_tr.h" line="43"/>
         <source>Pad the input volume with zero value voxels on all 6 faces in order to ensure the production of closed surfaces. Sets the origin translation and extent translation so that the models still line up with the unpadded input volume.</source>
-        <translation>Fyll indatavolymen med voxlar med nollvärde på alla sex ytor för att säkerställa att slutna ytor skapas. Anger ursprungsförskjutning och utsträckningsförskjutning så att modellerna fortfarande ligger i linje med den outfyllda indatavolymen.</translation>
+        <translation>Fyll indatavolymen med nollvärden på alla sex sidor så att slutna ytor kan skapas. Justera förskjutningen av origo och utbredningen så att modellerna fortfarande hamnar rätt i förhållande till den ofyllda indatavolymen.</translation>
     </message>
     <message>
         <location filename="Modules/CLI/ModelMaker/ModelMaker_tr.h" line="44"/>
@@ -7061,7 +7061,7 @@ a = affin transformering</translation>
     <message>
         <location filename="Modules/CLI/ResampleScalarVolume/ResampleScalarVolume_tr.h" line="13"/>
         <source>Sampling algorithm (linear, nearest neighbor, bspline(cubic)  or windowed sinc). There are several sinc algorithms available as described in the following publication: Erik H. W. Meijering, Wiro J. Niessen, Josien P. W. Pluim, Max A. Viergever: Quantitative Comparison of Sinc-Approximating Kernels for Medical Image Interpolation. MICCAI 1999, pp. 210-217. Each window has a radius of 3;</source>
-        <translation>Samplingsalgoritm (linjär, närmaste granne, bspline(kubisk) eller sinc med fönster). Det finns flera sinc-algoritmer tillgängliga som beskrivs i följande publikation: Erik H. W. Meijering, Wiro J. Niessen, Josien P. W. Pluim, Max A. Viergever: Quantitative Comparison of Sinc-Approximating Kernels for Medical Image Interpolation (Kvantitativ jämförelse av Sinc-approximerande kärnor för interpolering av medicinska bilder). MICCAI 1999, s. 210-217. Varje fönster har en radie på 3;</translation>
+        <translation>Samplingsalgoritm (linjär, närmaste granne, bspline (kubisk) eller fönstrad sinc). Flera sinc-algoritmer beskrivs i följande publikation: Erik H. W. Meijering, Wiro J. Niessen, Josien P. W. Pluim, Max A. Viergever: Quantitative Comparison of Sinc-Approximating Kernels for Medical Image Interpolation (kvantitativ jämförelse av sinc-approximerande kärnor för interpolering av medicinska bilder). MICCAI 1999, s. 210–217. Varje fönster har radien 3;</translation>
     </message>
     <message>
         <location filename="Modules/CLI/ResampleScalarVolume/ResampleScalarVolume_tr.h" line="14"/>
@@ -7363,7 +7363,7 @@ a = affin transformering</translation>
     <message>
         <location filename="Modules/CLI/SimpleRegionGrowingSegmentation/SimpleRegionGrowingSegmentation_tr.h" line="24"/>
         <source>The integer value (0-255) to use for the segmentation results. This will determine the color of the segmentation that will be generated by the Region growing algorithm</source>
-        <translation>Det heltalsvärde (0-255) som ska användas för segmenteringsresultaten. Detta bestämmer färgen på segmenteringen som kommer att genereras av algoritmen för regionförstoring</translation>
+        <translation>Heltalsvärdet (0–255) som används för segmenteringsresultaten. Värdet bestämmer färgen på segmenteringen som regionväxtalgoritmen skapar</translation>
     </message>
     <message>
         <location filename="Modules/CLI/SimpleRegionGrowingSegmentation/SimpleRegionGrowingSegmentation_tr.h" line="25"/>
@@ -7489,7 +7489,7 @@ a = affin transformering</translation>
     <message>
         <location filename="Modules/CLI/ThresholdScalarVolume/ThresholdScalarVolume_tr.h" line="5"/>
         <source>&lt;p&gt;Threshold an image.&lt;/p&gt;&lt;p&gt;Set image values to a user-specified outside value if they are below, above, or between simple threshold values.&lt;/p&gt;&lt;p&gt;ThresholdAbove: The values greater than or equal to the threshold value are set to OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdBelow: The values less than or equal to the threshold value are set to OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdOutside: The values outside the range Lower-Upper are set to OutsideValue.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Tröskelvärde för en bild.&lt;/p&gt;&lt;p&gt;Ställ in bildvärden på ett användarspecificerat externt värde om de ligger under, över eller mellan enkla tröskelvärden.&lt;/p&gt;&lt;p&gt;TröskelvärdeÖver: De värden som är större än eller lika med tröskelvärdet sätts till OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdBelow: De värden som är mindre än eller lika med tröskelvärdet sätts till OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdOutside (Tröskelvärde utanför): De värden som ligger utanför intervallet Lower-Upper sätts till OutsideValue.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Tröskelsätt en bild.&lt;/p&gt;&lt;p&gt;Ange ett värde utanför intervallet som ska tilldelas bildvärden under, över eller mellan angivna tröskelvärden.&lt;/p&gt;&lt;p&gt;ThresholdAbove: värden som är större än eller lika med tröskelvärdet tilldelas OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdBelow: värden som är mindre än eller lika med tröskelvärdet tilldelas OutsideValue.&lt;/p&gt;&lt;p&gt;ThresholdOutside: värden utanför intervallet Lower-Upper tilldelas OutsideValue.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="Modules/CLI/ThresholdScalarVolume/ThresholdScalarVolume_tr.h" line="6"/>
@@ -8199,7 +8199,7 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMLib/DICOMBrowser.py" line="682"/>
         <source>Warning in DICOM plugin {load_type} when examining loadable {name}: {message}</source>
-        <translation>Varning i DICOM plugin {load_type} vid undersökning av laddningsbar {name}: {message}</translation>
+        <translation>Varning i DICOM-insticksmodulen {load_type} vid undersökning av inläsningsbar {name}: {message}</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMLib/DICOMBrowser.py" line="686"/>
@@ -9565,16 +9565,16 @@ use it for commercial purposes.&lt;/p&gt;
 </source>
         <translation>
 &lt;p&gt;Detta arbete finansierades delvis av Cancer Care Ontario
-och Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)&lt;/p&gt;
+och Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO).&lt;/p&gt;
 
-&lt;p&gt;MRHead-, CBCT-MR Head- och CT-MR Brain-datauppsättningar donerades till 3D Slicer-projektet av de personer som syns på bilderna, för att användas utan några begränsningar.&lt;/p&gt;
+&lt;p&gt;Datamängderna MRHead, CBCT-MR Head och CT-MR Brain donerades till 3D Slicer-projektet av personerna
+som syns på bilderna. De får användas utan begränsningar.&lt;/p&gt;
 
-&lt;p&gt;CTLiver-datauppsättningen kommer från &lt;a href=&quot;http://medicaldecathlon.com/&quot;&gt;Medical Decathlon-projektet&lt;/a&gt; (imagesTr/liver_100.nii.gz i Task03_Liver-samlingen)
-med en tillåtande upphovsrättslicens&lt;a href=&quot;https://creativecommons.org/licenses/by-sa/4.0/&quot;&gt;(CC-BY-SA 4.0)&lt;/a&gt;, som gör det möjligt att dela, distribuera och förbättra data.&lt;/p&gt;
+&lt;p&gt;Datamängden CTLiver kommer från &lt;a href=&quot;http://medicaldecathlon.com/&quot;&gt;Medical Decathlon-projektet&lt;/a&gt; (imagesTr/liver_100.nii.gz i samlingen Task03_Liver)
+och har licensen &lt;a href=&quot;https://creativecommons.org/licenses/by-sa/4.0/&quot;&gt;CC-BY-SA 4.0&lt;/a&gt;, som tillåter delning, spridning och bearbetning.&lt;/p&gt;
 
-&lt;p&gt;Datauppsättningen CTA abdomen (Panoramix) kommer från &lt;a href=&quot;https://www.osirix-viewer.com/resources/dicom-image-library/&quot;&gt;Osirix DICOM-bildbibliotek&lt;/a&gt;
-och är exklusivt tillgängligt för forskning och undervisning. Du är inte behörig att vidaredistribuera eller sälja den, eller
-använda den för kommersiella ändamål.&lt;/p&gt;
+&lt;p&gt;Datamängden CTA abdomen (Panoramix) kommer från &lt;a href=&quot;https://www.osirix-viewer.com/resources/dicom-image-library/&quot;&gt;Osirix DICOM-bildbibliotek&lt;/a&gt;. Den får endast användas för forskning och undervisning. Du får inte sprida eller sälja den vidare
+eller använda den i kommersiellt syfte.&lt;/p&gt;
 </translation>
     </message>
     <message>
@@ -10190,12 +10190,12 @@ och Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="368"/>
         <source>Size scaling applied to the watermark image. 100% is original size</source>
-        <translation>Storleksskalning tillämpas på vattenstämpelbilden. 100% is ursprungliga storlek</translation>
+        <translation>Storleksskalning tillämpas på vattenstämpelbilden. 100 % is ursprungliga storlek</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="382"/>
         <source>Opacity of the watermark image. 100% is fully opaque.</source>
-        <translation>Vattenstämpelbildens ogenomskinlighet. 100% i är helt ogenomskinlig.</translation>
+        <translation>Vattenstämpelbildens ogenomskinlighet. 100 % i är helt ogenomskinlig.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="394"/>
@@ -10927,18 +10927,18 @@ om varje åtgärd genom att hålla muspekaren över alternativet och vänta till
 &lt;b&gt;Selected segment:&lt;/b&gt; segment selected in the segment list - above. &lt;b&gt;Modifier segment:&lt;/b&gt; segment chosen in
 segment list in effect options - below.
 &lt;p&gt;</source>
-        <translation>Använd logiska operatorer eller kombinera segment&lt;br&gt;. Tillgängliga operationer:&lt;p&gt;
+        <translation>Använd logiska operatorer eller kombinera segment&lt;br&gt;. Tillgängliga åtgärder:&lt;p&gt;
 &lt;ul style=&quot;margin: 0&quot;&gt;
-&lt;li&gt;&lt;b&gt;Copy:&lt;/b&gt; ersätt det valda segmentet med modifieringssegmentet.
-&lt;li&gt;&lt;b&gt;Add:&lt;/b&gt; lägg till modifieringssegmentet till det aktuella segmentet.
-&lt;li&gt;&lt;b&gt;Subtrahera: sub&lt;/b&gt; trahera regionen i det modifierande segmentet från det valda segmentet.
-&lt;li&gt;&lt;b&gt;Intersect:&lt;/b&gt; behåller endast de regioner i det markerade segmentet som är gemensamma med det modifierande segmentet.
-&lt;li&gt;&lt;b&gt;Invert: in&lt;/b&gt; verterar&lt;b&gt;det&lt;/b&gt; valda segmentet.
-&lt;li&gt;&lt;b&gt;Clear:&lt;/b&gt; rensar valt segment.
-&lt;li&gt;&lt;b&gt;Fill:&lt;/b&gt; fyller det valda segmentet helt.
+&lt;li&gt;&lt;b&gt;Kopiera:&lt;/b&gt; ersätt det valda segmentet med modifieringssegmentet.
+&lt;li&gt;&lt;b&gt;Lägg till:&lt;/b&gt; lägg till modifieringssegmentet i det valda segmentet.
+&lt;li&gt;&lt;b&gt;Subtrahera:&lt;/b&gt; ta bort området som modifieringssegmentet täcker från det valda segmentet.
+&lt;li&gt;&lt;b&gt;Skärning:&lt;/b&gt; behåll endast de områden i det valda segmentet som också finns i modifieringssegmentet.
+&lt;li&gt;&lt;b&gt;Invertera:&lt;/b&gt; invertera det valda segmentet.
+&lt;li&gt;&lt;b&gt;Rensa:&lt;/b&gt; töm det valda segmentet.
+&lt;li&gt;&lt;b&gt;Fyll:&lt;/b&gt; fyll det valda segmentet helt.
 &lt;/ul&gt;&lt;p&gt;
-&lt;b&gt;Selected&lt;/b&gt; segment: segment som valts i segmentlistan - ovan. Modifier segment : segment valt i
-segmentlistan i effektalternativen - nedan.
+&lt;b&gt;Valt segment:&lt;/b&gt; segmentet som markerats i segmentlistan ovan. &lt;b&gt;Modifierande segment:&lt;/b&gt; segmentet som valts i effektalternativen
+nedan.
 &lt;p&gt;</translation>
     </message>
     <message>
@@ -11738,7 +11738,7 @@ Med stöd av NA-MIC, NAC, BIRN, NCIGT och Slicer Community. Se https://www.slice
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="222"/>
         <source>Enabled segment statistics plugins:</source>
-        <translation>Aktiverade plugins för segmentstatistik:</translation>
+        <translation>Aktiverade insticksmoduler för segmentstatistik:</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="224"/>
@@ -11759,7 +11759,7 @@ Med stöd av NA-MIC, NAC, BIRN, NCIGT och Slicer Community. Se https://www.slice
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="314"/>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="338"/>
         <source>Edit segment statistics plugin parameters:</source>
-        <translation>Redigera pluginparametrar för segmentstatistik:</translation>
+        <translation>Redigera parametrar för insticksmoduler för segmentstatistik:</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="316"/>
@@ -11774,7 +11774,7 @@ Med stöd av NA-MIC, NAC, BIRN, NCIGT och Slicer Community. Se https://www.slice
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="340"/>
         <source>Edit {pluginName} plugin parameters:</source>
-        <translation>Redigera {pluginName} plugin-parametrar:</translation>
+        <translation>Redigera parametrar för insticksmodulen {pluginName}:</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatistics.py" line="368"/>
@@ -12185,7 +12185,7 @@ Med stöd av NA-MIC, NAC, BIRN, NCIGT och Slicer Community. Se https://www.slice
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatisticsPlugins/SegmentStatisticsPluginBase.py" line="136"/>
         <source>{pluginName} plugin enabled</source>
         <extracomment>name of the statistics plugin (must not be translated) title of the statistics plugin that appears on screen(must be translated) keys for all supported measurements measurements that will be calculated by default</extracomment>
-        <translation>{pluginName} plugin aktiverat</translation>
+        <translation>Insticksmodulen {pluginName} är aktiverad</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/SegmentStatistics/SegmentStatisticsPlugins/SegmentStatisticsPluginBase.py" line="146"/>
@@ -12318,7 +12318,7 @@ och Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)
     <message>
         <location filename="Modules/Scripted/DataProbe/DataProbeLib/Resources/UI/settings.ui" line="180"/>
         <source>Arial</source>
-        <translation>Arial (Arial)</translation>
+        <translation>Arial</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DataProbe/DataProbeLib/Resources/UI/settings.ui" line="203"/>
@@ -14896,7 +14896,7 @@ For formatting of terminology entry name. %1 is region name (e.g., &quot;Kidney&
     <message>
         <location filename="Modules/Loadable/Plots/Widgets/Resources/UI/qMRMLPlotSeriesPropertiesWidget.ui" line="101"/>
         <source>scatter bar</source>
-        <translation>scatter bar</translation>
+        <translation>spridningsstapel</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Plots/Widgets/Resources/UI/qMRMLPlotSeriesPropertiesWidget.ui" line="109"/>
@@ -15197,7 +15197,7 @@ For formatting of terminology entry name. %1 is region name (e.g., &quot;Kidney&
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLScalarsDisplayWidget.ui" line="14"/>
         <source>Scalars Display</source>
-        <translation>Scalars Display</translation>
+        <translation>Skalärvisning</translation>
     </message>
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLScalarsDisplayWidget.ui" line="32"/>
@@ -15283,7 +15283,7 @@ bör du ställa in &quot;backface&quot; och &quot;frontface&quot; till OFF i alt
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLSceneFactoryWidget.ui" line="14"/>
         <source>Scene Factory</source>
-        <translation>Scene Factory</translation>
+        <translation>Scengenerator</translation>
     </message>
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLSceneFactoryWidget.ui" line="20"/>
@@ -17169,7 +17169,7 @@ Vill du gå vidare med att ändra källrepresentationen?</translation>
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLSliceControllerWidget.ui" line="1186"/>
         <source>Toggle between segmentation outline only, outline and fill, and fill only states</source>
-        <translation>Växla mellan lägena endast kontur, kontur och fyllning och endast fyllning för segmentering</translation>
+        <translation>Växla mellan att endast visa segmenteringens konturlinje, att visa kontur och fyllning samt att endast visa fyllningen</translation>
     </message>
     <message>
         <location filename="Libs/MRML/Widgets/Resources/UI/qMRMLSliceControllerWidget.ui" line="1202"/>
@@ -17609,7 +17609,7 @@ Vill du gå vidare med att ändra källrepresentationen?</translation>
     <message>
         <location filename="Modules/Loadable/SubjectHierarchy/Widgets/qMRMLSubjectHierarchyTreeView.cxx" line="394"/>
         <source>Select plugin</source>
-        <translation>Välj plugin</translation>
+        <translation>Välj insticksmodul</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/SubjectHierarchy/Widgets/qMRMLSubjectHierarchyTreeView.cxx" line="1846"/>
@@ -18433,7 +18433,7 @@ Om du väljer Ja för alla visas frågan aldrig igen och alla underordnade objek
     <message>
         <location filename="Modules/Loadable/Transforms/Widgets/Resources/UI/qMRMLTransformDisplayNodeWidget.ui" line="462"/>
         <source>Percentage of displacement used for setting the glyph size. 100% means the glyph size equals the actual displacement. Does not affect coloring and visible range.</source>
-        <translation>Procentandel av förskjutningen som används för att ställa in glyfstorleken. 100% innebär att glyfstorleken är lika med den faktiska förskjutningen. Påverkar inte färgläggning och synligt område.</translation>
+        <translation>Procentandel av förskjutningen som används för att ställa in glyfstorleken. 100 % innebär att glyfstorleken är lika med den faktiska förskjutningen. Påverkar inte färgläggning och synligt område.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Transforms/Widgets/Resources/UI/qMRMLTransformDisplayNodeWidget.ui" line="480"/>
@@ -18545,7 +18545,7 @@ Om du väljer Ja för alla visas frågan aldrig igen och alla underordnade objek
         <location filename="Modules/Loadable/Transforms/Widgets/Resources/UI/qMRMLTransformDisplayNodeWidget.ui" line="919"/>
         <location filename="Modules/Loadable/Transforms/Widgets/Resources/UI/qMRMLTransformDisplayNodeWidget.ui" line="935"/>
         <source>Percentage of displacement applied to the gridpoints. 100% means that the grid is deformed with the actual displacement.</source>
-        <translation>Procentandel av förskjutningen som tillämpas på rutnätspunkterna. 100% innebär att rutnätet deformeras med den faktiska förskjutningen.</translation>
+        <translation>Procentandel av förskjutningen som tillämpas på rutnätspunkterna. 100 % innebär att rutnätet deformeras med den faktiska förskjutningen.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Transforms/Widgets/Resources/UI/qMRMLTransformDisplayNodeWidget.ui" line="977"/>
@@ -20071,7 +20071,7 @@ Den här datorns grafiska kapacitet:
     <message>
         <location filename="Modules/Loadable/Colors/qSlicerColorsModule.cxx" line="159"/>
         <source>The &lt;b&gt;Colors Module&lt;/b&gt; manages color look up tables, stored in Color nodes.&lt;br&gt;These tables translate between a numeric value and a color for displaying of various data types, such as volumes and models.&lt;br&gt;Two lookup table types are available:&lt;br&gt;&lt;ul&gt;&lt;li&gt;Discrete table: List of named colors are specified (example: GenericAnatomyColors). Discrete tables can be used for continuous mapping as well, in this case the colors are used as samples at equal distance within the specified range, and smoothly interpolating between them (example: Grey).&lt;/li&gt;&lt;li&gt;Continuous scale: Color is specified for arbitrarily chosen numerical values and color value can be computed by smoothly interpolating between these values (example: PET-DICOM). No names are specified for colors.&lt;/li&gt;All built-in color tables are read-only. To edit colors, create a copy of the color table by clicking on the &apos;copy&apos; folder icon.&lt;br&gt;</source>
-        <translation>&lt;b&gt;Colors Module&lt;/b&gt; hanterar färguppslagstabeller som lagras i Color-noder.&lt;br&gt;Dessa tabeller översätter mellan ett numeriskt värde och en färg för visning av olika datatyper, t.ex. volymer och modeller.&lt;br&gt;Två typer av uppslagstabeller finns tillgängliga:&lt;br&gt;&lt;ul&gt;&lt;li&gt;Diskret&lt;/li&gt; tabell:&lt;li&gt;En lista med namngivna färger anges (exempel: GenericAnatomyColors). Diskreta tabeller kan även användas för kontinuerlig mappning, i det här fallet används färgerna som prov på lika avstånd inom det angivna intervallet och interpoleras smidigt mellan dem (exempel: Grey).&lt;/li&gt;Kontinuerlig skala: Färgen specificeras för godtyckligt valda numeriska värden och färgvärdet kan beräknas genom jämn interpolering mellan dessa värden (exempel: PET-DICOM). Inga namn anges för färgerna. alla inbyggda färgtabeller är skrivskyddade. Om du vill redigera färger skapar du en kopia av färgtabellen genom att klicka på mappikonen &quot;copy&quot;.&lt;br&gt;</translation>
+        <translation>&lt;b&gt;Färgmodulen&lt;/b&gt; hanterar färguppslagstabeller som lagras i Color-noder.&lt;br&gt;Tabellerna mappar numeriska värden till färger för visning av olika datatyper, till exempel volymer och modeller.&lt;br&gt;Det finns två typer av uppslagstabeller:&lt;br&gt;&lt;ul&gt;&lt;li&gt;Diskreta tabeller: en lista med namngivna färger (till exempel GenericAnatomyColors). De kan även användas för kontinuerlig mappning. Då används färgerna som jämnt fördelade provvärden inom det angivna intervallet och interpoleras mjukt mellan dem (till exempel Grey).&lt;/li&gt;&lt;li&gt;Kontinuerliga skalor: färger anges för valfria numeriska värden och mellanliggande färgvärden beräknas genom mjuk interpolering. Färgerna har inga namn.&lt;/li&gt;Alla inbyggda färgtabeller är skrivskyddade. Om du vill redigera en färgtabell skapar du en kopia genom att klicka på mappikonen ”Kopiera”.&lt;br&gt;</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Colors/qSlicerColorsModule.cxx" line="180"/>
@@ -20259,7 +20259,7 @@ Den här datorns grafiska kapacitet:
     <message>
         <location filename="Base/QTCore/qSlicerCoreIOManager.cxx" line="871"/>
         <source>Unable to create directory &apos;%1&apos;</source>
-        <translation>Det går inte att skapa katalogen &quot;%1</translation>
+        <translation>Det går inte att skapa katalogen ”%1”</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerCoreIOManager.cxx" line="903"/>
@@ -21474,19 +21474,19 @@ Om den inte är markerad kommer den exporterade datauppsättningen att läggas t
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1009"/>
         <source>&apos;slicerRevision&apos; parameter is not specified</source>
         <oldsource>slicerRevision is not specified</oldsource>
-        <translation>parametern &quot;slicerRevision&quot; är inte specificerad</translation>
+        <translation>Parametern ”slicerRevision” är inte angiven</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1013"/>
         <source>&apos;slicerOs&apos; parameter is not specified</source>
         <oldsource>slicerOs is not specified</oldsource>
-        <translation>parametern &quot;slicerOs&quot; är inte specificerad</translation>
+        <translation>Parametern ”slicerOs” är inte angiven</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1017"/>
         <source>&apos;slicerArch&apos; parameter is not specified</source>
         <oldsource>slicerArch is not specified</oldsource>
-        <translation>parametern &apos;slicerArch&apos; är inte specificerad</translation>
+        <translation>Parametern ”slicerArch” är inte angiven</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1023"/>
@@ -21588,7 +21588,7 @@ Om den inte är markerad kommer den exporterade datauppsättningen att läggas t
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1843"/>
         <source>Failed to list extension archive &apos;%1&apos;</source>
-        <translation>Misslyckades med att lista tilläggsarkivet &quot;%1</translation>
+        <translation>Det gick inte att lista tilläggsarkivet ”%1”</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1858"/>
@@ -21639,7 +21639,7 @@ Om den inte är markerad kommer den exporterade datauppsättningen att läggas t
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="2908"/>
         <source>&apos;extensionName&apos; parameter is not specified</source>
-        <translation>parametern &apos;extensionName&apos; är inte specificerad</translation>
+        <translation>Parametern ”extensionName” är inte angiven</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="2040"/>
@@ -21759,7 +21759,7 @@ Om den inte är markerad kommer den exporterade datauppsättningen att läggas t
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerExtensionsManagerWidget.ui" line="14"/>
         <source>Slicer Extensions Manager</source>
-        <translation>Slicer Extensions Manager</translation>
+        <translation>Tilläggshanterare för Slicer</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerExtensionsManagerWidget.ui" line="56"/>
@@ -22293,7 +22293,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="278"/>
         <source>&amp;Toolbars</source>
-        <translation>Ver&amp;ktygsfält</translation>
+        <translation>&amp;Verktygsfält</translation>
     </message>
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="283"/>
@@ -22629,7 +22629,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="648"/>
         <source>Dual 3D</source>
-        <translation>Dual 3D</translation>
+        <translation>Dubbla 3D-vyer</translation>
     </message>
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="660"/>
@@ -22996,7 +22996,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Base/QTApp/qSlicerMainWindow.cxx" line="938"/>
         <source>Slicer Data Bundle Directory (Select Empty Directory)</source>
-        <translation>Slicer Data Bundle Directory (Välj tom katalog)</translation>
+        <translation>Slicer-datapaketkatalog (välj en tom katalog)</translation>
     </message>
     <message>
         <location filename="Base/QTApp/qSlicerMainWindow.cxx" line="967"/>
@@ -23406,7 +23406,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="269"/>
         <source>Set visibility flag to on for all control points in the active markup</source>
-        <translation>Sätt synlighetsflaggan till på för alla kontrollpunkter i den aktiva markeringen</translation>
+        <translation>Visa alla kontrollpunkter i den aktiva markeringen</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="274"/>
@@ -23416,12 +23416,12 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="275"/>
         <source>Set visibility flag to off for all control points in the active markup</source>
-        <translation>Sätt synlighetsflaggan till off för alla kontrollpunkter i den aktiva markeringen</translation>
+        <translation>Dölj alla kontrollpunkter i den aktiva markeringen</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="292"/>
         <source>Set lock flag to on for all control points in the active markup</source>
-        <translation>Sätt låsflaggan till på för alla kontrollpunkter i den aktiva markeringen</translation>
+        <translation>Lås alla kontrollpunkter i den aktiva markeringen</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="297"/>
@@ -23431,7 +23431,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="298"/>
         <source>Set lock flag to off for all control points in the active markup</source>
-        <translation>Sätt låsflaggan till off för alla kontrollpunkter i den aktiva markeringen</translation>
+        <translation>Lås upp alla kontrollpunkter i den aktiva markeringen</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="314"/>
@@ -23474,12 +23474,12 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="441"/>
         <source>Click in this column to select/deselect control points for passing to CLI modules</source>
-        <translation>Klicka i den här kolumnen för att välja/välja bort kontrollpunkter som ska skickas till CLI-moduler</translation>
+        <translation>Klicka i kolumnen för att markera eller avmarkera kontrollpunkter som ska skickas till CLI-moduler</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="447"/>
         <source>Click in this column to lock/unlock control points to prevent them from being moved by mistake</source>
-        <translation>Klicka i denna kolumn för att låsa/låsa upp kontrollpunkter för att förhindra att de flyttas av misstag</translation>
+        <translation>Klicka i kolumnen för att låsa kontrollpunkter så att de inte flyttas av misstag. Klicka igen för att låsa upp dem</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/qSlicerMarkupsModuleWidget.cxx" line="453"/>
@@ -23697,7 +23697,7 @@ Tabellens kolumnnamn: etikett, r, a, s, (eller l, p, s), definierad, vald, synli
     <message>
         <location filename="Modules/Loadable/Markups/Widgets/Resources/UI/qSlicerMarkupsPlaceWidget.ui" line="150"/>
         <source>Clear the position of the last control point placed (the control point will not be deleted).</source>
-        <translation>Rensa positionen för den senast placerade kontrollpunkten (kontrollpunkten raderas inte).</translation>
+        <translation>Rensa positionen för den senast placerade kontrollpunkten (punkten tas inte bort).</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/Widgets/Resources/UI/qSlicerMarkupsPlaceWidget.ui" line="160"/>
@@ -23757,7 +23757,7 @@ Tabellens kolumnnamn: etikett, r, a, s, (eller l, p, s), definierad, vald, synli
     <message>
         <location filename="Modules/Loadable/Markups/Widgets/qSlicerMarkupsPlaceWidget.cxx" line="544"/>
         <source>Unset position of the last control point placed (the control point will not be deleted).</source>
-        <translation>Rensa positionen för den senast placerade kontrollpunkten (kontrollpunkten raderas inte).</translation>
+        <translation>Rensa positionen för den senast placerade kontrollpunkten (punkten tas inte bort).</translation>
     </message>
 </context>
 <context>
@@ -26151,7 +26151,7 @@ Observera: Detta gäller för segmenttabeller i modulerna Segment Editor och Seg
     <message>
         <location filename="Modules/Loadable/Sequences/Resources/UI/qSlicerSequencesModuleWidget.ui" line="323"/>
         <source>Master node:</source>
-        <translation>Master node:</translation>
+        <translation>Huvudnod:</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Sequences/Resources/UI/qSlicerSequencesModuleWidget.ui" line="351"/>
@@ -26747,7 +26747,7 @@ Standard: {documentationbaseurl}/user_guide/modules/{lowercasemodulename}.html</
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsModulesPanel.ui" line="73"/>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsModulesPanel.ui" line="140"/>
         <source>command-line plugins</source>
-        <translation>plugins för kommandoraden</translation>
+        <translation>kommandoradsinsticksmoduler</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsModulesPanel.ui" line="80"/>
@@ -27051,9 +27051,9 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Lägg till en sökväg för stilplugin.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Lägg till en sökväg till en stilinsticksmodul.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När en sökväg för ett stilplugin läggs till blir stilpluginet (och därmed alla dess stilar) tillgängligt i programmet. Den här åtgärden &lt;/span&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;kräver&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; att programmet startas om.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När du lägger till sökvägen blir stilinsticksmodulen och dess stilar tillgängliga i programmet. Åtgärden &lt;/span&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;kräver&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; att programmet startas om.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="64"/>
@@ -27073,9 +27073,9 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Ta bort den aktuella sökvägen till pluginstilen.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Ta bort sökvägen till den valda stilinsticksmodulen.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Om du tar bort en sökväg för ett plugin för stilar blir detta plugin för stilar (och därmed alla dess stilar) otillgängligt nästa gång programmet öppnas. Denna åtgärd &lt;/span&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;kräver&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; att starta om programmet.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När du tar bort sökvägen blir stilinsticksmodulen och dess stilar otillgängliga nästa gång programmet öppnas. Åtgärden &lt;/span&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;kräver&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; att starta om programmet.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="80"/>
@@ -27093,7 +27093,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Visa gränssnittet för att lägga till/ta bort ytterligare stilsökvägar.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Visa gränssnittet för att lägga till eller ta bort fler sökvägar för stilar.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="123"/>
@@ -27111,7 +27111,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Välj applikationens aktuella stil.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Välj programmets aktuella stil.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="141"/>
@@ -27129,7 +27129,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Ställ in om verktygstips (precis som det här) ska visas eller inte när musen förs över widgetar.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Ställ in om verktygstips ska visas när muspekaren hålls över widgetar.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="162"/>
@@ -27147,7 +27147,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Anpassa applikationens teckensnitt och storlek efter dina önskemål.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Anpassa programmets teckensnitt och storlek efter dina önskemål.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="180"/>
@@ -27165,7 +27165,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När funktionen är inaktiverad visas endast ikoner i huvudfönstrets verktygsfält. Annars visas åtgärdens motsvarande text nedanför.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Om funktionen är inaktiverad visas bara ikoner i huvudfönstrets verktygsfält. Annars visas motsvarande åtgärdstext under ikonen.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/Resources/UI/qSlicerSettingsStylesPanel.ui" line="201"/>
@@ -27183,7 +27183,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När denna funktion är aktiverad kommer applikationens storlek och position att sparas till nästa gång applikationen startas.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;När funktionen är aktiverad sparas programmets storlek och position till nästa start.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="Base/QTGUI/qSlicerSettingsStylesPanel.cxx" line="97"/>
@@ -27198,7 +27198,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="Base/QTGUI/qSlicerSettingsStylesPanel.cxx" line="238"/>
         <source>Select a path containing a &quot;styles&quot; plugin directory</source>
-        <translation>Välj en sökväg som innehåller en plugin-katalog för &quot;styles&quot;</translation>
+        <translation>Välj en sökväg som innehåller en insticksmodulkatalog med namnet ”styles”</translation>
     </message>
 </context>
 <context>
@@ -27961,7 +27961,7 @@ Klicka på Cancel om du vill skapa patient-/studiehierarkin manuellt och dra och
     <message>
         <location filename="Modules/Loadable/Models/SubjectHierarchyPlugins/qSlicerSubjectHierarchyModelsPlugin.cxx" line="223"/>
         <source>Color: %1,%2,%3  Opacity: %4%</source>
-        <translation>Färg: %1,%2,%3  Opacitet: %4%</translation>
+        <translation>Färg: %1,%2,%3  Opacitet: %4 %</translation>
     </message>
 </context>
 <context>
@@ -28013,10 +28013,10 @@ Klicka på Cancel om du vill skapa patient-/studiehierarkin manuellt och dra och
 Select plugin to add node named
 &apos;%1&apos;
 (type %2)</source>
-        <translation>Samma konfidensgrad hittades för mer än en ämneshierarkiplugin för att lägga till en ny nod i ämneshierarkin.
+        <translation>Samma konfidensvärde hittades för flera insticksmoduler för objekthierarkin när en ny nod skulle läggas till.
 
-Välj plugin för att lägga till noden med namnet
-&apos;%1&apos;
+Välj den insticksmodul som ska lägga till noden med namnet
+”%1”
 (typ %2)</translation>
     </message>
 </context>
@@ -30630,7 +30630,7 @@ Detta bör endast användas av avancerade användare som förstår konsekvensern
         <location filename="Modules/Loadable/SlicerWelcome/Resources/UI/qSlicerWelcomeModuleWidget.ui" line="59"/>
         <location filename="Modules/Loadable/SlicerWelcome/Resources/UI/qSlicerWelcomeModuleWidget.ui" line="461"/>
         <source>Raise the &quot;Extensions Manager&quot; wizard that allows to find, download and install Slicer extensions.&lt;br&gt;&lt;br&gt;An extension is a delivery package bundling together one or more Slicer modules.&lt;br&gt;&lt;br&gt;After installing an extension, the associated modules will be available in the module selector.</source>
-        <translation>Ta fram guiden &quot;Extensions Manager&quot; som gör det möjligt att hitta, ladda ner och installera Slicer-tillägg.&lt;br&gt;&lt;br&gt;Ett tillägg är ett leveranspaket som buntar ihop en eller flera Slicer-moduler.&lt;br&gt;&lt;br&gt;När du har installerat ett tillägg kommer de tillhörande modulerna att finnas tillgängliga i modulväljaren.</translation>
+        <translation>Öppna guiden ”Tilläggshanterare” där du kan hitta, hämta och installera Slicer-tillägg.&lt;br&gt;&lt;br&gt;Ett tillägg är ett distributionspaket som samlar en eller flera Slicer-moduler.&lt;br&gt;&lt;br&gt;När ett tillägg har installerats blir dess moduler tillgängliga i modulväljaren.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/SlicerWelcome/Resources/UI/qSlicerWelcomeModuleWidget.ui" line="124"/>
@@ -30740,21 +30740,21 @@ Detta bör endast användas av avancerade användare som förstår konsekvensern
 &lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/about.html#acknowledgments&quot;&gt;Acknowledgments&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</oldsource>
         <translation>&lt;p&gt;&lt;b&gt;Dokumentation&lt;/b&gt;&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/&quot;&gt;Dokumentation&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html#quick-start&quot;&gt;Bruksanvisning&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/get_help.html&quot;&gt;Få Hjälp&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/user_interface.html&quot;&gt;Gränssnitt&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/user_interface.html#mouse-keyboard-shortcuts&quot;&gt;Kortkommandon för mus och tangentbord&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html#tutorials&quot;&gt;Handledningar&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html#quick-start&quot;&gt;Snabbstart&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/get_help.html&quot;&gt;Få hjälp&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/user_interface.html&quot;&gt;Användargränssnitt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/user_interface.html#mouse-keyboard-shortcuts&quot;&gt;Musknappar, snabbkommandon och tangentbordsgenvägar&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html#tutorials&quot;&gt;Bläddra bland handledningar&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
 &lt;p&gt;&lt;b&gt;Kontakta oss&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://discourse.slicer.org/&quot;&gt;Forum för Slicer&lt;/a&gt;&lt;/li&gt;
+&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://discourse.slicer.org/&quot;&gt;Besök Slicer-forumet&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://www.linkedin.com/feed/hashtag/?keywords=3dslicer&quot;&gt;Följ oss på LinkedIn&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://discourse.slicer.org/c/support/feature-requests/9&quot;&gt;Förbättringsförslag&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://discourse.slicer.org/c/support/feature-requests/9&quot;&gt;Sök bland funktionsförslag&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/get_help.html#i-want-to-report-a-problem&quot;&gt;Rapportera ett fel&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
 &lt;p&gt;&lt;b&gt;Om 3D Slicer&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Slicer/Slicer/blob/main/License.txt&quot;&gt;Visa licens&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/about.html#how-to-cite&quot;&gt;Citera vid publicering&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://scholar.google.com/scholar?&amp;amp;as_sdt=1%2C22&amp;amp;as_vis=1&amp;amp;q=%28%223D+Slicer%22+OR+%22slicer+org%22+OR+Slicer3D%29+-Slic3r+&amp;amp;btnG=&quot;&gt;Slicer Publications&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/about.html#acknowledgments&quot;&gt;Tackord&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
+&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Slicer/Slicer/blob/main/License.txt&quot;&gt;Visa licensen&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/about.html#how-to-cite&quot;&gt;Så citerar du 3D Slicer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://scholar.google.com/scholar?&amp;amp;as_sdt=1%2C22&amp;amp;as_vis=1&amp;amp;q=%28%223D+Slicer%22+OR+%22slicer+org%22+OR+Slicer3D%29+-Slic3r+&amp;amp;btnG=&quot;&gt;Publikationer om Slicer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://slicer.readthedocs.io/en/latest/user_guide/about.html#acknowledgments&quot;&gt;Tack&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/SlicerWelcome/Resources/UI/qSlicerWelcomeModuleWidget.ui" line="352"/>
