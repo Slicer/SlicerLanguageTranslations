@@ -15,7 +15,7 @@ Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Dra. Sonia Pujol
+        <translation>Dra. Sonia Pujol
 Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</translation>
@@ -73,7 +73,7 @@ During the Validation/Test phase, the model is evaluated on a separate set of da
 
 During Inference, the model is applied to new datasets to perform the specific task it was trained for.</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">Un modelo de IA es un algoritmo de IA que fue entrenado para realizar una tarea específica (p. ej., un modelo de segmentación de tumores cerebrales). 
+        <translation>Un modelo de IA es un algoritmo de IA que fue entrenado para realizar una tarea específica (p. ej., un modelo de segmentación de tumores cerebrales). 
 
 Los pesos de un modelo de IA son números pequeños que determinan cuánta importancia le da el modelo a diferentes características de la imagen. 
 
@@ -87,13 +87,13 @@ Durante la inferencia, el modelo se aplica a nuevos conjuntos de datos para real
         <location filename="text_dict_default.json" line="26"/>
         <source>3D Slicer AI Tutorial</source>
         <extracomment>4_TextBox_0</extracomment>
-        <translation type="finished">Workshop de IA en 3D Slicer</translation>
+        <translation>Workshop de IA en 3D Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="28"/>
         <source>This tutorial focuses on running inference tasks using various pre-trained AI models for automated segmentation of anatomical and pathological structures.</source>
         <extracomment>4_TextBox_1</extracomment>
-        <translation type="finished">Este tutorial se centra en la ejecución de tareas de inferencia utilizando diversos modelos de IA preentrenados para la segmentación automatizada de estructuras anatómicas y patológicas.</translation>
+        <translation>Este tutorial se centra en la ejecución de tareas de inferencia utilizando diversos modelos de IA preentrenados para la segmentación automatizada de estructuras anatómicas y patológicas.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -198,7 +198,7 @@ Seleccione el dataset3_ProstateMRI y haga click en Abrir</translation>
         <location filename="text_dict_default.json" line="48"/>
         <source>Slicer loads the prostate MRI dataset</source>
         <extracomment>11_TextBox_0</extracomment>
-        <translation type="finished">Slicer carga el conjunto de datos de RM de próstata</translation>
+        <translation>Slicer carga el conjunto de datos de RM de próstata</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -206,7 +206,7 @@ Seleccione el dataset3_ProstateMRI y haga click en Abrir</translation>
 
 Select the MONAIAuto3DSeg module</source>
         <extracomment>12_TextBox_0</extracomment>
-        <translation type="finished">Haga clic en Bienvenido a Slicer en el menú de módulos y navegue hasta la categoría Segmentación
+        <translation>Haga clic en Bienvenido a Slicer en el menú de módulos y navegue hasta la categoría Segmentación
 
 Seleccione el módulo MONAI Auto3DSeg</translation>
     </message>
@@ -374,7 +374,7 @@ CT_ThoraxAbdomen</translation>
         <location filename="text_dict_default.json" line="86"/>
         <source>Select the module MONAIAuto3DSeg and enter the model&apos;s name Whole Body Segmentation in the Segmentation model menu</source>
         <extracomment>27_TextBox_0</extracomment>
-        <translation type="finished">Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Whole Body Segmentation en el menú de modelos de segmentación</translation>
+        <translation>Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Whole Body Segmentation en el menú de modelos de segmentación</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="88"/>
@@ -390,7 +390,7 @@ Click on Create new Segmentation on Apply
 
 Click on Apply to start the segmentation</source>
         <extracomment>28_TextBox_0</extracomment>
-        <translation type="finished">Seleccione el volumen de entrada 6: CT_Thorax_Abdomen, 
+        <translation>Seleccione el volumen de entrada 6: CT_Thorax_Abdomen, 
 
 haga clic en Crear nueva segmentación en Aplicar 
 
@@ -400,7 +400,7 @@ y luego haga clic en Aplicar para iniciar la segmentación</translation>
         <location filename="text_dict_default.json" line="92"/>
         <source>Slicer displays the results of the AI-based segmentation using the Whole Body Segmentation TS1-quick</source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="finished">Slicer muestra los resultados de la segmentación basada en IA utilizando el modelo Whole Body Segmentation TS1-quick</translation>
+        <translation>Slicer muestra los resultados de la segmentación basada en IA utilizando el modelo Whole Body Segmentation TS1-quick</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="94"/>
@@ -415,7 +415,7 @@ y luego haga clic en Aplicar para iniciar la segmentación</translation>
 
 The module can run on standard laptop and desktop computers with no GPU.</source>
         <extracomment>30_TextBox_1</extracomment>
-        <translation type="finished">La extensión MONAIAuto3DSeg de 3D Slicer proporciona segmentación rápida basada en IA de estructuras anatómicas y patológicas. 
+        <translation>La extensión MONAIAuto3DSeg de 3D Slicer proporciona segmentación rápida basada en IA de estructuras anatómicas y patológicas. 
 
 
 El módulo puede ejecutarse en laptops y computadoras de escritorio estándar sin GPU.</translation>
