@@ -15,7 +15,7 @@ Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Sonia Pujol, Ph. D
+        <translation>Sonia Pujol, Ph. D
 Brigham and Women&apos;s Hospital ,
 Escola de Medicina de Harvard
 Boston, MA</translation>
