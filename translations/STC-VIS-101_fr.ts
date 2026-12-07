@@ -6,19 +6,19 @@
         <location filename="text_dict_default.json" line="8"/>
         <source>Basics of Data Loading and 3D Visualization in 3D Slicer</source>
         <extracomment>0_TextBox_0</extracomment>
-        <translation type="finished">Notions de base sur le chargement de données et la visualisation 3D dans 3D Slicer</translation>
+        <translation>Notions de base sur le chargement de données et la visualisation 3D dans 3D Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="10"/>
         <source>Author: Sonia Pujol, Ph.D.</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Auteur&#xa0;: Sonia Pujol, Ph.D.</translation>
+        <translation>Auteur&#xa0;: Sonia Pujol, Ph.D.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="12"/>
         <source>24/11/2024</source>
         <extracomment>0_TextBox_2</extracomment>
-        <translation type="finished">24/11/2024</translation>
+        <translation>24/11/2024</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="14"/>
@@ -30,19 +30,19 @@
         <location filename="text_dict_default.json" line="16"/>
         <source>Overall Goal</source>
         <extracomment>1_TextBox_0</extracomment>
-        <translation type="finished">Objectif global</translation>
+        <translation>Objectif global</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="18"/>
         <source>This tutorial is an introduction to the basics of loading and viewing DICOM images and 3D models in 3D Slicer.</source>
         <extracomment>1_TextBox_1</extracomment>
-        <translation type="finished">Ce tutoriel est une introduction aux notions de base du chargement et de l’affichage des images DICOM et des modèles 3D dans 3D Slicer.</translation>
+        <translation>Ce tutoriel est une introduction aux notions de base du chargement et de l’affichage des images DICOM et des modèles 3D dans 3D Slicer.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="20"/>
         <source>Learning Objectives</source>
         <extracomment>2_TextBox_0</extracomment>
-        <translation type="finished">Objectifs d’apprentissage</translation>
+        <translation>Objectifs d’apprentissage</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="22"/>
@@ -54,7 +54,7 @@
 
 • to load and visualize 3D models reconstructed from MRI data</source>
         <extracomment>2_TextBox_1</extracomment>
-        <translation type="finished"> • À la suite de ce tutoriel, vous serez capable&#xa0;:
+        <translation> • À la suite de ce tutoriel, vous serez capable&#xa0;:
 
 • de charger et visualiser des images DICOM dans Slicer
 
@@ -66,7 +66,7 @@
         <location filename="text_dict_default.json" line="24"/>
         <source>Tutorial materials</source>
         <extracomment>3_TextBox_0</extracomment>
-        <translation type="finished">Matériels du tutoriel</translation>
+        <translation>Matériels du tutoriel</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="26"/>
@@ -74,7 +74,7 @@
 
 •  3D VisualizationDataSet.zip</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">• 3D Slicer version 5.10
+        <translation>• 3D Slicer version 5.10
 
 • 3D VisualizationDataSet.zip</translation>
     </message>
@@ -85,7 +85,7 @@
         <extracomment>4_TextBox_0
 ----------
 33_TextBox_0</extracomment>
-        <translation type="finished">Jeu de données du tutoriel</translation>
+        <translation>Jeu de données du tutoriel</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -96,7 +96,7 @@
 
 Unzip the file 3DVisualizationDataset.zip on your computer to access the datasets</source>
         <extracomment>4_TextBox_1</extracomment>
-        <translation type="finished">Le fichier 3DVisualizationDataset.zip contient deux répertoires&#xa0;:
+        <translation>Le fichier 3DVisualizationDataset.zip contient deux répertoires&#xa0;:
 
 - dataset1_Thorax_Abdomen
 - dataset2_Head
@@ -107,7 +107,7 @@ Décompressez le fichier 3DVisualizationDataset.zip sur votre ordinateur pour ac
         <location filename="text_dict_default.json" line="32"/>
         <source>Disclaimer</source>
         <extracomment>5_TextBox_0</extracomment>
-        <translation type="finished">Avertissement</translation>
+        <translation>Avertissement</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="34"/>
@@ -127,7 +127,7 @@ Décompressez le fichier 3DVisualizationDataset.zip sur votre ordinateur pour ac
         <location filename="text_dict_default.json" line="36"/>
         <source>Tutorial Outline</source>
         <extracomment>6_TextBox_0</extracomment>
-        <translation type="finished">Plan du tutoriel</translation>
+        <translation>Plan du tutoriel</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="38"/>
@@ -138,7 +138,7 @@ Décompressez le fichier 3DVisualizationDataset.zip sur votre ordinateur pour ac
 
 • Part 3: Loading and Viewing 3D models</source>
         <extracomment>6_TextBox_1</extracomment>
-        <translation type="finished">• Partie 1&#xa0;: Chargement et visualisation des données DICOM
+        <translation>• Partie 1&#xa0;: Chargement et visualisation des données DICOM
 
 • Partie 2&#xa0;: Rendu volumique
 
@@ -149,7 +149,7 @@ Décompressez le fichier 3DVisualizationDataset.zip sur votre ordinateur pour ac
         <location filename="text_dict_default.json" line="40"/>
         <source>Part 1: DICOM Data Loading</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="finished">Partie 1&#xa0;: Chargement des données DICOM</translation>
+        <translation>Partie 1&#xa0;: Chargement des données DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="42"/>
@@ -158,19 +158,19 @@ Décompressez le fichier 3DVisualizationDataset.zip sur votre ordinateur pour ac
         <extracomment>8_LoadingaDICOMvolume_title
 ----------
 9_LoadingaDICOMvolume_title</extracomment>
-        <translation type="finished">Chargement d’un volume DICOM</translation>
+        <translation>Chargement d’un volume DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="44"/>
         <source>Slicer displays the user interface of the DICOM module</source>
         <extracomment>8_TextBox_0</extracomment>
-        <translation type="finished">Slicer affiche l’interface utilisateur du module DICOM</translation>
+        <translation>Slicer affiche l’interface utilisateur du module DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="46"/>
         <source>The patient1 study contains a CT Thorax Abdomen dataset</source>
         <extracomment>8_TextBox_1</extracomment>
-        <translation type="finished">L’étude patient1 contient un jeu de données CT Thorax Abdomen</translation>
+        <translation>L’étude patient1 contient un jeu de données CT Thorax Abdomen</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -208,7 +208,7 @@ pour charger le jeu de données dans Slicer</translation>
 17_VisualizingDICOMimages_title
 ----------
 18_VisualizingDICOMimages_title</extracomment>
-        <translation type="finished">Visualisation d&apos;images DICOM</translation>
+        <translation>Visualisation d&apos;images DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="54"/>
@@ -216,21 +216,21 @@ pour charger le jeu de données dans Slicer</translation>
 and sagittal images of the CT 
 Thorax Abdomen dataset </source>
         <extracomment>10_TextBox_0</extracomment>
-        <translation type="finished">Slicer affiche les images axiale, coronale et sagittale du jeu de données CT Thorax Abdomen. </translation>
+        <translation>Slicer affiche les images axiale, coronale et sagittale du jeu de données CT Thorax Abdomen. </translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="58"/>
         <source>Left click on DICOM to display 
 the list of modules of Slicer</source>
         <extracomment>11_ArrowText_1</extracomment>
-        <translation type="finished">Cliquez avec le bouton gauche sur DICOM pour afficher la liste des modules de Slicer</translation>
+        <translation>Cliquez avec le bouton gauche sur DICOM pour afficher la liste des modules de Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="60"/>
         <source>Select the module 
 Volumes</source>
         <extracomment>11_ArrowText_2</extracomment>
-        <translation type="finished">Sélectionnez le module Volumes</translation>
+        <translation>Sélectionnez le module Volumes</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="64"/>
@@ -239,7 +239,7 @@ preset to automatically adjust
 the window/level display of the 
 CT dataset</source>
         <extracomment>12_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur le preset CT-abdomen pour ajuster automatiquement la fenêtre et le niveau d’affichage du jeu de données CT</translation>
+        <translation>Cliquez sur le preset CT-abdomen pour ajuster automatiquement la fenêtre et le niveau d’affichage du jeu de données CT</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="68"/>
@@ -258,7 +258,7 @@ Click on the Eye icon to
 display the three anatomical 
 slices in the 3D Viewer</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="finished">Placez le curseur de la souris sur la bande rouge du visionneur rouge pour afficher le menu des coupes.
+        <translation>Placez le curseur de la souris sur la bande rouge du visionneur rouge pour afficher le menu des coupes.
 
 
 Cliquez sur l’icône Liens pour lier les commandes des coupes dans tous les visionneurs de coupes.
@@ -271,7 +271,7 @@ Cliquez sur l’icône Yeux pour afficher les trois coupes anatomiques dans le v
         <source>The three anatomical slices 
 appear in the 3D viewer.</source>
         <extracomment>14_TextBox_0</extracomment>
-        <translation type="finished">Les trois coupes anatomiques apparaissent dans le visionneur 3D.</translation>
+        <translation>Les trois coupes anatomiques apparaissent dans le visionneur 3D.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="76"/>
@@ -279,7 +279,7 @@ appear in the 3D viewer.</source>
 icon, and select the 
 Conventional Widescreen layout</source>
         <extracomment>15_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur l’icône du menu de disposition de Slicer, puis sélectionnez la disposition Conventional Widescreen</translation>
+        <translation>Cliquez sur l’icône du menu de disposition de Slicer, puis sélectionnez la disposition Conventional Widescreen</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="80"/>
@@ -287,21 +287,21 @@ Conventional Widescreen layout</source>
 to Conventional 
 Widescreen layout</source>
         <extracomment>16_TextBox_0</extracomment>
-        <translation type="finished">Slicer passe à la mise en page Conventional Widescreen</translation>
+        <translation>Slicer passe à la mise en page Conventional Widescreen</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="84"/>
         <source>Use the right mouse button in the 
 3D Viewer to zoom in and out</source>
         <extracomment>17_TextBox_0</extracomment>
-        <translation type="finished">Utilisez le bouton droit de la souris dans la Visionneuse 3D pour zoomer avant et arrière</translation>
+        <translation>Utilisez le bouton droit de la souris dans la Visionneuse 3D pour zoomer avant et arrière</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="88"/>
         <source>Use the left mouse button in the 
 3D Viewer to rotate the images</source>
         <extracomment>18_TextBox_0</extracomment>
-        <translation type="finished">Utilisez le bouton gauche de la souris dans le visionneur 3D pour faire pivoter les images</translation>
+        <translation>Utilisez le bouton gauche de la souris dans le visionneur 3D pour faire pivoter les images</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="90"/>
@@ -310,7 +310,7 @@ Widescreen layout</source>
         <extracomment>19_3DViewerController_title
 ----------
 20_3DViewerController_title</extracomment>
-        <translation type="finished">Contrôleur de la Visionneuse 3D</translation>
+        <translation>Contrôleur de la Visionneuse 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="92"/>
@@ -324,7 +324,7 @@ top row of the 3DView
 controller to center the 3D view 
 on the scene</source>
         <extracomment>19_TextBox_1</extracomment>
-        <translation type="finished">Placez le curseur de la souris sur l’icône en forme d’épingle dans la bande bleue de la fenêtre du visionneur 3D pour afficher le contrôleur 3DView
+        <translation>Placez le curseur de la souris sur l’icône en forme d’épingle dans la bande bleue de la fenêtre du visionneur 3D pour afficher le contrôleur 3DView
 
 Cliquez sur la deuxième icône de la première ligne du contrôleur 3DView pour centrer la vue 3D sur la scène</translation>
     </message>
@@ -333,13 +333,13 @@ Cliquez sur la deuxième icône de la première ligne du contrôleur 3DView pour
         <source>Select the Volume Rendering 
 module in the list of modules </source>
         <extracomment>20_ArrowText_1</extracomment>
-        <translation type="finished">Sélectionnez le module Rendu volumique dans la liste des modules. </translation>
+        <translation>Sélectionnez le module Rendu volumique dans la liste des modules. </translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="98"/>
         <source>Part 2: Volume Rendering</source>
         <extracomment>21_TextBox_0</extracomment>
-        <translation type="finished">Partie 2&#xa0;: Rendu volumique</translation>
+        <translation>Partie 2&#xa0;: Rendu volumique</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="100"/>
@@ -372,7 +372,7 @@ module in the list of modules </source>
 30_VolumeRendering_title
 ----------
 31_VolumeRendering_title</extracomment>
-        <translation type="finished">Rendu Volumique</translation>
+        <translation>Rendu Volumique</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="102"/>
@@ -386,7 +386,7 @@ module in Slicer enables
 interactive 3D visualization 
 of DICOM images</source>
         <extracomment>22_TextBox_1</extracomment>
-        <translation type="finished">• Les techniques de rendu volumique permettent la visualisation 3D de jeux de données tridimensionnels
+        <translation>• Les techniques de rendu volumique permettent la visualisation 3D de jeux de données tridimensionnels
 
 • Le module Rendu volumique de Slicer permet la visualisation 3D interactive des images DICOM</translation>
     </message>
@@ -395,7 +395,7 @@ of DICOM images</source>
         <source>Click on Preset in the Display tab 
 and select the preset CT-Cardiac3 </source>
         <extracomment>23_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur Préréglage dans l’onglet Display et sélectionnez le préréglage CT-Cardiac3 </translation>
+        <translation>Cliquez sur Préréglage dans l’onglet Display et sélectionnez le préréglage CT-Cardiac3 </translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="110"/>
@@ -403,7 +403,7 @@ and select the preset CT-Cardiac3 </source>
 Click on the eye icon in the Volume tab to display 
 the volume rendered image in the 3D viewer</source>
         <extracomment>24_TextBox_2</extracomment>
-        <translation type="finished">Sélectionnez VTK GPU Ray Casting Rendering
+        <translation>Sélectionnez VTK GPU Ray Casting Rendering
 Cliquez sur l’icône Eye dans l’onglet Volume pour afficher l’image en rendu volumique dans la visionneuse 3D</translation>
     </message>
     <message>
@@ -422,7 +422,7 @@ display a region of interest
 (ROI) in the 3D viewer and 
 check the option Enable</source>
         <extracomment>26_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur Display ROI pour afficher une région d’intérêt (ROI) dans la visionneuse 3D et cochez l’option Enable</translation>
+        <translation>Cliquez sur Display ROI pour afficher une région d’intérêt (ROI) dans la visionneuse 3D et cochez l’option Enable</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="122"/>
@@ -435,7 +435,7 @@ Position the ROI around the
 left kidney using the color 
 handles</source>
         <extracomment>27_TextBox_0</extracomment>
-        <translation type="finished">Désactivez la visibilité des coupes axiale, sagittale et coronale dans le visionneur 2D
+        <translation>Désactivez la visibilité des coupes axiale, sagittale et coronale dans le visionneur 2D
 
 
 Positionnez le ROI autour du rein gauche en utilisant les poignées de couleur</translation>
@@ -446,7 +446,7 @@ Positionnez le ROI autour du rein gauche en utilisant les poignées de couleur</
 display the volume rendered 
 image</source>
         <extracomment>28_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur l’icône Eye pour afficher l’image en rendu volumique</translation>
+        <translation>Cliquez sur l’icône Eye pour afficher l’image en rendu volumique</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="130"/>
@@ -454,7 +454,7 @@ image</source>
 volume rendered 
 image of the left kidney </source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="finished">Slicer affiche l’image en rendu volumique du rein gauche. </translation>
+        <translation>Slicer affiche l’image en rendu volumique du rein gauche. </translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="134"/>
@@ -462,14 +462,14 @@ image of the left kidney </source>
 a volume rendered image of 
 the right kidney</source>
         <extracomment>30_TextBox_0</extracomment>
-        <translation type="finished">Étendez la ROI pour générer une image en rendu volumique du rein droit</translation>
+        <translation>Étendez la ROI pour générer une image en rendu volumique du rein droit</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="138"/>
         <source>Click on File, then Close Scene
 in the main menu</source>
         <extracomment>31_ArrowText_1</extracomment>
-        <translation type="finished">Cliquez sur Fichier, puis sur Fermez la scène dans le menu principal</translation>
+        <translation>Cliquez sur Fichier, puis sur Fermez la scène dans le menu principal</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="140"/>
@@ -477,7 +477,7 @@ in the main menu</source>
 viewing 3D models
 </source>
         <extracomment>32_TextBox_0</extracomment>
-        <translation type="finished">Partie 3&#xa0;: Chargement et visualisation des modèles 3D
+        <translation>Partie 3&#xa0;: Chargement et visualisation des modèles 3D
 </translation>
     </message>
     <message>
@@ -486,7 +486,7 @@ viewing 3D models
 
 • The scene contains 3D models from the SPL brain atlas developed by the department of Radiology at Brigham and Women’s Hospital, Harvard Medical School (NIH P41 RR013218, NIH R01 MH05074)</source>
         <extracomment>33_TextBox_1</extracomment>
-        <translation type="finished">• Le répertoire dataset2_Head contient la scène Slicer appelée Head_scene.mrb
+        <translation>• Le répertoire dataset2_Head contient la scène Slicer appelée Head_scene.mrb
 
 • La scène contient des modèles 3D issus de l’atlas cérébral SPL développé par le département de radiologie du Brigham and Women’s Hospital, Harvard Medical School (NIH P41 RR013218, NIH R01 MH05074)</translation>
     </message>
@@ -494,7 +494,7 @@ viewing 3D models
         <location filename="text_dict_default.json" line="146"/>
         <source>Slicer Scene</source>
         <extracomment>34_TextBox_0</extracomment>
-        <translation type="finished">Scène Slicer</translation>
+        <translation>Scène Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="148"/>
@@ -506,7 +506,7 @@ Each data set, such as an image volume, surface model, or point set, is represen
 
 All Slicer modules operate on the data stored in a Slicer scene.</source>
         <extracomment>34_TextBox_1</extracomment>
-        <translation type="finished">Slicer stocke toutes les données chargées dans un dépôt appelé scène.
+        <translation>Slicer stocke toutes les données chargées dans un dépôt appelé scène.
 
 
 Chaque jeu de données, comme un volume d’image, un modèle de surface ou un ensemble de points, est représenté par un nœud dans une scène Slicer.
@@ -518,7 +518,7 @@ Tous les modules de Slicer fonctionnent sur les données stockées dans une scè
         <location filename="text_dict_default.json" line="150"/>
         <source>Loading a Scene</source>
         <extracomment>35_LoadingaScene_title</extracomment>
-        <translation type="finished">Chargement d’une scène</translation>
+        <translation>Chargement d’une scène</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="152"/>
@@ -526,7 +526,7 @@ Tous les modules de Slicer fonctionnent sur les données stockées dans une scè
 surface model of the 
 head and 2D MRI slices</source>
         <extracomment>35_TextBox_0</extracomment>
-        <translation type="finished">Slicer affiche un modèle de surface 3D de la tête ainsi que des coupes IRM 2D</translation>
+        <translation>Slicer affiche un modèle de surface 3D de la tête ainsi que des coupes IRM 2D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="154"/>
@@ -544,7 +544,7 @@ head and 2D MRI slices</source>
 39_Viewing3Dmodels_title
 ----------
 40_Viewing3Dmodels_title</extracomment>
-        <translation type="finished">Visualisation des modèles 3D</translation>
+        <translation>Visualisation des modèles 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="156"/>
@@ -554,14 +554,14 @@ slice menu and click on
 the eye icon to display the 
 axial slice in the 3D viewer</source>
         <extracomment>36_ArrowText_0</extracomment>
-        <translation type="finished">Placez le curseur sur l’icône en forme d’épingle pour afficher le menu des coupes, puis cliquez sur l’icône en forme d’œil pour afficher la coupe axiale dans la visionneuse 3D</translation>
+        <translation>Placez le curseur sur l’icône en forme d’épingle pour afficher le menu des coupes, puis cliquez sur l’icône en forme d’œil pour afficher la coupe axiale dans la visionneuse 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="160"/>
         <source>Select the Models module 
 in the list of models</source>
         <extracomment>37_ArrowText_1</extracomment>
-        <translation type="finished">Sélectionnez le module Modèles dans la liste des modèles</translation>
+        <translation>Sélectionnez le module Modèles dans la liste des modèles</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="164"/>
@@ -571,7 +571,7 @@ scene
 
 Select the model Skin.vtk</source>
         <extracomment>38_ArrowText_0</extracomment>
-        <translation type="finished">Réduisez l’opacité du modèle Skin en utilisant le curseur de visibilité</translation>
+        <translation>Réduisez l’opacité du modèle Skin en utilisant le curseur de visibilité</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="168"/>
@@ -579,7 +579,7 @@ Select the model Skin.vtk</source>
 the Skin model using 
 the visibility slider</source>
         <extracomment>39_ArrowText_0</extracomment>
-        <translation type="finished">Slicer affiche la liste des modèles 3D chargés dans la scène.
+        <translation>Slicer affiche la liste des modèles 3D chargés dans la scène.
 
 Sélectionnez le modèle Skin.vtk</translation>
     </message>
@@ -600,7 +600,7 @@ model and click on the
 eye icon to turn off its 
 visibility</source>
         <extracomment>40_ArrowText_1</extracomment>
-        <translation type="finished">Sélectionnez le modèle skull bone et cliquez sur l’icône Eye pour désactiver sa visibilité</translation>
+        <translation>Sélectionnez le modèle skull bone et cliquez sur l’icône Eye pour désactiver sa visibilité</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="176"/>
@@ -608,7 +608,7 @@ visibility</source>
 optic nerve models 
 appear through the skin</source>
         <extracomment>40_TextBox_2</extracomment>
-        <translation type="finished">Les modèles de la matière blanche et du nerf optique apparaissent à travers la peau</translation>
+        <translation>Les modèles de la matière blanche et du nerf optique apparaissent à travers la peau</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="178"/>
@@ -623,7 +623,7 @@ appear through the skin</source>
 43_Interactingwith3Dmodels_title
 ----------
 44_Interactingwith3Dmodels_title</extracomment>
-        <translation type="finished">Interaction avec les modèles 3D</translation>
+        <translation>Interaction avec les modèles 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="180"/>
@@ -631,7 +631,7 @@ appear through the skin</source>
 display the coronal slice 
 in the 3D viewer</source>
         <extracomment>41_ArrowText_0</extracomment>
-        <translation type="finished">Cliquez sur l’icône Eye pour afficher la coupe coronale dans la visionneuse 3D</translation>
+        <translation>Cliquez sur l’icône Eye pour afficher la coupe coronale dans la visionneuse 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="184"/>
@@ -639,7 +639,7 @@ in the 3D viewer</source>
 white matter model and 
 select the option Clipping</source>
         <extracomment>42_ArrowText_2</extracomment>
-        <translation type="finished">Sélectionnez le modèle hemispheric white matter et activez l’option Clipping</translation>
+        <translation>Sélectionnez le modèle hemispheric white matter et activez l’option Clipping</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="188"/>
@@ -647,20 +647,20 @@ select the option Clipping</source>
 posteriorily to display the 
 optic chiasm</source>
         <extracomment>43_TextBox_0</extracomment>
-        <translation type="finished">Déplacez la coupe coronale vers l’arrière pour afficher le chiasma optique</translation>
+        <translation>Déplacez la coupe coronale vers l’arrière pour afficher le chiasma optique</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="192"/>
         <source>Slicer displays a 3D view of 
 the optic chiasm</source>
         <extracomment>44_TextBox_0</extracomment>
-        <translation type="finished">Slicer affiche une vue 3D du chiasma optique</translation>
+        <translation>Slicer affiche une vue 3D du chiasma optique</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="194"/>
         <source>Conclusion</source>
         <extracomment>45_TextBox_0</extracomment>
-        <translation type="finished">Conclusion</translation>
+        <translation>Conclusion</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="196"/>
@@ -671,7 +671,7 @@ the optic chiasm</source>
 
 Contact: spujol@bwh.harvard.edu</source>
         <extracomment>45_TextBox_1</extracomment>
-        <translation type="finished">• 3D Slicer offre des fonctionnalités avancées pour le chargement et la visualisation de données d’imagerie médicale 3D.
+        <translation>• 3D Slicer offre des fonctionnalités avancées pour le chargement et la visualisation de données d’imagerie médicale 3D.
 
 • Le tutoriel montre comment utiliser le rendu volumique et la modélisation de surface 3D pour la visualisation interactive des données CT et IRM.
 
@@ -682,7 +682,7 @@ Contact&#xa0;: spujol@bwh.harvard.edu</translation>
         <location filename="text_dict_default.json" line="198"/>
         <source>Acknowledgements</source>
         <extracomment>46_TextBox_0</extracomment>
-        <translation type="finished">Remerciements</translation>
+        <translation>Remerciements</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="200"/>
