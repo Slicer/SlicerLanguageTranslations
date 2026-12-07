@@ -220,7 +220,7 @@ Seleccione el módulo MONAIAuto3DSeg</translation>
         <location filename="text_dict_default.json" line="54"/>
         <source>Select the model Prostate - Multisequence</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="finished">Seleccione el modelo Próstata – Multisecuencia</translation>
+        <translation>Seleccione el modelo Próstata – Multisecuencia</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="56"/>
@@ -238,7 +238,7 @@ Seleccione el módulo MONAIAuto3DSeg</translation>
         <location filename="text_dict_default.json" line="60"/>
         <source>Slicer starts the inference</source>
         <extracomment>15_TextBox_0</extracomment>
-        <translation type="finished">Slicer inicia la inferencia</translation>
+        <translation>Slicer inicia la inferencia</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="62"/>
