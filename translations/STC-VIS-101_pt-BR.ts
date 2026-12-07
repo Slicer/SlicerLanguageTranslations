@@ -12,19 +12,19 @@
         <location filename="text_dict_default.json" line="10"/>
         <source>Author: Sonia Pujol, Ph.D.</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Autor: Sonia Pujol, Ph.D.</translation>
+        <translation>Autor: Sonia Pujol, Ph.D.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="12"/>
         <source>24/11/2024</source>
         <extracomment>0_TextBox_2</extracomment>
-        <translation type="finished">24/11/2024</translation>
+        <translation>24/11/2024</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="14"/>
         <source>Assistant Professor of Radiology Brigham and Women’s Hospital Harvard Medical School</source>
         <extracomment>0_TextBox_3</extracomment>
-        <translation type="finished">Professora Assistente de Radiologia Brigham e Escola Médica de Harvard do Hospital das Mulheres</translation>
+        <translation>Professora Assistente de Radiologia Brigham e Escola Médica de Harvard do Hospital das Mulheres</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="16"/>
@@ -74,7 +74,7 @@
 
 •  3D VisualizationDataSet.zip</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">-3D Slicer versão 5.10
+        <translation>-3D Slicer versão 5.10
 
 -3D VisualizationDataSet.zip</translation>
     </message>
@@ -149,7 +149,7 @@ Parte 3: Carregando e visualizando modelos 3D</translation>
         <location filename="text_dict_default.json" line="40"/>
         <source>Part 1: DICOM Data Loading</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="finished">Parte 1: Carregamento de Dados DICOM</translation>
+        <translation>Parte 1: Carregamento de Dados DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="42"/>
@@ -737,7 +737,7 @@ quiasma óptico</translation>
         <location filename="text_dict_default.json" line="194"/>
         <source>Conclusion</source>
         <extracomment>45_TextBox_0</extracomment>
-        <translation type="finished">Conclusão</translation>
+        <translation>Conclusão</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="196"/>
