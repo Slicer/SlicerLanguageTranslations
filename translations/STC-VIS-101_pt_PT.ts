@@ -6,43 +6,43 @@
         <location filename="text_dict_default.json" line="8"/>
         <source>Basics of Data Loading and 3D Visualization in 3D Slicer</source>
         <extracomment>0_TextBox_0</extracomment>
-        <translation type="finished">Noções básicas de carregamento de dados e visualização 3D no 3D Slicer</translation>
+        <translation>Noções básicas de carregamento de dados e visualização 3D no 3D Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="10"/>
         <source>Author: Sonia Pujol, Ph.D.</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Autor: Sonia Pujol, Ph.D.</translation>
+        <translation>Autor: Sonia Pujol, Ph.D.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="12"/>
         <source>24/11/2024</source>
         <extracomment>0_TextBox_2</extracomment>
-        <translation type="finished">24/11/2024</translation>
+        <translation>24/11/2024</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="14"/>
         <source>Assistant Professor of Radiology Brigham and Women’s Hospital Harvard Medical School</source>
         <extracomment>0_TextBox_3</extracomment>
-        <translation type="finished">Professora Assistente de Radiologia Brigham e Escola Médica de Harvard do Hospital das Mulheres</translation>
+        <translation>Professora Assistente de Radiologia Brigham e Escola Médica de Harvard do Hospital das Mulheres</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="16"/>
         <source>Overall Goal</source>
         <extracomment>1_TextBox_0</extracomment>
-        <translation type="finished">Objetivo geral</translation>
+        <translation>Objetivo geral</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="18"/>
         <source>This tutorial is an introduction to the basics of loading and viewing DICOM images and 3D models in 3D Slicer.</source>
         <extracomment>1_TextBox_1</extracomment>
-        <translation type="finished">Este tutorial é uma introdução aos conceitos básicos de carregamento e visualização de imagens DICOM e modelos 3D no 3D Slicer.</translation>
+        <translation>Este tutorial é uma introdução aos conceitos básicos de carregamento e visualização de imagens DICOM e modelos 3D no 3D Slicer.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="20"/>
         <source>Learning Objectives</source>
         <extracomment>2_TextBox_0</extracomment>
-        <translation type="finished">Objetivos de aprendizagem</translation>
+        <translation>Objetivos de aprendizagem</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="22"/>
@@ -66,7 +66,7 @@
         <location filename="text_dict_default.json" line="24"/>
         <source>Tutorial materials</source>
         <extracomment>3_TextBox_0</extracomment>
-        <translation type="finished">Materiais do tutorial</translation>
+        <translation>Materiais do tutorial</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="26"/>
@@ -74,7 +74,7 @@
 
 •  3D VisualizationDataSet.zip</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">-3D Slicer versão 5.10
+        <translation>-3D Slicer versão 5.10
 
 -3D VisualizationDataSet.zip</translation>
     </message>
@@ -85,7 +85,7 @@
         <extracomment>4_TextBox_0
 ----------
 33_TextBox_0</extracomment>
-        <translation type="finished">Conjunto de dados do tutorial</translation>
+        <translation>Conjunto de dados do tutorial</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -107,7 +107,7 @@ Descompacte o ficheiro 3DVisualizationDataset.zip no seu computador para aceder 
         <location filename="text_dict_default.json" line="32"/>
         <source>Disclaimer</source>
         <extracomment>5_TextBox_0</extracomment>
-        <translation type="finished">Isenção de responsabilidade</translation>
+        <translation>Isenção de responsabilidade</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="34"/>
@@ -127,7 +127,7 @@ Descompacte o ficheiro 3DVisualizationDataset.zip no seu computador para aceder 
         <location filename="text_dict_default.json" line="36"/>
         <source>Tutorial Outline</source>
         <extracomment>6_TextBox_0</extracomment>
-        <translation type="finished">Resumo do tutorial</translation>
+        <translation>Resumo do tutorial</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="38"/>
@@ -149,7 +149,7 @@ Descompacte o ficheiro 3DVisualizationDataset.zip no seu computador para aceder 
         <location filename="text_dict_default.json" line="40"/>
         <source>Part 1: DICOM Data Loading</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="finished">Parte 1: Carregar Dados DICOM</translation>
+        <translation>Parte 1: Carregar Dados DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="42"/>
@@ -158,7 +158,7 @@ Descompacte o ficheiro 3DVisualizationDataset.zip no seu computador para aceder 
         <extracomment>8_LoadingaDICOMvolume_title
 ----------
 9_LoadingaDICOMvolume_title</extracomment>
-        <translation type="finished">A carregar um volume DICOM</translation>
+        <translation>A carregar um volume DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="44"/>
@@ -170,7 +170,7 @@ Descompacte o ficheiro 3DVisualizationDataset.zip no seu computador para aceder 
         <location filename="text_dict_default.json" line="46"/>
         <source>The patient1 study contains a CT Thorax Abdomen dataset</source>
         <extracomment>8_TextBox_1</extracomment>
-        <translation type="finished">O estudo do utente 1 contém um conjunto de dados de tomografia computadorizada de tórax e abdome</translation>
+        <translation>O estudo do utente 1 contém um conjunto de dados de tomografia computadorizada de tórax e abdome</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -208,7 +208,7 @@ para carregar o conjunto de dados para o Slicer</translation>
 17_VisualizingDICOMimages_title
 ----------
 18_VisualizingDICOMimages_title</extracomment>
-        <translation type="finished">A visualizar imagens DICOM</translation>
+        <translation>A visualizar imagens DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="54"/>
@@ -216,7 +216,7 @@ para carregar o conjunto de dados para o Slicer</translation>
 and sagittal images of the CT 
 Thorax Abdomen dataset </source>
         <extracomment>10_TextBox_0</extracomment>
-        <translation type="finished">Slicer exibe o axial, coronal
+        <translation>Slicer exibe o axial, coronal
 e imagens sagitais da TC
 Conjunto de dados Thorax Abdomen </translation>
     </message>
@@ -233,7 +233,7 @@ a lista de módulos do Slicer</translation>
         <source>Select the module 
 Volumes</source>
         <extracomment>11_ArrowText_2</extracomment>
-        <translation type="finished">Selecione o módulo
+        <translation>Selecione o módulo
 Volumes</translation>
     </message>
     <message>
@@ -304,7 +304,7 @@ Layout de Ecrã Largo Convencional</translation>
 to Conventional 
 Widescreen layout</source>
         <extracomment>16_TextBox_0</extracomment>
-        <translation type="finished">O fatiador alterna o layout
+        <translation>O fatiador alterna o layout
 para Convencional
 Layout de ecrã amplo</translation>
     </message>
@@ -313,7 +313,7 @@ Layout de ecrã amplo</translation>
         <source>Use the right mouse button in the 
 3D Viewer to zoom in and out</source>
         <extracomment>17_TextBox_0</extracomment>
-        <translation type="finished">Use o botão direito do rato no
+        <translation>Use o botão direito do rato no
 Visualizador 3D para aumentar e diminuir o zoom</translation>
     </message>
     <message>
@@ -331,7 +331,7 @@ Visualizador 3D para rodar as imagens</translation>
         <extracomment>19_3DViewerController_title
 ----------
 20_3DViewerController_title</extracomment>
-        <translation type="finished">Controlador de visualização 3D</translation>
+        <translation>Controlador de visualização 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="92"/>
@@ -429,7 +429,7 @@ de imagens DICOM</translation>
         <source>Click on Preset in the Display tab 
 and select the preset CT-Cardiac3 </source>
         <extracomment>23_ArrowText_0</extracomment>
-        <translation type="finished">Clique em Predefinição na guia Exibir
+        <translation>Clique em Predefinição na guia Exibir
 e selecione a predefinição CT-Cardiac3 </translation>
     </message>
     <message>
@@ -461,7 +461,7 @@ display a region of interest
 (ROI) in the 3D viewer and 
 check the option Enable</source>
         <extracomment>26_ArrowText_0</extracomment>
-        <translation type="finished">Clique em Exibir ROI para
+        <translation>Clique em Exibir ROI para
 mostrar uma região de interesse
 (ROI) no visualizador 3D e
 verificar a opção Ativar</translation>
@@ -492,7 +492,7 @@ de cor</translation>
 display the volume rendered 
 image</source>
         <extracomment>28_ArrowText_0</extracomment>
-        <translation type="finished">Clique no ícone do olho para
+        <translation>Clique no ícone do olho para
 exibir o volume renderizado
 imagem</translation>
     </message>
@@ -512,7 +512,7 @@ renderizado do rim esquerdo </translation>
 a volume rendered image of 
 the right kidney</source>
         <extracomment>30_TextBox_0</extracomment>
-        <translation type="finished">Amplie a ROI para gerar
+        <translation>Amplie a ROI para gerar
 uma imagem renderizada em volume do
 rim direito</translation>
     </message>
@@ -548,7 +548,7 @@ visualizar modelos 3D
         <location filename="text_dict_default.json" line="146"/>
         <source>Slicer Scene</source>
         <extracomment>34_TextBox_0</extracomment>
-        <translation type="finished">Cena do Slicer</translation>
+        <translation>Cena do Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="148"/>
@@ -572,7 +572,7 @@ Todos os módulos do Slicer operam sobre os dados armazenados numa cena Slicer.<
         <location filename="text_dict_default.json" line="150"/>
         <source>Loading a Scene</source>
         <extracomment>35_LoadingaScene_title</extracomment>
-        <translation type="finished">A carregar uma cena</translation>
+        <translation>A carregar uma cena</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="152"/>
@@ -580,7 +580,7 @@ Todos os módulos do Slicer operam sobre os dados armazenados numa cena Slicer.<
 surface model of the 
 head and 2D MRI slices</source>
         <extracomment>35_TextBox_0</extracomment>
-        <translation type="finished">O Slicer exibe um modelo de 
+        <translation>O Slicer exibe um modelo de 
 superfície 3D da cabeça e cortes 
 de ressonância magnética 2D</translation>
     </message>
@@ -600,7 +600,7 @@ de ressonância magnética 2D</translation>
 39_Viewing3Dmodels_title
 ----------
 40_Viewing3Dmodels_title</extracomment>
-        <translation type="finished">A visualizar modelos 3D</translation>
+        <translation>A visualizar modelos 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="156"/>
@@ -610,7 +610,7 @@ slice menu and click on
 the eye icon to display the 
 axial slice in the 3D viewer</source>
         <extracomment>36_ArrowText_0</extracomment>
-        <translation type="finished">Posicione o cursor sobre
+        <translation>Posicione o cursor sobre
 o ícone do pino para revelar o
 menu de fatias e clique em
 o ícone do olho para exibir
@@ -693,7 +693,7 @@ aparecem através da pele</translation>
 43_Interactingwith3Dmodels_title
 ----------
 44_Interactingwith3Dmodels_title</extracomment>
-        <translation type="finished">Interagir com modelos 3D</translation>
+        <translation>Interagir com modelos 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="180"/>
@@ -701,7 +701,7 @@ aparecem através da pele</translation>
 display the coronal slice 
 in the 3D viewer</source>
         <extracomment>41_ArrowText_0</extracomment>
-        <translation type="finished">Clique no ícone do olho para
+        <translation>Clique no ícone do olho para
 exibir o corte coronal
 no visualizador 3D</translation>
     </message>
@@ -721,7 +721,7 @@ selecione a opção Recorte</translation>
 posteriorily to display the 
 optic chiasm</source>
         <extracomment>43_TextBox_0</extracomment>
-        <translation type="finished">Mova a fatia coronal
+        <translation>Mova a fatia coronal
 posteriormente para exibir o
 quiasma ótico</translation>
     </message>
@@ -730,14 +730,14 @@ quiasma ótico</translation>
         <source>Slicer displays a 3D view of 
 the optic chiasm</source>
         <extracomment>44_TextBox_0</extracomment>
-        <translation type="finished">O Slicer exibe uma visualização 3D do
+        <translation>O Slicer exibe uma visualização 3D do
 quiasma ótico</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="194"/>
         <source>Conclusion</source>
         <extracomment>45_TextBox_0</extracomment>
-        <translation type="finished">Conclusão</translation>
+        <translation>Conclusão</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="196"/>
@@ -759,7 +759,7 @@ Contact: spujol@bwh.harvard.edu</translation>
         <location filename="text_dict_default.json" line="198"/>
         <source>Acknowledgements</source>
         <extracomment>46_TextBox_0</extracomment>
-        <translation type="finished">Agradecimentos</translation>
+        <translation>Agradecimentos</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="200"/>
