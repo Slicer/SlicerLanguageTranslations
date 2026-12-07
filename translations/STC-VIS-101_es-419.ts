@@ -12,19 +12,19 @@
         <location filename="text_dict_default.json" line="10"/>
         <source>Author: Sonia Pujol, Ph.D.</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Autor: Dra. Sonia Pujol</translation>
+        <translation>Autor: Dra. Sonia Pujol</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="12"/>
         <source>24/11/2024</source>
         <extracomment>0_TextBox_2</extracomment>
-        <translation type="finished">24/11/2024</translation>
+        <translation>24/11/2024</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="14"/>
         <source>Assistant Professor of Radiology Brigham and Women’s Hospital Harvard Medical School</source>
         <extracomment>0_TextBox_3</extracomment>
-        <translation type="finished">Profesor Asistente de Radiología Brigham and Women’s Hospital Harvard Medical School</translation>
+        <translation>Profesor Asistente de Radiología Brigham and Women’s Hospital Harvard Medical School</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="16"/>
@@ -54,7 +54,7 @@
 
 • to load and visualize 3D models reconstructed from MRI data</source>
         <extracomment>2_TextBox_1</extracomment>
-        <translation type="finished"> • Tras seguir este tutorial, podrá:
+        <translation> • Tras seguir este tutorial, podrá:
 
 • cargar y visualizar imágenes DICOM en Slicer
 
@@ -74,7 +74,7 @@
 
 •  3D VisualizationDataSet.zip</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">• 3D Slicer version 5.10
+        <translation>• 3D Slicer version 5.10
 
 •    3D VisualizationDataSet.zip</translation>
     </message>
@@ -96,7 +96,7 @@
 
 Unzip the file 3DVisualizationDataset.zip on your computer to access the datasets</source>
         <extracomment>4_TextBox_1</extracomment>
-        <translation type="finished">El archivo 3DVisualizationDataset.zip contiene dos directorios:
+        <translation>El archivo 3DVisualizationDataset.zip contiene dos directorios:
 
 - dataset1_Thorax_Abdomen 
 - dataset2_Head
@@ -138,7 +138,7 @@ Descomprima el archivo 3DVisualizationDataset.zip en su computadora para acceder
 
 • Part 3: Loading and Viewing 3D models</source>
         <extracomment>6_TextBox_1</extracomment>
-        <translation type="finished">•	Parte 1: Carga y visualización de datos DICOM 
+        <translation>•	Parte 1: Carga y visualización de datos DICOM 
 
 •	 Parte 2: Renderizado volumétrico
 
@@ -149,7 +149,7 @@ Descomprima el archivo 3DVisualizationDataset.zip en su computadora para acceder
         <location filename="text_dict_default.json" line="40"/>
         <source>Part 1: DICOM Data Loading</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="finished">Parte 1: Carga de datos DICOM</translation>
+        <translation>Parte 1: Carga de datos DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="42"/>
@@ -164,7 +164,7 @@ Descomprima el archivo 3DVisualizationDataset.zip en su computadora para acceder
         <location filename="text_dict_default.json" line="44"/>
         <source>Slicer displays the user interface of the DICOM module</source>
         <extracomment>8_TextBox_0</extracomment>
-        <translation type="finished">Slicer muestra la interfaz de usuario del módulo DICOM</translation>
+        <translation>Slicer muestra la interfaz de usuario del módulo DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="46"/>
@@ -177,7 +177,7 @@ Descomprima el archivo 3DVisualizationDataset.zip en su computadora para acceder
         <source>Select patient1 and click on Load 
 to load the dataset in Slicer</source>
         <extracomment>9_ArrowText_1</extracomment>
-        <translation type="finished">Seleccione patient1 y haga clic en Cargar
+        <translation>Seleccione patient1 y haga clic en Cargar
 para cargar el conjunto de datos en Slicer</translation>
     </message>
     <message>
@@ -225,7 +225,7 @@ de tórax y abdomen </translation>
         <source>Left click on DICOM to display 
 the list of modules of Slicer</source>
         <extracomment>11_ArrowText_1</extracomment>
-        <translation type="finished">Haga clic con el botón izquierdo en DICOM para mostrar 
+        <translation>Haga clic con el botón izquierdo en DICOM para mostrar 
 la lista de módulos de Slicer</translation>
     </message>
     <message>
@@ -233,7 +233,7 @@ la lista de módulos de Slicer</translation>
         <source>Select the module 
 Volumes</source>
         <extracomment>11_ArrowText_2</extracomment>
-        <translation type="finished">Seleccione el módulo 
+        <translation>Seleccione el módulo 
 Volúmenes</translation>
     </message>
     <message>
@@ -243,7 +243,7 @@ preset to automatically adjust
 the window/level display of the 
 CT dataset</source>
         <extracomment>12_ArrowText_0</extracomment>
-        <translation type="finished">Haga clic en el preset CT-abdomen 
+        <translation>Haga clic en el preset CT-abdomen 
 para ajustar automáticamente 
 la visualización de ventana/nivel del 
 conjunto de datos de TC</translation>
@@ -265,7 +265,7 @@ Click on the Eye icon to
 display the three anatomical 
 slices in the 3D Viewer</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="finished">Coloque el cursor del mouse 
+        <translation>Coloque el cursor del mouse 
 sobre el visor rojo en el 
 visor rojo para mostrar el 
 menú de cortes. 
@@ -284,7 +284,7 @@ en el visor 3D</translation>
         <source>The three anatomical slices 
 appear in the 3D viewer.</source>
         <extracomment>14_TextBox_0</extracomment>
-        <translation type="finished">Los tres cortes anatómicos
+        <translation>Los tres cortes anatómicos
 aparecen en el visor 3D.</translation>
     </message>
     <message>
@@ -293,7 +293,7 @@ aparecen en el visor 3D.</translation>
 icon, and select the 
 Conventional Widescreen layout</source>
         <extracomment>15_ArrowText_0</extracomment>
-        <translation type="finished">Haga clic en el ícono del menú de diseño 
+        <translation>Haga clic en el ícono del menú de diseño 
 de Slicer y seleccione el diseño 
 de pantalla ancha convencional</translation>
     </message>
@@ -320,7 +320,7 @@ visor 3D para acercar y alejar la imagen</translation>
         <source>Use the left mouse button in the 
 3D Viewer to rotate the images</source>
         <extracomment>18_TextBox_0</extracomment>
-        <translation type="finished">Utilice el botón izquierdo del mouse en el 
+        <translation>Utilice el botón izquierdo del mouse en el 
 visor 3D para rotar las imágenes</translation>
     </message>
     <message>
@@ -344,7 +344,7 @@ top row of the 3DView
 controller to center the 3D view 
 on the scene</source>
         <extracomment>19_TextBox_1</extracomment>
-        <translation type="finished">Coloque el cursor del mouse sobre
+        <translation>Coloque el cursor del mouse sobre
 el ícono de la tachuela en el visor azul 
 de la ventana del visor 3D para mostrar
 el controlador de vista 3D
@@ -359,14 +359,14 @@ en la escena</translation>
         <source>Select the Volume Rendering 
 module in the list of modules </source>
         <extracomment>20_ArrowText_1</extracomment>
-        <translation type="finished">Seleccione el módulo de Renderizado 
+        <translation>Seleccione el módulo de Renderizado 
 Volumétrico en la lista de módulos. </translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="98"/>
         <source>Part 2: Volume Rendering</source>
         <extracomment>21_TextBox_0</extracomment>
-        <translation type="finished">Parte 2: Renderizado volumétrico</translation>
+        <translation>Parte 2: Renderizado volumétrico</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="100"/>
@@ -413,7 +413,7 @@ module in Slicer enables
 interactive 3D visualization 
 of DICOM images</source>
         <extracomment>22_TextBox_1</extracomment>
-        <translation type="finished">• Las técnicas de renderizado 
+        <translation>• Las técnicas de renderizado 
 volumétrico permiten la 
 visualización 3D de conjuntos 
 de datos 3D
@@ -437,7 +437,7 @@ y seleccione el preajuste TC-Cardiac3 </translation>
 Click on the eye icon in the Volume tab to display 
 the volume rendered image in the 3D viewer</source>
         <extracomment>24_TextBox_2</extracomment>
-        <translation type="finished">Seleccione VTK GPU Ray Casting Rendering. 
+        <translation>Seleccione VTK GPU Ray Casting Rendering. 
 Haga clic en el ícono de ojo en la pestaña de volumen para 
 mostrar la imagen renderizada volumétricamente en el visor 3D</translation>
     </message>
@@ -448,7 +448,7 @@ change the transfer
 function and display the
 aorta</source>
         <extracomment>25_ArrowText_0</extracomment>
-        <translation type="finished">Utilice el control deslizante de 
+        <translation>Utilice el control deslizante de 
 desplazamiento para cambiar 
 la función de transferencia y 
 visualizar la aorta</translation>
@@ -476,7 +476,7 @@ Position the ROI around the
 left kidney using the color 
 handles</source>
         <extracomment>27_TextBox_0</extracomment>
-        <translation type="finished">Desactive la visibilidad de los 
+        <translation>Desactive la visibilidad de los 
 cortes axial, sagital y coronal 
 en el visor 2D
 
@@ -491,7 +491,7 @@ manejadores de color</translation>
 display the volume rendered 
 image</source>
         <extracomment>28_ArrowText_0</extracomment>
-        <translation type="finished">Haga clic en el icono del ojo para 
+        <translation>Haga clic en el icono del ojo para 
 mostrar la imagen con el volumen
 renderizado</translation>
     </message>
@@ -501,7 +501,7 @@ renderizado</translation>
 volume rendered 
 image of the left kidney </source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="finished">Slicer muestra la imagen 
+        <translation>Slicer muestra la imagen 
 del volumem renderizada
 del riñón izquierdo </translation>
     </message>
@@ -520,7 +520,7 @@ del riñón derecho</translation>
         <source>Click on File, then Close Scene
 in the main menu</source>
         <extracomment>31_ArrowText_1</extracomment>
-        <translation type="finished">Haga clic en Archivo y luego en Cerrar escena
+        <translation>Haga clic en Archivo y luego en Cerrar escena
  en el menú principal</translation>
     </message>
     <message>
@@ -529,7 +529,7 @@ in the main menu</source>
 viewing 3D models
 </source>
         <extracomment>32_TextBox_0</extracomment>
-        <translation type="finished">Parte 3: Carga y visualización
+        <translation>Parte 3: Carga y visualización
 de modelos 3D
 </translation>
     </message>
@@ -539,7 +539,7 @@ de modelos 3D
 
 • The scene contains 3D models from the SPL brain atlas developed by the department of Radiology at Brigham and Women’s Hospital, Harvard Medical School (NIH P41 RR013218, NIH R01 MH05074)</source>
         <extracomment>33_TextBox_1</extracomment>
-        <translation type="finished">• El directorio dataset2_Head contiene la escena de Slicer llamada Head_scene.mrb
+        <translation>• El directorio dataset2_Head contiene la escena de Slicer llamada Head_scene.mrb
 
 • La escena contiene modelos 3D del atlas cerebral SPL desarrollado por el departamento de Radiología del Brigham and Women&apos;s Hospital, Harvard Medical School (NIH P41 RR013218, NIH R01 MH05074)</translation>
     </message>
@@ -559,7 +559,7 @@ Each data set, such as an image volume, surface model, or point set, is represen
 
 All Slicer modules operate on the data stored in a Slicer scene.</source>
         <extracomment>34_TextBox_1</extracomment>
-        <translation type="finished">Slicer almacena todos los datos cargados en un repositorio llamado escena
+        <translation>Slicer almacena todos los datos cargados en un repositorio llamado escena
 
 
 Cada conjunto de datos, como un volumen de imagen, un modelo de superficie o un conjunto de puntos, se representa como un nodo en una escena de Slicer. 
@@ -620,7 +620,7 @@ corte axial en el visor 3D</translation>
         <source>Select the Models module 
 in the list of models</source>
         <extracomment>37_ArrowText_1</extracomment>
-        <translation type="finished">Seleccione el módulo Modelos 
+        <translation>Seleccione el módulo Modelos 
 en la lista de modelos</translation>
     </message>
     <message>
@@ -664,7 +664,7 @@ model and click on the
 eye icon to turn off its 
 visibility</source>
         <extracomment>40_ArrowText_1</extracomment>
-        <translation type="finished">Seleccione el modelo del 
+        <translation>Seleccione el modelo del 
 hueso del cráneo y haga 
 clic en el ícono de ojo para 
 desactivar su visibilidad</translation>
@@ -675,7 +675,7 @@ desactivar su visibilidad</translation>
 optic nerve models 
 appear through the skin</source>
         <extracomment>40_TextBox_2</extracomment>
-        <translation type="finished">Los modelos de la sustancia 
+        <translation>Los modelos de la sustancia 
 blanca y los nervios ópticos 
 aparecen a través de la piel</translation>
     </message>
@@ -710,7 +710,7 @@ en el visor 3D</translation>
 white matter model and 
 select the option Clipping</source>
         <extracomment>42_ArrowText_2</extracomment>
-        <translation type="finished">Seleccione el modelo de sustancia
+        <translation>Seleccione el modelo de sustancia
 blanca hemisférica y seleccione la 
 opción Recorte</translation>
     </message>
@@ -765,7 +765,7 @@ Contacto: spujol@bwh.harvard.edu</translation>
         <location filename="text_dict_default.json" line="200"/>
         <source>Neuroimage Analysis Center (NIBIB P41 EB015902)</source>
         <extracomment>46_TextBox_1</extracomment>
-        <translation type="finished">Neuroimage Analysis Center (NIBIB P41 EB015902)</translation>
+        <translation>Neuroimage Analysis Center (NIBIB P41 EB015902)</translation>
     </message>
 </context>
 </TS>
