@@ -16,18 +16,14 @@ Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="unfinished">Sonia Pujol, fil. dr. 
-Brigham and Women&apos;s Hospital,
-Harvard Medical School
-Boston, MA</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="12"/>
         <source>Slicer Ribeirão Preto Workshop
 June 30, 2025</source>
         <extracomment>0_TextBox_3</extracomment>
-        <translation type="unfinished">Slicer Ribeirão Preto-workshop
-30 juni 2025</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="14"/>
@@ -36,13 +32,13 @@ June 30, 2025</source>
         <extracomment>1_TextBox_0
 ----------
 2_TextBox_0</extracomment>
-        <translation type="unfinished">Manuell segmentering jämfört med AI-driven segmentering</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="16"/>
         <source>Medical images have traditionally been manually segmented, which is a time-consuming process that requires intensive effort by radiologists and is subject to inter-reader variability.</source>
         <extracomment>1_TextBox_1</extracomment>
-        <translation type="unfinished">Medicinska bilder har traditionellt segmenterats manuellt, vilket är en tidskrävande process som kräver stora insatser av radiologer och där resultaten kan variera mellan olika läsare.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="20"/>
@@ -51,16 +47,13 @@ June 30, 2025</source>
 
 AI-powered segmentation tools can reduce the segmentation time and provide more reproducible results.</source>
         <extracomment>2_TextBox_1</extracomment>
-        <translation type="unfinished">Under det senaste decenniet har bildsegmenteringen drivits framåt av utvecklingen av algoritmer för djupinlärning (t.ex. nnUnet från det tyska cancerforskningscentret (DKFZ)/Helmholtz-forskningen).
-
-
-AI-drivna segmenteringsverktyg kan minska segmenteringstiden och ge mer reproducerbara resultat.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="22"/>
         <source>AI Terminology</source>
         <extracomment>3_TextBox_0</extracomment>
-        <translation type="unfinished">AI-terminologi</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="24"/>
@@ -74,27 +67,19 @@ During the Validation/Test phase, the model is evaluated on a separate set of da
 
 During Inference, the model is applied to new datasets to perform the specific task it was trained for.</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="unfinished">En modell är en AI-algoritm som har tränats för att utföra en specifik uppgift (t.ex. en modell för segmentering av hjärntumörer).
-
-Vikterna i en AI-modell är små tal som avgör hur stor vikt modellen lägger vid olika bildegenskaper.
-
-Under träningsfasen lär sig modellen mönster från data som har märkts av experter och justerar sina vikter för att förbättra sina förutsägelser.
-
-Under validerings-/testfasen utvärderas modellen på en separat datamängd som inte använts under träningsfasen.
-
-Under inferensfasen tillämpas modellen på nya datamängder för att utföra den specifika uppgift som den tränats för.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="26"/>
         <source>3D Slicer AI Tutorial</source>
         <extracomment>4_TextBox_0</extracomment>
-        <translation type="unfinished">3D Slicer AI-handledning</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="28"/>
         <source>This tutorial focuses on running inference tasks using various pre-trained AI models for automated segmentation of anatomical and pathological structures.</source>
         <extracomment>4_TextBox_1</extracomment>
-        <translation type="unfinished">Denna handledning handlar om hur man utför inferensuppgifter med hjälp av olika förtränade AI-modeller för automatisk segmentering av anatomiska och patologiska strukturer.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -103,7 +88,7 @@ Under inferensfasen tillämpas modellen på nya datamängder för att utföra de
         <extracomment>5_TextBox_0
 ----------
 6_TextBox_0</extracomment>
-        <translation type="unfinished">Tillägg för MONAIAuto3DSeg Slicer</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="32"/>
@@ -112,10 +97,7 @@ Under inferensfasen tillämpas modellen på nya datamängder för att utföra de
 
 The tool is designed to work on laptops or on average desktop computer without a GPU.</source>
         <extracomment>5_TextBox_1</extracomment>
-        <translation type="unfinished">I den här handledningen används de förtränade modellerna från tillägget MONAIAuto3DSeg Slicer.
-
-
-Verktyget är utformat för att fungera på bärbara datorer eller vanliga stationära datorer utan GPU.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="36"/>
@@ -127,19 +109,13 @@ Multiple anatomies (head, thorax, abdomen, pelvis, etc.).
 
 Multiple pathologies (tumor, hemorrhage, edema).</source>
         <extracomment>6_TextBox_1</extracomment>
-        <translation type="unfinished">Stöd för flera bildgivande metoder (CT, MR).
-
-
-Flera anatomiska områden (huvud, bröstkorg, buk, bäcken m.m.).
-
-
-Flera sjukdomstillstånd (tumör, blödning, ödem).</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="38"/>
         <source>Slicer AI Tutorial: Segmentation Tasks</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="unfinished">Slicer AI-handledning: Segmenteringsuppgifter</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="40"/>
@@ -151,19 +127,13 @@ Segmentation Task #2: Brain Glioma
 
 Segmentation Task #3: Whole Body Segmentation</source>
         <extracomment>7_TextBox_1</extracomment>
-        <translation type="unfinished">Segmenteringsuppgift nr 1: Prostatakörtel 
-
-
-Segmenteringsuppgift nr 2: Gliom i hjärnan 
-
-
-Segmenteringsuppgift nr 3: Segmentering av hela kroppen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="42"/>
         <source>AI Segmentation Task #1: Prostate</source>
         <extracomment>8_TextBox_0</extracomment>
-        <translation type="unfinished">AI-segmenteringsuppgift nr 1: Prostatakörteln</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="44"/>
@@ -174,12 +144,7 @@ Dataset:
 msd_prostate_01-t2
 msd_prostate_01-adc</source>
         <extracomment>9_TextBox_1</extracomment>
-        <translation type="unfinished">AI-baserad segmentering av prostatans perifera zon (PZ) och övergångszon (TZ) på T2-viktade MR-bilder.
-
-
-Datauppsättning:
-msd_prostate_01-t2
-msd_prostate_01-adc</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="46"/>
@@ -189,17 +154,13 @@ Click on Choose Directory to Add and browse to the location of the Slicer datase
 
 Select the dataset3_ProstateMRI and click on Open</source>
         <extracomment>10_TextBox_1</extracomment>
-        <translation type="unfinished">Klicka på ”Lägg till data” i modulen ”Välkommen till Slicer”
-
-Klicka på ”Välj katalog att lägga till” och bläddra till den plats där Slicer-datauppsättningarna finns
-
-Välj datauppsättningen ”dataset3_ProstateMRI” och klicka på ”Öppna”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="48"/>
         <source>Slicer loads the prostate MRI dataset</source>
         <extracomment>11_TextBox_0</extracomment>
-        <translation type="unfinished">Slicer laddar MR-datauppsättningen för prostatan</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -207,51 +168,49 @@ Välj datauppsättningen ”dataset3_ProstateMRI” och klicka på ”Öppna”<
 
 Select the MONAIAuto3DSeg module</source>
         <extracomment>12_TextBox_0</extracomment>
-        <translation type="unfinished">Klicka på ”Välkommen till Slicer” i menyn ”Moduler” och bläddra till kategorin ”Segmentering”
-
-Välj modulen MONAIAuto3DSeg</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="52"/>
         <source>Enter the model&apos;s name Prostate in the Segmentation model menu</source>
         <extracomment>13_TextBox_0</extracomment>
-        <translation type="unfinished">Ange modellnamnet ”Prostate” i menyn ”Segmenteringsmodell”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="54"/>
         <source>Select the model Prostate - Multisequence</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="unfinished">Välj modellen Prostata – Multisequence</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="56"/>
         <source>Enter the Input T2 volume msd-prostate-01-t2 and the Input ADC volume msd-prostate-01-adc</source>
         <extracomment>14_TextBox_0</extracomment>
-        <translation type="unfinished">Ange T2-volymen msd-prostate-01-t2 och ADC-volymen msd-prostate-01-adc</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="58"/>
         <source>Click on Create new segmentation on Apply</source>
         <extracomment>14_TextBox_1</extracomment>
-        <translation type="unfinished">Klicka på ”Skapa ny segmentering” under ”Tillämpa”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="60"/>
         <source>Slicer starts the inference</source>
         <extracomment>15_TextBox_0</extracomment>
-        <translation type="unfinished">Slicer startar inferensen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="62"/>
         <source>Slicer shows the results of the AI-based prostate segmentation</source>
         <extracomment>16_TextBox_0</extracomment>
-        <translation type="unfinished">Slicer visar resultaten av den AI-baserade segmenteringen av prostatan</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="64"/>
         <source>AI Segmentation Task #2: Brain Glioma</source>
         <extracomment>17_TextBox_0</extracomment>
-        <translation type="unfinished">AI-segmenteringsuppgift nr 2: Gliom i hjärnan</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="66"/>
@@ -264,14 +223,7 @@ Datasets:
 3) BraTS-GLI_00005-000-t2w (T2-weighted)
 4) BraTS-GLI_00005-000-t2f (T2-FLAIR )</source>
         <extracomment>18_TextBox_1</extracomment>
-        <translation type="unfinished">AI-baserad segmentering av tumörer, nekros och ödem i MR-bilder av hjärnan.
-
-
-Datamängder:
-1) BraTS-GLI_00005-000-t1n (T1-viktad)
-2) BraTS-GLI_00005-000-t1c (T1-viktad efter gadolinium)
-3) BraTS-GLI_00005-000-t2w (T2-viktad)
-4) BraTS-GLI_00005-000-t2f (T2-FLAIR)</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="68"/>
@@ -283,25 +235,19 @@ In the subdirectory dataset4_BrainMRI_Glioma, select the four datasets BraTS-GLI
 
 Click on Open</source>
         <extracomment>19_TextBox_1</extracomment>
-        <translation type="unfinished">Klicka på ”Lägg till data” i modulen ”Välkommen till Slicer”
-
-Klicka på ”Välj fil(er) att lägga till” och bläddra till platsen där Slicer-datauppsättningarna finns
-
-I underkatalogen dataset4_BrainMRI_Glioma väljer du de fyra datauppsättningarna BraTS-GLI-00006-t1c.nii.gz, BraTS-GLI-00006-t1n.nii.gz, BraTS-GLI-00006-t2f.nii.gz och BraTS-GLI-00006-t2w.nii.gz
-
-Klicka på ”Öppna”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="70"/>
         <source>Select the module MONAIAuto3DSeg and enter the model&apos;s name Brain Tumor Segmentation in the Segmentation model menu</source>
         <extracomment>20_TextBox_0</extracomment>
-        <translation type="unfinished">Välj modulen MONAIAuto3DSeg och ange modellnamnet ”Brain Tumor Segmentation” i menyn ”Segmentation model”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="72"/>
         <source>Select the model Brain Tumor Segmentation (BRATS) GLI</source>
         <extracomment>20_TextBox_1</extracomment>
-        <translation type="unfinished">Välj modellen ”Segmentering av hjärntumörer (BRATS) GLI”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="74"/>
@@ -317,17 +263,7 @@ Click on Create new Segmentation on Apply
 
 Click on Apply to start the segmentation</source>
         <extracomment>21_TextBox_0</extracomment>
-        <translation type="unfinished">Ange ingångsvolymerna enligt följande:
-
-Ingångsvolym T2F: BraTS-GLI_00005-000-t2f
-Ingångsvolym T1C: BraTS-GLI_00005-000-t1c
-T1N-volym: BraTS-GLI_00005-000-t1n
-T2W-volym: BraTS-GLI_00005-000-t2w
-
-
-Klicka på Skapa ny segmentering under Tillämpa
-
-Klicka på Tillämpa för att starta segmenteringen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="76"/>
@@ -335,21 +271,19 @@ Klicka på Tillämpa för att starta segmenteringen</translation>
 
 Once the segmentation is done, &apos;Processing finished&apos; appears in the Slicer GUI</source>
         <extracomment>22_TextBox_1</extracomment>
-        <translation type="unfinished">Slicer börjar köra inferensuppgiften
-
-När segmenteringen är klar visas meddelandet ”Bearbetningen är klar” i Slicers användargränssnitt</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="78"/>
         <source>Click on Show 3D to display the 3D segments in the 3D Viewer</source>
         <extracomment>23_TextBox_1</extracomment>
-        <translation type="unfinished">Klicka på ”Visa 3D” för att visa 3D-segmenten i 3D-visaren</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="80"/>
         <source>AI Segmentation Task #3: Whole Body Segmentation</source>
         <extracomment>24_TextBox_0</extracomment>
-        <translation type="unfinished">AI-segmenteringsuppgift nr 3: Segmentering av hela kroppen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="82"/>
@@ -359,29 +293,25 @@ När segmenteringen är klar visas meddelandet ”Bearbetningen är klar” i Sl
 Dataset:
 CT_ThoraxAbdomen</source>
         <extracomment>25_TextBox_1</extracomment>
-        <translation type="unfinished">AI-baserad segmentering av hela kroppen.
-
-
-Datamängd:
-CT_ThoraxAbdomen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="84"/>
         <source>In the Add DICOM Data module, select the Patient patient1 and double click onthe image CT_Thorax_Abdomen to load it in Slicer</source>
         <extracomment>26_TextBox_0</extracomment>
-        <translation type="unfinished">I modulen ”Lägg till DICOM-data” väljer du patienten patient1 och dubbelklickar på bilden CT_Thorax_Abdomen för att ladda den i Slicer</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="86"/>
         <source>Select the module MONAIAuto3DSeg and enter the model&apos;s name Whole Body Segmentation in the Segmentation model menu</source>
         <extracomment>27_TextBox_0</extracomment>
-        <translation type="unfinished">Välj modulen MONAIAuto3DSeg och ange modellnamnet ”Whole Body Segmentation” i menyn ”Segmentation model”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="88"/>
         <source>Select the model Whole Body Segmentation TS1-quick</source>
         <extracomment>27_TextBox_1</extracomment>
-        <translation type="unfinished">Välj modellen ”Whole Body Segmentation TS1-quick”</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="90"/>
@@ -391,23 +321,19 @@ Click on Create new Segmentation on Apply
 
 Click on Apply to start the segmentation</source>
         <extracomment>28_TextBox_0</extracomment>
-        <translation type="unfinished">Välj indata ”Volume 6:CT_Thorax_Abdomen”,
-
-Klicka på ”Skapa ny segmentering” under ”Tillämpa”
-
-Klicka på ”Tillämpa” för att starta segmenteringen</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="92"/>
         <source>Slicer displays the results of the AI-based segmentation using the Whole Body Segmentation TS1-quick</source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="unfinished">Slicer visar resultaten av den AI-baserade segmenteringen med hjälp av Whole Body Segmentation TS1-quick</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="94"/>
         <source>Conclusion</source>
         <extracomment>30_TextBox_0</extracomment>
-        <translation type="unfinished">Slutsats</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="96"/>
@@ -416,22 +342,19 @@ Klicka på ”Tillämpa” för att starta segmenteringen</translation>
 
 The module can run on standard laptop and desktop computers with no GPU.</source>
         <extracomment>30_TextBox_1</extracomment>
-        <translation type="unfinished">Tillägget MONAIAuto3DSeg till 3D Slicer möjliggör snabb AI-baserad segmentering av anatomiska och patologiska strukturer.
-
-
-Modulen kan köras på vanliga bärbara och stationära datorer utan grafikkort.</translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="98"/>
         <source>Acknowledgements</source>
         <extracomment>31_TextBox_0</extracomment>
-        <translation type="unfinished">Tack</translation>
+        <translation>Tack</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="100"/>
         <source>The 3D Slicer internationalization project and the 3D Slicer for Latin America project have been made possible through funding by the Chan Zuckerberg Initiative.</source>
         <extracomment>31_TextBox_1</extracomment>
-        <translation type="unfinished">Projektet för internationalisering av 3D Slicer och projektet 3D Slicer för Latinamerika har kunnat genomföras tack vare finansiering från Chan Zuckerberg Initiative.</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

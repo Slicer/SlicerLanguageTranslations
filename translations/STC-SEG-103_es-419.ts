@@ -6,7 +6,7 @@
         <location filename="text_dict_default.json" line="8"/>
         <source>AI-based Segmentation in 3D Slicer</source>
         <extracomment>0_TextBox_0</extracomment>
-        <translation type="finished">Segmentación basada en IA en 3D Slicer</translation>
+        <translation>Segmentación basada en IA en 3D Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="10"/>
@@ -15,7 +15,7 @@ Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</source>
         <extracomment>0_TextBox_1</extracomment>
-        <translation type="finished">Dra. Sonia Pujol
+        <translation>Dra. Sonia Pujol
 Brigham and Women&apos;s Hospital,
 Harvard Medical School
 Boston, MA</translation>
@@ -25,7 +25,7 @@ Boston, MA</translation>
         <source>Slicer Ribeirão Preto Workshop
 June 30, 2025</source>
         <extracomment>0_TextBox_3</extracomment>
-        <translation type="finished">Slicer Workshop Ribeirão Preto 
+        <translation>Slicer Workshop Ribeirão Preto 
 Junio 30, 2025</translation>
     </message>
     <message>
@@ -41,7 +41,7 @@ Junio 30, 2025</translation>
         <location filename="text_dict_default.json" line="16"/>
         <source>Medical images have traditionally been manually segmented, which is a time-consuming process that requires intensive effort by radiologists and is subject to inter-reader variability.</source>
         <extracomment>1_TextBox_1</extracomment>
-        <translation type="finished">Las imágenes médicas han sido segmentadas tradicionalmente de forma manual, lo cual es un proceso que consume mucho tiempo, requiere un esfuerzo intensivo por parte de los radiólogos y está sujeto a variabilidad entre radiólogos.</translation>
+        <translation>Las imágenes médicas han sido segmentadas tradicionalmente de forma manual, lo cual es un proceso que consume mucho tiempo, requiere un esfuerzo intensivo por parte de los radiólogos y está sujeto a variabilidad entre radiólogos.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="20"/>
@@ -50,7 +50,7 @@ Junio 30, 2025</translation>
 
 AI-powered segmentation tools can reduce the segmentation time and provide more reproducible results.</source>
         <extracomment>2_TextBox_1</extracomment>
-        <translation type="finished">En la última década, la segmentación de imágenes ha sido impulsada por el desarrollo de algoritmos de aprendizaje profundo (p. ej., nnUnet del Centro Alemán de Investigación del Cáncer (DKFZ)/Helmholtz Research).
+        <translation>En la última década, la segmentación de imágenes ha sido impulsada por el desarrollo de algoritmos de aprendizaje profundo (p. ej., nnUnet del Centro Alemán de Investigación del Cáncer (DKFZ)/Helmholtz Research).
 
 
  Las herramientas de segmentación basadas en IA pueden reducir el tiempo de segmentación y proporcionar resultados más reproducibles.</translation>
@@ -59,7 +59,7 @@ AI-powered segmentation tools can reduce the segmentation time and provide more 
         <location filename="text_dict_default.json" line="22"/>
         <source>AI Terminology</source>
         <extracomment>3_TextBox_0</extracomment>
-        <translation type="finished">Terminología de IA</translation>
+        <translation>Terminología de IA</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="24"/>
@@ -73,7 +73,7 @@ During the Validation/Test phase, the model is evaluated on a separate set of da
 
 During Inference, the model is applied to new datasets to perform the specific task it was trained for.</source>
         <extracomment>3_TextBox_1</extracomment>
-        <translation type="finished">Un modelo de IA es un algoritmo de IA que fue entrenado para realizar una tarea específica (p. ej., un modelo de segmentación de tumores cerebrales). 
+        <translation>Un modelo de IA es un algoritmo de IA que fue entrenado para realizar una tarea específica (p. ej., un modelo de segmentación de tumores cerebrales). 
 
 Los pesos de un modelo de IA son números pequeños que determinan cuánta importancia le da el modelo a diferentes características de la imagen. 
 
@@ -87,13 +87,13 @@ Durante la inferencia, el modelo se aplica a nuevos conjuntos de datos para real
         <location filename="text_dict_default.json" line="26"/>
         <source>3D Slicer AI Tutorial</source>
         <extracomment>4_TextBox_0</extracomment>
-        <translation type="finished">Workshop de IA en 3D Slicer</translation>
+        <translation>Workshop de IA en 3D Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="28"/>
         <source>This tutorial focuses on running inference tasks using various pre-trained AI models for automated segmentation of anatomical and pathological structures.</source>
         <extracomment>4_TextBox_1</extracomment>
-        <translation type="finished">Este tutorial se centra en la ejecución de tareas de inferencia utilizando diversos modelos de IA preentrenados para la segmentación automatizada de estructuras anatómicas y patológicas.</translation>
+        <translation>Este tutorial se centra en la ejecución de tareas de inferencia utilizando diversos modelos de IA preentrenados para la segmentación automatizada de estructuras anatómicas y patológicas.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -111,7 +111,7 @@ Durante la inferencia, el modelo se aplica a nuevos conjuntos de datos para real
 
 The tool is designed to work on laptops or on average desktop computer without a GPU.</source>
         <extracomment>5_TextBox_1</extracomment>
-        <translation type="finished">Este tutorial utiliza los modelos preentrenados de la extensión MONAIAuto3DSeg de Slicer.
+        <translation>Este tutorial utiliza los modelos preentrenados de la extensión MONAIAuto3DSeg de Slicer.
 
 
 La herramienta está diseñada para funcionar en laptops o en computadoras de escritorio promedio sin GPU.</translation>
@@ -126,7 +126,7 @@ Multiple anatomies (head, thorax, abdomen, pelvis, etc.).
 
 Multiple pathologies (tumor, hemorrhage, edema).</source>
         <extracomment>6_TextBox_1</extracomment>
-        <translation type="finished">Compatible con múltiples modalidades (TC, RM).
+        <translation>Compatible con múltiples modalidades (TC, RM).
 
 
 Múltiples anatomías (cabeza, tórax, abdomen, pelvis, etc.). 
@@ -138,7 +138,7 @@ Múltiples patologías (tumor, hemorragia, edema).</translation>
         <location filename="text_dict_default.json" line="38"/>
         <source>Slicer AI Tutorial: Segmentation Tasks</source>
         <extracomment>7_TextBox_0</extracomment>
-        <translation type="finished">Tutorial de IA en Slicer: Tareas de segmentación</translation>
+        <translation>Tutorial de IA en Slicer: Tareas de segmentación</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="40"/>
@@ -162,7 +162,7 @@ Tarea de segmentación 3: Segmentación de cuerpo completo</translation>
         <location filename="text_dict_default.json" line="42"/>
         <source>AI Segmentation Task #1: Prostate</source>
         <extracomment>8_TextBox_0</extracomment>
-        <translation type="finished">Tarea de segmentación de IA n.° 1: Próstata</translation>
+        <translation>Tarea de segmentación de IA n.° 1: Próstata</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="44"/>
@@ -173,7 +173,7 @@ Dataset:
 msd_prostate_01-t2
 msd_prostate_01-adc</source>
         <extracomment>9_TextBox_1</extracomment>
-        <translation type="finished">Segmentación basada en IA de la zona periférica (ZP) y la zona de transición (ZT) de la próstata en imágenes de RM ponderadas en T2. 
+        <translation>Segmentación basada en IA de la zona periférica (ZP) y la zona de transición (ZT) de la próstata en imágenes de RM ponderadas en T2. 
 
 
 Conjunto de datos: 
@@ -198,7 +198,7 @@ Seleccione el dataset3_ProstateMRI y haga click en Abrir</translation>
         <location filename="text_dict_default.json" line="48"/>
         <source>Slicer loads the prostate MRI dataset</source>
         <extracomment>11_TextBox_0</extracomment>
-        <translation type="finished">Slicer carga el conjunto de datos de RM de próstata</translation>
+        <translation>Slicer carga el conjunto de datos de RM de próstata</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -206,7 +206,7 @@ Seleccione el dataset3_ProstateMRI y haga click en Abrir</translation>
 
 Select the MONAIAuto3DSeg module</source>
         <extracomment>12_TextBox_0</extracomment>
-        <translation type="finished">Haga clic en Bienvenido a Slicer en el menú de módulos y navegue hasta la categoría Segmentación
+        <translation>Haga clic en Bienvenido a Slicer en el menú de módulos y navegue hasta la categoría Segmentación
 
 Seleccione el módulo MONAI Auto3DSeg</translation>
     </message>
@@ -214,13 +214,13 @@ Seleccione el módulo MONAI Auto3DSeg</translation>
         <location filename="text_dict_default.json" line="52"/>
         <source>Enter the model&apos;s name Prostate in the Segmentation model menu</source>
         <extracomment>13_TextBox_0</extracomment>
-        <translation type="finished">Introduzca el nombre del modelo Prostata en el menú de modelos de segmentación</translation>
+        <translation>Introduzca el nombre del modelo Prostata en el menú de modelos de segmentación</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="54"/>
         <source>Select the model Prostate - Multisequence</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="finished">Seleccione el modelo Prostate - Multisequence</translation>
+        <translation>Seleccione el modelo Prostate - Multisequence</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="56"/>
@@ -232,25 +232,25 @@ Seleccione el módulo MONAI Auto3DSeg</translation>
         <location filename="text_dict_default.json" line="58"/>
         <source>Click on Create new segmentation on Apply</source>
         <extracomment>14_TextBox_1</extracomment>
-        <translation type="finished">Haga clic en Crear nueva segmentación y luego en Aplicar</translation>
+        <translation>Haga clic en Crear nueva segmentación y luego en Aplicar</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="60"/>
         <source>Slicer starts the inference</source>
         <extracomment>15_TextBox_0</extracomment>
-        <translation type="finished">Slicer inicia la inferencia</translation>
+        <translation>Slicer inicia la inferencia</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="62"/>
         <source>Slicer shows the results of the AI-based prostate segmentation</source>
         <extracomment>16_TextBox_0</extracomment>
-        <translation type="finished">Slicer muestra los resultados de la segmentación de próstata basada en IA</translation>
+        <translation>Slicer muestra los resultados de la segmentación de próstata basada en IA</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="64"/>
         <source>AI Segmentation Task #2: Brain Glioma</source>
         <extracomment>17_TextBox_0</extracomment>
-        <translation type="finished">Tarea de segmentación de IA n.° 2: Glioma cerebral</translation>
+        <translation>Tarea de segmentación de IA n.° 2: Glioma cerebral</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="66"/>
@@ -294,13 +294,13 @@ Haga click en abrir</translation>
         <location filename="text_dict_default.json" line="70"/>
         <source>Select the module MONAIAuto3DSeg and enter the model&apos;s name Brain Tumor Segmentation in the Segmentation model menu</source>
         <extracomment>20_TextBox_0</extracomment>
-        <translation type="finished">Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Brain Tumor Segmentation en el menú de modelos de segmentación</translation>
+        <translation>Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Brain Tumor Segmentation en el menú de modelos de segmentación</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="72"/>
         <source>Select the model Brain Tumor Segmentation (BRATS) GLI</source>
         <extracomment>20_TextBox_1</extracomment>
-        <translation type="finished">Seleccione el modelo Brain Tumor Segmentation (BRATS) GLI</translation>
+        <translation>Seleccione el modelo Brain Tumor Segmentation (BRATS) GLI</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="74"/>
@@ -334,7 +334,7 @@ Haga clic en Aplicar para iniciar la segmentación</translation>
 
 Once the segmentation is done, &apos;Processing finished&apos; appears in the Slicer GUI</source>
         <extracomment>22_TextBox_1</extracomment>
-        <translation type="finished">Slicer comienza a ejecutar la tarea de inferencia 
+        <translation>Slicer comienza a ejecutar la tarea de inferencia 
 
 Una vez finalizada la segmentación, aparece el mensaje &quot;Procesamiento finalizado&quot; en la interfaz gráfica de Slicer</translation>
     </message>
@@ -342,13 +342,13 @@ Una vez finalizada la segmentación, aparece el mensaje &quot;Procesamiento fina
         <location filename="text_dict_default.json" line="78"/>
         <source>Click on Show 3D to display the 3D segments in the 3D Viewer</source>
         <extracomment>23_TextBox_1</extracomment>
-        <translation type="finished">Haga clic en Mostrar en 3D para visualizar los segmentos 3D en el visor 3D</translation>
+        <translation>Haga clic en Mostrar en 3D para visualizar los segmentos 3D en el visor 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="80"/>
         <source>AI Segmentation Task #3: Whole Body Segmentation</source>
         <extracomment>24_TextBox_0</extracomment>
-        <translation type="finished">Tarea de segmentación de IA n.° 3: Segmentación de cuerpo completo</translation>
+        <translation>Tarea de segmentación de IA n.° 3: Segmentación de cuerpo completo</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="82"/>
@@ -358,7 +358,7 @@ Una vez finalizada la segmentación, aparece el mensaje &quot;Procesamiento fina
 Dataset:
 CT_ThoraxAbdomen</source>
         <extracomment>25_TextBox_1</extracomment>
-        <translation type="finished">Segmentación de cuerpo completo basada en IA. 
+        <translation>Segmentación de cuerpo completo basada en IA. 
 
 
 Conjunto de datos: 
@@ -368,19 +368,19 @@ CT_ThoraxAbdomen</translation>
         <location filename="text_dict_default.json" line="84"/>
         <source>In the Add DICOM Data module, select the Patient patient1 and double click onthe image CT_Thorax_Abdomen to load it in Slicer</source>
         <extracomment>26_TextBox_0</extracomment>
-        <translation type="finished">En el módulo Agregar datos DICOM, seleccione el paciente patient1 y haga doble clic en la imagen CT_Thorax_Abdomen para cargarla en Slicer</translation>
+        <translation>En el módulo Agregar datos DICOM, seleccione el paciente patient1 y haga doble clic en la imagen CT_Thorax_Abdomen para cargarla en Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="86"/>
         <source>Select the module MONAIAuto3DSeg and enter the model&apos;s name Whole Body Segmentation in the Segmentation model menu</source>
         <extracomment>27_TextBox_0</extracomment>
-        <translation type="finished">Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Whole Body Segmentation en el menú de modelos de segmentación</translation>
+        <translation>Seleccione el módulo MONAIAuto3DSeg e introduzca el nombre del modelo Whole Body Segmentation en el menú de modelos de segmentación</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="88"/>
         <source>Select the model Whole Body Segmentation TS1-quick</source>
         <extracomment>27_TextBox_1</extracomment>
-        <translation type="finished">Seleccione el modelo Whole Body Segmentation TS1-quick</translation>
+        <translation>Seleccione el modelo Whole Body Segmentation TS1-quick</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="90"/>
@@ -390,7 +390,7 @@ Click on Create new Segmentation on Apply
 
 Click on Apply to start the segmentation</source>
         <extracomment>28_TextBox_0</extracomment>
-        <translation type="finished">Seleccione el volumen de entrada 6: CT_Thorax_Abdomen, 
+        <translation>Seleccione el volumen de entrada 6: CT_Thorax_Abdomen, 
 
 haga clic en Crear nueva segmentación en Aplicar 
 
@@ -400,13 +400,13 @@ y luego haga clic en Aplicar para iniciar la segmentación</translation>
         <location filename="text_dict_default.json" line="92"/>
         <source>Slicer displays the results of the AI-based segmentation using the Whole Body Segmentation TS1-quick</source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="finished">Slicer muestra los resultados de la segmentación basada en IA utilizando el modelo Whole Body Segmentation TS1-quick</translation>
+        <translation>Slicer muestra los resultados de la segmentación basada en IA utilizando el modelo Whole Body Segmentation TS1-quick</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="94"/>
         <source>Conclusion</source>
         <extracomment>30_TextBox_0</extracomment>
-        <translation type="finished">Conclusión</translation>
+        <translation>Conclusión</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="96"/>
@@ -415,7 +415,7 @@ y luego haga clic en Aplicar para iniciar la segmentación</translation>
 
 The module can run on standard laptop and desktop computers with no GPU.</source>
         <extracomment>30_TextBox_1</extracomment>
-        <translation type="finished">La extensión MONAIAuto3DSeg de 3D Slicer proporciona segmentación rápida basada en IA de estructuras anatómicas y patológicas. 
+        <translation>La extensión MONAIAuto3DSeg de 3D Slicer proporciona segmentación rápida basada en IA de estructuras anatómicas y patológicas. 
 
 
 El módulo puede ejecutarse en laptops y computadoras de escritorio estándar sin GPU.</translation>
@@ -424,7 +424,7 @@ El módulo puede ejecutarse en laptops y computadoras de escritorio estándar si
         <location filename="text_dict_default.json" line="98"/>
         <source>Acknowledgements</source>
         <extracomment>31_TextBox_0</extracomment>
-        <translation type="finished">Agradecimientos</translation>
+        <translation>Agradecimientos</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="100"/>
