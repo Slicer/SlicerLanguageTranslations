@@ -38,7 +38,7 @@ Facultad de Medicina de Harvard</translation>
         <location filename="text_dict_default.json" line="18"/>
         <source>This tutorial is an introduction to the basics of loading and viewing DICOM images and 3D models in 3D Slicer.</source>
         <extracomment>1_TextBox_1</extracomment>
-        <translation type="finished">Este tutorial es una introducción a los conceptos básicos de carga y visualización de imágenes DICOM y modelos 3D en 3D Slicer.</translation>
+        <translation>Este tutorial es una introducción a los conceptos básicos de carga y visualización de imágenes DICOM y modelos 3D en 3D Slicer.</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="20"/>
@@ -66,7 +66,7 @@ de datos de MRI</translation>
         <location filename="text_dict_default.json" line="24"/>
         <source>Tutorial materials</source>
         <extracomment>3_TextBox_0</extracomment>
-        <translation type="finished">Materiales tutoriales</translation>
+        <translation>Materiales tutoriales</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="26"/>
@@ -84,7 +84,7 @@ de datos de MRI</translation>
         <extracomment>4_TextBox_0
 ----------
 33_TextBox_0</extracomment>
-        <translation type="finished">Conjunto de datos del tutorial</translation>
+        <translation>Conjunto de datos del tutorial</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="30"/>
@@ -106,7 +106,7 @@ en su computadora para acceder a los conjuntos de datos</translation>
         <location filename="text_dict_default.json" line="32"/>
         <source>Disclaimer</source>
         <extracomment>5_TextBox_0</extracomment>
-        <translation type="finished">Descargo de responsabilidad</translation>
+        <translation>Descargo de responsabilidad</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="34"/>
@@ -125,7 +125,7 @@ su uso es exclusivo para investigación.</translation>
         <location filename="text_dict_default.json" line="36"/>
         <source>Tutorial Outline</source>
         <extracomment>6_TextBox_0</extracomment>
-        <translation type="finished">Esquema del tutorial</translation>
+        <translation>Esquema del tutorial</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="38"/>
@@ -155,7 +155,7 @@ Parte 3: Carga y visualización de modelos 3D</translation>
         <extracomment>8_LoadingaDICOMvolume_title
 ----------
 9_LoadingaDICOMvolume_title</extracomment>
-        <translation type="finished">Cargar un volumen DICOM</translation>
+        <translation>Cargar un volumen DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="44"/>
@@ -167,7 +167,7 @@ Parte 3: Carga y visualización de modelos 3D</translation>
         <location filename="text_dict_default.json" line="46"/>
         <source>The patient1 study contains a CT Thorax Abdomen dataset</source>
         <extracomment>8_TextBox_1</extracomment>
-        <translation type="finished">El estudio patient1 contiene un conjunto de datos de TC de Tórax y Abdomen</translation>
+        <translation>El estudio patient1 contiene un conjunto de datos de TC de Tórax y Abdomen</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="50"/>
@@ -205,7 +205,7 @@ para cargar la base de datos de Slicer</translation>
 17_VisualizingDICOMimages_title
 ----------
 18_VisualizingDICOMimages_title</extracomment>
-        <translation type="finished">Visualizar imágenes DICOM</translation>
+        <translation>Visualizar imágenes DICOM</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="54"/>
@@ -230,7 +230,7 @@ para cargar el conjunto de datos en Slicer</translation>
         <source>Select the module 
 Volumes</source>
         <extracomment>11_ArrowText_2</extracomment>
-        <translation type="finished">Seleccione el módulo
+        <translation>Seleccione el módulo
 Volúmenes</translation>
     </message>
     <message>
@@ -311,7 +311,7 @@ Ancha Convencional</translation>
         <source>Use the right mouse button in the 
 3D Viewer to zoom in and out</source>
         <extracomment>17_TextBox_0</extracomment>
-        <translation type="finished">Utilice el botón rojo del ratón en
+        <translation>Utilice el botón rojo del ratón en
 el Visor 3D para ampliar y reducir</translation>
     </message>
     <message>
@@ -329,7 +329,7 @@ en el visor 3D para rotar las imágenes</translation>
         <extracomment>19_3DViewerController_title
 ----------
 20_3DViewerController_title</extracomment>
-        <translation type="finished">Controlador del Visor 3D</translation>
+        <translation>Controlador del Visor 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="92"/>
@@ -404,7 +404,7 @@ para centrar la vista 3D en la escena</translation>
 30_VolumeRendering_title
 ----------
 31_VolumeRendering_title</extracomment>
-        <translation type="finished">Representación de Volumen</translation>
+        <translation>Representación de Volumen</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="102"/>
@@ -442,7 +442,7 @@ seleccione el preajuste CT-Cardiac3 </translation>
 Click on the eye icon in the Volume tab to display 
 the volume rendered image in the 3D viewer</source>
         <extracomment>24_TextBox_2</extracomment>
-        <translation type="finished">Seleccione Representación de Ray Casting por GPU VTK.
+        <translation>Seleccione Representación de Ray Casting por GPU VTK.
 Pulse en el icono del ojo en la pestaña Volumen para exhibir
 la imagen representada del volumen en el visor 3D</translation>
     </message>
@@ -465,7 +465,7 @@ display a region of interest
 (ROI) in the 3D viewer and 
 check the option Enable</source>
         <extracomment>26_ArrowText_0</extracomment>
-        <translation type="finished">Pulse en Mostrar ROI para
+        <translation>Pulse en Mostrar ROI para
 mostrar una región de interés
 (ROI) en el visor 3D y marque
 la opción Habilitar</translation>
@@ -496,7 +496,7 @@ puntos de control de color</translation>
 display the volume rendered 
 image</source>
         <extracomment>28_ArrowText_0</extracomment>
-        <translation type="finished">Pulse en el icono del ojo
+        <translation>Pulse en el icono del ojo
 para mostrar la imagen del
 volumen representado</translation>
     </message>
@@ -506,7 +506,7 @@ volumen representado</translation>
 volume rendered 
 image of the left kidney </source>
         <extracomment>29_TextBox_0</extracomment>
-        <translation type="finished">Slicer exhibe la imagen
+        <translation>Slicer exhibe la imagen
 representada por volumen
 del riñón izquierdo </translation>
     </message>
@@ -516,7 +516,7 @@ del riñón izquierdo </translation>
 a volume rendered image of 
 the right kidney</source>
         <extracomment>30_TextBox_0</extracomment>
-        <translation type="finished">Ampliar la ROI para generar
+        <translation>Ampliar la ROI para generar
 una imagen representada en
 volumen del riñón derecho</translation>
     </message>
@@ -552,7 +552,7 @@ modelos en 3D
         <location filename="text_dict_default.json" line="146"/>
         <source>Slicer Scene</source>
         <extracomment>34_TextBox_0</extracomment>
-        <translation type="finished">Escena Slicer</translation>
+        <translation>Escena Slicer</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="148"/>
@@ -576,7 +576,7 @@ Todos los módulos de Slicer operan sobre los datos almacenados en una escena de
         <location filename="text_dict_default.json" line="150"/>
         <source>Loading a Scene</source>
         <extracomment>35_LoadingaScene_title</extracomment>
-        <translation type="finished">Cargando una Escena</translation>
+        <translation>Cargando una Escena</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="152"/>
@@ -584,7 +584,7 @@ Todos los módulos de Slicer operan sobre los datos almacenados en una escena de
 surface model of the 
 head and 2D MRI slices</source>
         <extracomment>35_TextBox_0</extracomment>
-        <translation type="finished">Slicer exhibe un modelo de
+        <translation>Slicer exhibe un modelo de
 superficie 3D de la cabeza y cortes
 de resonancia magnética 2D</translation>
     </message>
@@ -604,7 +604,7 @@ de resonancia magnética 2D</translation>
 39_Viewing3Dmodels_title
 ----------
 40_Viewing3Dmodels_title</extracomment>
-        <translation type="finished">Viendo modelos 3D</translation>
+        <translation>Viendo modelos 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="156"/>
@@ -614,7 +614,7 @@ slice menu and click on
 the eye icon to display the 
 axial slice in the 3D viewer</source>
         <extracomment>36_ArrowText_0</extracomment>
-        <translation type="finished">Coloque el cursor sobre el
+        <translation>Coloque el cursor sobre el
 icono del alfiler para abrir el
 menú de cortes y pulse sobre
 el icono del ojo para ver el
@@ -669,7 +669,7 @@ model and click on the
 eye icon to turn off its 
 visibility</source>
         <extracomment>40_ArrowText_1</extracomment>
-        <translation type="finished">Seleccione el modelo del
+        <translation>Seleccione el modelo del
 hueso del cráneo y pulse
 en el icono del ojo para
 desactivar su visibilidad</translation>
@@ -680,7 +680,7 @@ desactivar su visibilidad</translation>
 optic nerve models 
 appear through the skin</source>
         <extracomment>40_TextBox_2</extracomment>
-        <translation type="finished">Los modelos de sustancia
+        <translation>Los modelos de sustancia
 blanca y nervio óptico
 aparecen a través de la piel</translation>
     </message>
@@ -697,7 +697,7 @@ aparecen a través de la piel</translation>
 43_Interactingwith3Dmodels_title
 ----------
 44_Interactingwith3Dmodels_title</extracomment>
-        <translation type="finished">Interactuar con modelos 3D</translation>
+        <translation>Interactuar con modelos 3D</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="180"/>
@@ -705,7 +705,7 @@ aparecen a través de la piel</translation>
 display the coronal slice 
 in the 3D viewer</source>
         <extracomment>41_ArrowText_0</extracomment>
-        <translation type="finished">Pulse en el icono del ojo
+        <translation>Pulse en el icono del ojo
 para visualizar el corte
 coronal en el visor 3D</translation>
     </message>
@@ -715,7 +715,7 @@ coronal en el visor 3D</translation>
 white matter model and 
 select the option Clipping</source>
         <extracomment>42_ArrowText_2</extracomment>
-        <translation type="finished">Seleccione el modelo de
+        <translation>Seleccione el modelo de
 materia blanca hemisférico y
 seleccione la opción Recorte</translation>
     </message>
@@ -725,7 +725,7 @@ seleccione la opción Recorte</translation>
 posteriorily to display the 
 optic chiasm</source>
         <extracomment>43_TextBox_0</extracomment>
-        <translation type="finished">Mueva el corte coronal
+        <translation>Mueva el corte coronal
 posteriormente para visualizar
 el quiasma óptico</translation>
     </message>
@@ -734,14 +734,14 @@ el quiasma óptico</translation>
         <source>Slicer displays a 3D view of 
 the optic chiasm</source>
         <extracomment>44_TextBox_0</extracomment>
-        <translation type="finished">Slicer exhibe una vista 3D
+        <translation>Slicer exhibe una vista 3D
 del quiasma óptico</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="194"/>
         <source>Conclusion</source>
         <extracomment>45_TextBox_0</extracomment>
-        <translation type="finished">Conclusión</translation>
+        <translation>Conclusión</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="196"/>
