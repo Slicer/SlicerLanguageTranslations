@@ -217,7 +217,7 @@ MONAIAauto3DSeg தொகுதியைத் தேர்ந்தெடுக
         <location filename="text_dict_default.json" line="54"/>
         <source>Select the model Prostate - Multisequence</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="finished">ப்ரோச்டேட் - மல்டிசீக்வென்ச் மாதிரியைத் தேர்ந்தெடுக்கவும்</translation>
+        <translation>ப்ரோச்டேட் - மல்டிசீக்வென்ச் மாதிரியைத் தேர்ந்தெடுக்கவும்</translation>
     </message>
     <message>
         <location filename="text_dict_default.json" line="56"/>
