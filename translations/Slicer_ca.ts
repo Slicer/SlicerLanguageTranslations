@@ -439,7 +439,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="27"/>
         <source>Transform to be applied to the moving image to initialize the registration.  This can only be used if Initialize Transform Mode is Off.</source>
-        <translation>Transformada que s&apos;ha d&apos;aplicar a la imatge en moviment per a inicialitzar el registre.  Això només es pot utilitzar si el mode iniciar transformada està en OFF.</translation>
+        <translation>Transformada que s&apos;ha d&apos;aplicar a la imatge en moviment per a inicialitzar el registre.  Això només es pot utilitzar si el Mode Iniciar Transformada està apagat.</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSFit_tr.h" line="28"/>
@@ -10681,7 +10681,7 @@ L&apos;efecte utilitza el mètode d&apos;interpolació morfològica de contorn &
     <message>
         <location filename="Modules/Loadable/Segmentations/EditorEffects/Python/SegmentEditorEffects/SegmentEditorGrowFromSeedsEffect.py" line="77"/>
         <source>Increasing this value makes the effect of seeds more localized, thereby reducing leaks, but requires seed regions to be more evenly distributed in the image. The value is specified as an additional &quot;intensity level difference&quot; per &quot;unit distance.&quot;</source>
-        <translation>L&apos;augment d&apos;aquest valor fa que l&apos;efecte de les llavors sigui més localitzat, reduint així les fuites, però requereix que les regions de llavors es distribueixin de forma més uniforme en la imatge. El valor s&apos;especifica com una «diferència de nivell d&apos;intensitat» addicional per «distància d&apos;unitat».</translation>
+        <translation>L&apos;augment d&apos;aquest valor fa que l&apos;efecte de les llavors sigui més localitzat, reduint així les fuites, però requereix que les regions de llavors es distribueixin de forma més uniforme en la imatge. El valor s&apos;especifica com una &quot;diferència de nivell d&apos;intensitat&quot; addicional per &quot;distància d&apos;unitat.&quot;</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Segmentations/EditorEffects/Python/SegmentEditorEffects/SegmentEditorGrowFromSeedsEffect.py" line="80"/>
@@ -12232,8 +12232,9 @@ si la seva versió instal·lada del tallador s&apos;està executant tal com s&ap
 This work is part of SparKit project, funded by Cancer Care Ontario (CCO)&apos;s ACRU program
 and Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO).
 </source>
-        <translation type="unfinished">
-Aquesta obra forma part del projecte SparKit, finançat pel programa ACRU de Cancer Care Ontario (CCO) i pel Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO).
+        <translation>
+Aquesta obra forma part del projecte SparKit, finançat pel programa ACRU de Cancer Care Ontario (CCO) i 
+pel Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO).
 </translation>
     </message>
 </context>
@@ -17750,7 +17751,7 @@ Si trieu Sí a tots, aquesta pregunta no apareixerà mai més i tots els fills d
     <message>
         <location filename="Libs/MRML/Widgets/qMRMLTableViewControllerWidget.cxx" line="369"/>
         <source>Click to unlock this table so that values can be modified</source>
-        <translation type="unfinished">Feu clic per desbloquejar aquesta taula perquè es puguin modificar els valors.</translation>
+        <translation>Feu clic per desbloquejar aquesta taula perquè es puguin modificar els valors</translation>
     </message>
     <message>
         <location filename="Libs/MRML/Widgets/qMRMLTableViewControllerWidget.cxx" line="374"/>
@@ -21535,7 +21536,7 @@ Si no està marcat, el conjunt de dades exportat s&apos;afegirà a la base de da
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1654"/>
         <source>Download of extension failed, could not find an extension with id = %1</source>
-        <translation type="unfinished">Ha fallat la baixada de l&apos;extensió, no s&apos;ha pogut trobar una extensió amb l&apos;ID  an %1</translation>
+        <translation>Ha fallat la baixada de l&apos;extensió, no s&apos;ha pogut trobar una extensió amb l&apos;id = %1</translation>
     </message>
     <message>
         <location filename="Base/QTCore/qSlicerExtensionsManagerModel.cxx" line="1671"/>
@@ -23046,7 +23047,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
         <location filename="Modules/Loadable/Markups/Resources/UI/qSlicerMarkupsModule.ui" line="113"/>
         <source>Save current display properties to defaults. These properties will be used even after application restart.</source>
         <oldsource>Save current display property settings to defaults, will be saved for when Slicer restarts (see Application Settings)</oldsource>
-        <translation type="unfinished">Desar la configuració actual de les propietats de presentació a les predeterminades, es desarà quan es reiniciï Slicer (veure Configuració de l&apos;aplicació)</translation>
+        <translation>Desa la configuració actual de les propietats de presentació a les predeterminades. Aquestes propietats s&apos;utilitzaran quan es reiniciï l&apos;aplicació.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Markups/Resources/UI/qSlicerMarkupsModule.ui" line="116"/>
@@ -29200,7 +29201,7 @@ Nota: si tries no, la transformada aplicada simplement es substituirà.</transla
     <message>
         <location filename="Modules/Loadable/Tables/qSlicerTablesModuleWidget.cxx" line="214"/>
         <source>Click to lock this table to prevent modification of the values in the user interface</source>
-        <translation type="unfinished">Feu clic per bloquejar aquesta taula i evitar la modificació dels valors a la interfície d&apos;usuari.</translation>
+        <translation>Feu clic per bloquejar aquesta taula i evitar la modificació dels valors a la interfície d&apos;usuari</translation>
     </message>
 </context>
 <context>
@@ -29369,14 +29370,14 @@ Nota: si tries no, la transformada aplicada simplement es substituirà.</transla
         <location filename="Modules/Loadable/Terminologies/Widgets/qSlicerTerminologyNavigatorWidget.cxx" line="860"/>
         <source>No type modifier</source>
         <oldsource>Select type modifier...</oldsource>
-        <translation type="unfinished">Selecciona el modificador de tipus...</translation>
+        <translation>Sense modificador de tipus</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Terminologies/Widgets/Resources/UI/qSlicerTerminologyNavigatorWidget.ui" line="416"/>
         <location filename="Modules/Loadable/Terminologies/Widgets/qSlicerTerminologyNavigatorWidget.cxx" line="1320"/>
         <source>No region modifier</source>
         <oldsource>Select anatomic region modifier...</oldsource>
-        <translation type="unfinished">Seleccionar el modificador de la regió anatòmica...</translation>
+        <translation>Sense modificador de regió</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Terminologies/Widgets/Resources/UI/qSlicerTerminologyNavigatorWidget.ui" line="95"/>
