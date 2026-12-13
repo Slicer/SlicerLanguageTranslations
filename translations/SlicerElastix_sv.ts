@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>Fixed and moving volume must not be the same</source>
-        <translation type="unfinished">Den fasta och den rörliga volymen får inte vara lika stora</translation>
+        <translation>Den fasta och den rörliga volymen får inte vara samma volym.</translation>
     </message>
     <message>
         <source>Select an output volume and/or output transform</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished">Ansök</translation>
+        <translation>Tillämpa</translation>
     </message>
     <message>
         <source>Align volumes based on image content using &lt;a href=&quot;https://elastix.dev&quot;&gt;Elastix medical image registration toolbox&lt;/a&gt;.
@@ -169,11 +169,11 @@ Mer information om Elastix verktygslåda för registrering av medicinska bilder 
     </message>
     <message>
         <source>(optional) The moving image warped to the fixed image space. NOTE: You must set at least one output object (transform and/or output volume)</source>
-        <translation type="unfinished">(valfritt) Den rörliga bilden har anpassats till det fasta bildutrymmet. OBS! Du måste ange minst ett utdataobjekt (transformation och/eller utdatavolym)</translation>
+        <translation>(valfritt) Den rörliga bilden har anpassats till det fasta bildutrymmet. OBS: Du måste ange minst ett utdataobjekt (transformation och/eller utdatavolym)</translation>
     </message>
     <message>
         <source>(optional) Computed displacement field that transform nodes from moving volume space to fixed volume space. NOTE: You must set at least one output object (transform and/or output volume).</source>
-        <translation type="unfinished">(valfritt) Beräknat förskjutningsfält som transformerar noder från det rörliga volymrummet till det fasta volymrummet. OBS! Du måste ange minst ett utdataobjekt (transformation och/eller utdatavolym).</translation>
+        <translation>(valfritt) Beräknat förskjutningsfält som transformerar noder från det rörliga volymrummet till det fasta volymrummet. OBS: Du måste ange minst ett utdataobjekt (transformation och/eller utdatavolym).</translation>
     </message>
     <message>
         <source>Advanced</source>
