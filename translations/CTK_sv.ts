@@ -3605,7 +3605,7 @@ Data tas inte bort från PACS-servern.
     <message>
         <location filename="Plugins/org.commontk.dah.examplehost/ctkExampleHostControlWidget.ui" line="97"/>
         <source>Process Status:</source>
-        <translation>Processstatus:</translation>
+        <translation>Processens status:</translation>
     </message>
     <message>
         <location filename="Plugins/org.commontk.dah.examplehost/ctkExampleHostControlWidget.ui" line="110"/>
@@ -5060,7 +5060,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="Libs/Widgets/ctkQImageView.cpp" line="641"/>
         <source>&lt;h1&gt;CTK Simple Image Viewer Widget&lt;/h1&gt;Contributed by: Kitware, Inc.&lt;br&gt;&lt;h3&gt;Keyboard commands:&lt;/h3&gt;  &lt;em&gt;q&lt;/em&gt;: quit  &lt;em&gt;h&lt;/em&gt;: display this help  &lt;em&gt;i&lt;/em&gt;: invert intensities  &lt;em&gt;[ ]&lt;/em&gt;: increase / decrease zoom  &lt;em&gt;x y&lt;/em&gt;: flip along the x / y axis  &lt;em&gt;r&lt;/em&gt;: reset to initial conditions  &lt;em&gt;spacebar&lt;/em&gt;: toggle continuous tracking of cursor  &lt;em&gt;up-arrow down-arrow&lt;/em&gt;: change to next / previous slice&lt;h3&gt;Mouse commands:&lt;/h3&gt;  &lt;em&gt;left-button&lt;/em&gt;: window and level  &lt;em&gt;middle-button&lt;/em&gt;: zoom  &lt;em&gt;right-button&lt;/em&gt;: center</source>
-        <translation>&lt;h1&gt;CTK-widget för enkel bildvisning&lt;/h1&gt;Bidrag från: Kitware, Inc.&lt;br&gt;&lt;h3&gt;Tangentbordskommandon:&lt;/h3&gt;  &lt;em&gt;q&lt;/em&gt;: avsluta  &lt;em&gt;h&lt;/em&gt;: visa denna hjälp  &lt;em&gt;i&lt;/em&gt;: invertera intensiteter  &lt;em&gt;[ ]&lt;/em&gt;: öka/minska zoomningen  &lt;em&gt;x y&lt;/em&gt;: spegelvänd längs x-/y-axeln  &lt;em&gt;r&lt;/em&gt;: återställ ursprungliga inställningar  &lt;em&gt;blanksteg&lt;/em&gt;: växla kontinuerlig markörföljning  &lt;em&gt;upppil nedpil&lt;/em&gt;: byt till nästa/föregående snitt&lt;h3&gt;Muskommandon:&lt;/h3&gt;  &lt;em&gt;vänsterknapp&lt;/em&gt;: fönster och nivå  &lt;em&gt;mittknapp&lt;/em&gt;: zooma  &lt;em&gt;högerknapp&lt;/em&gt;: centrera</translation>
+        <translation>&lt;h1&gt;CTK-widget för enkel bildvisning&lt;/h1&gt;Bidrag från: Kitware, Inc.&lt;br&gt;&lt;h3&gt;Tangentbordskommandon:&lt;/h3&gt;  &lt;em&gt;q&lt;/em&gt;: avsluta  &lt;em&gt;h&lt;/em&gt;: visa denna hjälp  &lt;em&gt;i&lt;/em&gt;: invertera intensiteter  &lt;em&gt;[ ]&lt;/em&gt;: öka/minska zoomningen  &lt;em&gt;x y&lt;/em&gt;: spegelvänd längs x-/y-axeln  &lt;em&gt;r&lt;/em&gt;: återställ ursprungliga inställningar  &lt;em&gt;blanksteg&lt;/em&gt;: växla kontinuerlig markörföljning  &lt;em&gt;uppåtpil och nedåtpil&lt;/em&gt;: byt till nästa/föregående snitt&lt;h3&gt;Muskommandon:&lt;/h3&gt;  &lt;em&gt;vänsterknapp&lt;/em&gt;: fönster och nivå  &lt;em&gt;mittknapp&lt;/em&gt;: zooma  &lt;em&gt;högerknapp&lt;/em&gt;: centrera</translation>
     </message>
     <message>
         <location filename="Libs/Widgets/ctkQImageView.cpp" line="1073"/>
