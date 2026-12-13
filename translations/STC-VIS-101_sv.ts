@@ -266,9 +266,10 @@ Click on the Eye icon to
 display the three anatomical 
 slices in the 3D Viewer</source>
         <extracomment>13_TextBox_1</extracomment>
-        <translation type="unfinished">Placera muspekaren 
+        <translation>Placera muspekaren 
 över den röda bannern i 
-Red Viewer för att visa snittmenyn.
+Red Viewer för att visa
+snittmenyn.
 
 
 Klicka på länkikonen för att länka 
