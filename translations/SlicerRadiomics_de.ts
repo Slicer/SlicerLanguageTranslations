@@ -15,7 +15,7 @@
     It gives access to the radiomics feature calculation classes implemented in pyradiomics library.
     See more details at http://pyradiomics.readthedocs.io/.
     </source>
-        <translation type="unfinished">
+        <translation>
     Dies ist ein skriptbasiertes, ladbares Modul, das in der Erweiterung „SlicerRadomics“ enthalten ist.
     Es ermöglicht den Zugriff auf die Klassen zur Berechnung von Radiomik-Merkmalen, die in der Bibliothek „pyradiomics“ implementiert sind.
     Weitere Informationen finden Sie unter http://pyradiomics.readthedocs.io/.
@@ -26,39 +26,39 @@
         <source>
     This work was partially supported by NIH/NCI ITCR program grant U24 CA194354.
     </source>
-        <translation type="unfinished">
+        <translation>
     Diese Arbeit wurde teilweise durch den Förderzuschuss U24 CA194354 des ITCR-Programms der NIH/NCI unterstützt.
     </translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="101"/>
         <source>Run the algorithm.</source>
-        <translation type="unfinished">Führen Sie den Algorithmus aus.</translation>
+        <translation>Führen Sie den Algorithmus aus.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="132"/>
         <source>Select Input Volume and Segmentation</source>
-        <translation type="unfinished">„Eingangsvolumen“ und „Segmentierung“ auswählen</translation>
+        <translation>Eingabevolumen und Segmentierung auswählen</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="149"/>
         <source>Pick the input image for the feature calculation.</source>
-        <translation type="unfinished">Wählen Sie das Eingabebild für die Merkmalsberechnung aus.</translation>
+        <translation>Wählen Sie das Eingabebild für die Merkmalsberechnung aus.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="150"/>
         <source>Input Image Volume: </source>
-        <translation type="unfinished">Eingabebildvolumen: </translation>
+        <translation>Eingabebildvolumen: </translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="165"/>
         <source>Pick the regions for feature calculation - defined by a segmentation or labelmap volume node.</source>
-        <translation type="unfinished">Wählen Sie die Regionen für die Merkmalsberechnung aus – definiert durch einen Segmentierungs- oder Labelmap-Volumenknoten.</translation>
+        <translation>Wählen Sie die Regionen für die Merkmalsberechnung aus – definiert durch einen Segmentierungs- oder Labelmap-Volumenknoten.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="166"/>
         <source>Input regions: </source>
-        <translation type="unfinished">Eingabebereiche: </translation>
+        <translation>Eingabebereiche: </translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="171"/>
@@ -113,32 +113,32 @@
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="246"/>
         <source>Resampling and Filtering</source>
-        <translation type="unfinished">Resampling und Filterung</translation>
+        <translation>Resampling und Filterung</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="255"/>
         <source>Three floating-point numbers separated by comma defining the resampled pixel size (mm).</source>
-        <translation type="unfinished">Drei durch Kommas getrennte Gleitkommazahlen, die die Größe der neu abgetasteten Pixel (mm) angeben.</translation>
+        <translation>Drei durch Kommas getrennte Gleitkommazahlen, die die Pixelgröße nach dem Resampling (mm) festlegen.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="255"/>
         <source>Resampled voxel size</source>
-        <translation type="unfinished">Neu berechnete Voxelgröße</translation>
+        <translation>Voxelgröße nach Resampling</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="261"/>
         <source>Laplacian of Gaussian filter kernel sizes (mm), separated by comma. If empty, no LoG filtering will be applied.</source>
-        <translation type="unfinished">Kernelgrößen des Laplace-Gauß-Filters (mm), durch Kommas getrennt. Ist das Feld leer, wird keine LoG-Filterung angewendet.</translation>
+        <translation>Kernelgrößen des Laplace-Gauß-Filters (mm), durch Kommas getrennt. Ist das Feld leer, wird keine LoG-Filterung angewendet.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="261"/>
         <source>LoG kernel sizes</source>
-        <translation type="unfinished">LoG-Kernelgrößen</translation>
+        <translation>LoG-Kernelgrößen</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="268"/>
         <source>If checked, PyRadiomics will calculate features on the image after applying wavelet transformation</source>
-        <translation type="unfinished">Wenn dieses Kontrollkästchen aktiviert ist, berechnet PyRadiomics nach der Anwendung der Wavelet-Transformation Merkmale für das Bild.</translation>
+        <translation>Wenn dieses Kontrollkästchen aktiviert ist, berechnet PyRadiomics nach der Anwendung der Wavelet-Transformation Merkmale für das Bild.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="268"/>
@@ -153,17 +153,17 @@
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="289"/>
         <source>Set the bin width</source>
-        <translation type="unfinished">Breite des Behälters einstellen</translation>
+        <translation>Bin-Breite festlegen</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="289"/>
         <source>Bin Width</source>
-        <translation type="unfinished">Behälterbreite</translation>
+        <translation>Bin-Breite</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="295"/>
         <source>Use a symmetrical GLCM matrix</source>
-        <translation type="unfinished">Verwenden Sie eine symmetrische GLCM-Matrix</translation>
+        <translation>Symmetrische GLCM-Matrix verwenden</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="295"/>
@@ -183,7 +183,7 @@
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="324"/>
         <source>If checked, PyRadiomics outputs log messages from level DEBUG and higher (instead of INFO and higher)</source>
-        <translation type="unfinished">Wenn dieses Kontrollkästchen aktiviert ist, gibt PyRadiomics Protokollmeldungen ab der Stufe DEBUG aus (anstelle von INFO und höher).</translation>
+        <translation>Wenn dieses Kontrollkästchen aktiviert ist, gibt PyRadiomics Protokollmeldungen ab der Stufe DEBUG aus (anstelle von INFO und höher).</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="324"/>
@@ -193,7 +193,7 @@
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="337"/>
         <source>Select the table where features will be saved, resets feature values on each run.</source>
-        <translation type="unfinished">Wählen Sie die Tabelle aus, in der die Merkmale gespeichert werden sollen; die Merkmalswerte werden bei jedem Durchlauf zurückgesetzt.</translation>
+        <translation>Wählen Sie die Tabelle aus, in der die Merkmale gespeichert werden sollen; die Merkmalswerte werden bei jedem Durchlauf zurückgesetzt.</translation>
     </message>
     <message>
         <location filename="SlicerRadiomics/SlicerRadiomics.py" line="337"/>
