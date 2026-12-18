@@ -6,7 +6,7 @@
     <message>
         <location filename="Applications/ctkExampleHost/ctkExampleHostMainWindow.ui" line="14"/>
         <source>DICOM Application Host</source>
-        <translation>កម្មវិធីបង្ហោះ DICOM (DICOM Application Host)</translation>
+        <translation>កម្មវិធីបង្ហោះ DICOM (dicom Application Host)</translation>
     </message>
     <message>
         <location filename="Applications/ctkExampleHost/ctkExampleHostMainWindow.ui" line="37"/>
@@ -230,7 +230,7 @@ Closing the application will cancel all current computations.</source>
     <message>
         <location filename="Applications/ctkCommandLineModuleExplorer/ctkCmdLineModuleExplorerMainWindow.ui" line="395"/>
         <source>&amp;Load Modules...</source>
-        <translation>ផ្ទុក Modules... (&amp;L)</translation>
+        <translation>&amp;ផ្ទុក Modules...</translation>
     </message>
     <message>
         <location filename="Applications/ctkCommandLineModuleExplorer/ctkCmdLineModuleExplorerMainWindow.ui" line="398"/>
@@ -265,7 +265,7 @@ Closing the application will cancel all current computations.</source>
     <message>
         <location filename="Applications/ctkCommandLineModuleExplorer/ctkCmdLineModuleExplorerMainWindow.ui" line="429"/>
         <source>&amp;Options...</source>
-        <translation>ជម្រើស... (&amp;O)</translation>
+        <translation>&amp;ជម្រើស...</translation>
     </message>
     <message>
         <location filename="Applications/ctkCommandLineModuleExplorer/ctkCmdLineModuleExplorerMainWindow.ui" line="434"/>
@@ -437,10 +437,10 @@ due to xml validation error:
 %2
 
 </source>
-        <translation>បានបរាជ័យក្នុងការចុះឈ្មោះ Module៖
+        <translation>បានបរាជ័យក្នុងការចុះឈ្មោះ module៖
 %1
 
-ដោយសារកំហុសផ្ទៀងផ្ទាត់ XML៖
+ដោយសារកំហុសផ្ទៀងផ្ទាត់ xml ៖
 %2
 
 </translation>
@@ -1317,12 +1317,12 @@ Halting export.</source>
     <message>
         <location filename="Libs/DICOM/Core/ctkDICOMItem.cpp" line="900"/>
         <source>Computed Tomography</source>
-        <translation>ថតកុំព្យូទ័រទូម៉ូក្រាហ្វី (CT)</translation>
+        <translation>ថតកុំព្យូទ័រទូម៉ូក្រាហ្វី (ct)</translation>
     </message>
     <message>
         <location filename="Libs/DICOM/Core/ctkDICOMItem.cpp" line="901"/>
         <source>Magnetic Resonance</source>
-        <translation>រូបភាពម៉ាញ៉េទិក (MR)</translation>
+        <translation>រូបភាពម៉ាញ៉េទិក (mr)</translation>
     </message>
     <message>
         <location filename="Libs/DICOM/Core/ctkDICOMItem.cpp" line="902"/>
@@ -1472,7 +1472,7 @@ Halting export.</source>
     <message>
         <location filename="Libs/DICOM/Core/ctkDICOMItem.cpp" line="931"/>
         <source>Electrocardiography</source>
-        <translation>អេឡិចត្រូកាឌីយ៉ូក្រាម (ECG)</translation>
+        <translation>អេឡិចត្រូកាឌីយ៉ូក្រាម (ecg)</translation>
     </message>
     <message>
         <location filename="Libs/DICOM/Core/ctkDICOMItem.cpp" line="932"/>
