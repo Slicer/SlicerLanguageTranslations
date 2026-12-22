@@ -203,7 +203,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSDeface_tr.h" line="21"/>
         <source>Output Files</source>
-        <translation>Etikett Outputfiler</translation>
+        <translation>Utdatafiler</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSDeface_tr.h" line="22"/>
@@ -218,7 +218,7 @@
     <message>
         <location filename="Docs/_extracli/BRAINSDeface_tr.h" line="24"/>
         <source>OutputDirectory</source>
-        <translation>UtgångsDirectory</translation>
+        <translation>Utdatakatalog</translation>
     </message>
     <message>
         <location filename="Docs/_extracli/BRAINSDeface_tr.h" line="25"/>
@@ -1893,9 +1893,9 @@ Detta program är användbart för att nedprova en bild med en konstant skalfakt
         <source>Cast a volume to a given data type.
 Use at your own risk when casting an input volume into a lower precision type!
 Allows casting to the same type as the input volume.</source>
-        <translation>Casta en volym till en given datatyp.
-Använd på egen risk när du castar en indatavolym till en typ med lägre precision!
-Tillåter casting till samma typ som indatavolymen.</translation>
+        <translation>Konvertera en volym till en angiven datatyp.
+Konvertering till en datatyp med lägre precision kan medföra risker!
+Du kan även konvertera till samma typ som indatavolymen.</translation>
     </message>
     <message>
         <location filename="Modules/CLI/CastScalarVolume/CastScalarVolume_tr.h" line="7"/>
@@ -4817,7 +4817,7 @@ Filtret förutsätter att både källan och referensen är av samma typ och att 
     <message>
         <location filename="Modules/CLI/MergeModels/MergeModels_tr.h" line="11"/>
         <source>Output Model</source>
-        <translation>Utgångsmodell</translation>
+        <translation>Utdatamodell</translation>
     </message>
     <message>
         <location filename="Modules/CLI/MergeModels/MergeModels_tr.h" line="12"/>
@@ -6015,7 +6015,7 @@ Filtret förutsätter att både källan och referensen är av samma typ och att 
     <message>
         <location filename="Modules/CLI/ProbeVolumeWithModel/ProbeVolumeWithModel_tr.h" line="11"/>
         <source>Output model</source>
-        <translation>Utgångsmodell</translation>
+        <translation>Utdatamodell</translation>
     </message>
     <message>
         <location filename="Modules/CLI/ProbeVolumeWithModel/ProbeVolumeWithModel_tr.h" line="12"/>
@@ -6030,7 +6030,7 @@ Filtret förutsätter att både källan och referensen är av samma typ och att 
     <message>
         <location filename="Modules/CLI/ProbeVolumeWithModel/ProbeVolumeWithModel_tr.h" line="15"/>
         <source>Output &quot;painted&quot; model</source>
-        <translation>Utgång &quot;målad&quot; modell</translation>
+        <translation>Utdatamodell med påmålade värden</translation>
     </message>
     <message>
         <location filename="Modules/CLI/ProbeVolumeWithModel/ProbeVolumeWithModel_tr.h" line="16"/>
@@ -8252,17 +8252,17 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="25"/>
         <source>DICOM Patcher</source>
-        <translation>DICOM-patcher</translation>
+        <translation>DICOM-korrigerare</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="29"/>
         <source>Fix common issues in DICOM files. This module may help fixing DICOM files that Slicer fails to import.</source>
-        <translation>Åtgärda vanliga problem i DICOM-filer. Den här modulen kan hjälpa till att fixa DICOM-filer som Slicer inte kan importera.</translation>
+        <translation>Åtgärda vanliga problem i DICOM-filer. Modulen kan hjälpa till att åtgärda filer som Slicer inte kan importera.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="31"/>
         <source>This file was originally developed by Andras Lasso, PerkLab.</source>
-        <translation>Den här filen har ursprungligen utvecklats av Andras Lasso, PerkLab.</translation>
+        <translation>Modulen utvecklades ursprungligen av Andras Lasso på PerkLab.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="53"/>
@@ -8272,12 +8272,12 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="62"/>
         <source>Input DICOM directory:</source>
-        <translation>Inmatad DICOM-katalog:</translation>
+        <translation>Indatakatalog för DICOM:</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="67"/>
         <source>Output DICOM directory:</source>
-        <translation>DICOM-katalog för utdata:</translation>
+        <translation>Utdatakatalog för DICOM:</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="71"/>
@@ -8297,7 +8297,7 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="81"/>
         <source>Force same patient name and ID in each directory</source>
-        <translation>Tvinga in samma patientnamn och ID i alla kataloger</translation>
+        <translation>Tvinga fram samma patientnamn och ID i varje katalog</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="85"/>
@@ -8307,7 +8307,7 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="89"/>
         <source>Force same series instance UID in each directory</source>
-        <translation>Tvinga fram samma UID för serieinstans i varje katalog</translation>
+        <translation>Tvinga fram samma serieinstans-UID i varje katalog</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="93"/>
@@ -8317,7 +8317,7 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="96"/>
         <source>Generate missing patient/study/series IDs</source>
-        <translation>Generera ID:n för patienter/studier/serier som saknas</translation>
+        <translation>Generera ID:n som saknas för patient, studie och serie</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="100"/>
@@ -8332,22 +8332,22 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="112"/>
         <source>If checked, then ultrasound image series are split by instance number. Useful if many ultrasound acquisitions appear in the same series.</source>
-        <translation>Om markerad, delas ultraljudsbildserier upp efter instansnummer. Användbart om många ultraljudsförvärv visas i samma serie.</translation>
+        <translation>När alternativet är markerat delas ultraljudsbildserier upp efter instansnummer. Det är användbart om många ultraljudsupptagningar finns i samma serie.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="118"/>
         <source>If checked, then photometric interpretation of JPEG-compressed ultrasound will be set to YBR_FULL_422. This is useful for fixing inconsistency in JPEG-compressed images that used RGB as photometric interpretation due to ambiguity in the DICOM standard before CP156. See https://groups.google.com/g/comp.protocols.dicom/c/EPkbFOMBOhE and https://dicom.nema.org/medical/dicom/Final/cp156_ft.pdf for more details.</source>
-        <translation>Om markerad, kommer fotometrisk tolkning av JPEG-komprimerat ultraljud att ställas in på YBR_FULL_422. Detta är användbart för att åtgärda inkonsekvens i JPEG-komprimerade bilder som använde RGB som fotometrisk tolkning på grund av tvetydighet i DICOM-standarden före CP156. Se https://groups.google.com/g/comp.protocols.dicom/c/EPkbFOMBOhE och https://dicom.nema.org/medical/dicom/Final/cp156_ft.pdf för mer information.</translation>
+        <translation>När alternativet är markerat ställs den fotometriska tolkningen av JPEG-komprimerade ultraljudsbilder in på YBR_FULL_422. Detta kan rätta till inkonsekvenser i JPEG-komprimerade bilder som använde RGB som fotometrisk tolkning på grund av tvetydigheter i DICOM-standarden före CP156. Mer information finns på https://groups.google.com/g/comp.protocols.dicom/c/EPkbFOMBOhE och https://dicom.nema.org/medical/dicom/Final/cp156_ft.pdf.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="145"/>
         <source>If checked, then some patient identifiable information will be removed from the patched DICOM files. There are many fields that can identify a patient, this function does not remove all of them.</source>
-        <translation>Om detta alternativ är markerat tas viss patientidentifierande information bort från de bearbetade DICOM-filerna. Många fält kan identifiera en patient, och den här funktionen tar inte bort alla.</translation>
+        <translation>När alternativet är markerat tas viss patientidentifierande information bort från de bearbetade DICOM-filerna. Många fält kan identifiera en patient, och funktionen tar inte bort alla.</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="147"/>
         <source>Partially anonymize</source>
-        <translation>Delvis anonymisera</translation>
+        <translation>Anonymisera delvis</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="152"/>
@@ -8357,17 +8357,17 @@ Den här filen utvecklades ursprungligen av Andras Lasso
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="153"/>
         <source>Fix DICOM files in input directory and write them to output directory</source>
-        <translation>Fixa DICOM-filer i inmatningskatalogen och skriv dem till utmatningskatalogen</translation>
+        <translation>Korrigera DICOM-filerna i indatakatalogen och spara dem i utdatakatalogen</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="159"/>
         <source>Import to DICOM database</source>
-        <translation>Importera till DICOM databas</translation>
+        <translation>Importera till DICOM-databasen</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="160"/>
         <source>Import DICOM files in output directory into the application&apos;s DICOM database</source>
-        <translation>Importera DICOM-filer i utdatakatalogen till programmets DICOM-databas</translation>
+        <translation>Importera DICOM-filer från utdatakatalogen till programmets DICOM-databas</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/DICOMPatcher/DICOMPatcher.py" line="181"/>
@@ -9914,12 +9914,12 @@ och Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="138"/>
         <source>Yaw</source>
-        <translation>Yaw</translation>
+        <translation>Girning</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="139"/>
         <source>Pitch</source>
-        <translation>Pitch</translation>
+        <translation>Tippning</translation>
     </message>
     <message>
         <location filename="Modules/Scripted/ScreenCapture/ScreenCapture.py" line="143"/>
@@ -10681,7 +10681,7 @@ Effekten använder &lt;a href=&quot;https://insight-journal.org/browse/publicati
     <message>
         <location filename="Modules/Loadable/Segmentations/EditorEffects/Python/SegmentEditorEffects/SegmentEditorGrowFromSeedsEffect.py" line="77"/>
         <source>Increasing this value makes the effect of seeds more localized, thereby reducing leaks, but requires seed regions to be more evenly distributed in the image. The value is specified as an additional &quot;intensity level difference&quot; per &quot;unit distance.&quot;</source>
-        <translation>Om detta värde ökas blir effekten av seed mer lokal, vilket minskar läckage, men det kräver att seed-regionerna är mer jämnt fördelade i bilden. Värdet anges som en extra &quot;intensitetsnivåskillnad&quot; per &quot;avståndsenhet&quot;</translation>
+        <translation>Om detta värde ökas blir fröregionernas påverkan mer lokal, vilket minskar läckage. Samtidigt måste fröregionerna vara jämnare fördelade i bilden. Värdet anges som en extra &quot;intensitetsnivåskillnad&quot; per &quot;avståndsenhet&quot;.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/Segmentations/EditorEffects/Python/SegmentEditorEffects/SegmentEditorGrowFromSeedsEffect.py" line="80"/>
@@ -19697,7 +19697,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="Base/QTApp/qSlicerApplicationHelper.hxx" line="198"/>
         <source>Initializing...</source>
-        <translation>Initierar.</translation>
+        <translation>Initierar…</translation>
     </message>
     <message>
         <location filename="Base/QTApp/qSlicerApplicationHelper.hxx" line="239"/>
@@ -22594,7 +22594,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="599"/>
         <source>Feedback: report usability issue (www)</source>
-        <translation>Feedback: rapportera användbarhetsproblem (www)</translation>
+        <translation>Återkoppling: rapportera användbarhetsproblem (www)</translation>
     </message>
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="602"/>
@@ -22604,7 +22604,7 @@ Click OK to wait for them to complete, or choose Ignore to close the Extensions 
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="607"/>
         <source>Feedback: make a feature request (www)</source>
-        <translation>Feedback: lämna en funktionsbegäran (www)</translation>
+        <translation>Återkoppling: lämna ett funktionsönskemål (www)</translation>
     </message>
     <message>
         <location filename="Base/QTApp/Resources/UI/qSlicerMainWindow.ui" line="610"/>
@@ -30606,7 +30606,7 @@ Detta bör endast användas av avancerade användare som förstår konsekvensern
     <message>
         <location filename="Modules/Loadable/SlicerWelcome/qSlicerWelcomeModule.cxx" line="62"/>
         <source>This work was supported by NA-MIC, NAC, BIRN, NCIGT, CTSC and the Slicer Community. See &lt;a href=&quot;https://www.slicer.org&quot;&gt;https://www.slicer.org&lt;/a&gt; for details. We would also like to express our sincere thanks to members of the Slicer User Community who have helped us to design the contents of this Welcome Module, and whose feedback continues to improve functionality, usability and Slicer user experience.</source>
-        <translation>Detta arbete har fått stöd från NA-MIC, NAC, BIRN, NCIGT, CTSC och Slicer Community. Se https://www.slice &lt;a href=&quot;https://www.slicer.org&quot;&gt;r.org&lt;/a&gt; för detaljer. Vi vill också uttrycka vårt uppriktiga tack till medlemmarna i Slicer User Community som har hjälpt oss att utforma innehållet i denna välkomstmodul och vars feedback fortsätter att förbättra funktionaliteten, användbarheten och användarupplevelsen av Slicer.</translation>
+        <translation>Arbetet stöddes av NA-MIC, NAC, BIRN, NCIGT, CTSC och Slicer Community. Mer information finns på &lt;a href=&quot;https://www.slicer.org&quot;&gt;https://www.slicer.org&lt;/a&gt;. Vi vill också tacka medlemmarna i Slicer User Community som har hjälpt oss att utforma innehållet i välkomstmodulen och vars återkoppling fortsätter att förbättra funktionaliteten, användbarheten och användarupplevelsen i Slicer.</translation>
     </message>
     <message>
         <location filename="Modules/Loadable/SlicerWelcome/qSlicerWelcomeModule.h" line="45"/>
