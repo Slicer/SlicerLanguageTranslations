@@ -550,238 +550,238 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="159"/>
         <source>The camera will always look at the target model (or if unselected will act like 5DOF)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ستظل الكاميرا موجهة دائمًا نحو النموذج المستهدف (أو ستعمل بنظام 5 درجات حرية في حالة عدم تحديده)</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="163"/>
         <source>5DOF: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">5 درجات من الحرية: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="165"/>
         <source>The camera will always be oriented with the selected &apos;up direction&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ستكون الكاميرا موجهة دائمًا نحو «الاتجاه العلوي» المحدد</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="169"/>
         <source>6DOF: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ست درجات من الحرية </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="171"/>
         <source>The camera will be virtually attached to the tool, and rotate together with it</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ستكون الكاميرا متصلة افتراضيًا بالأداة، وستدور معها</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="177"/>
         <source>Up Direction</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الاتجاه لأعلى</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="186"/>
         <source>Anterior: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">السابق: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="192"/>
         <source>Posterior: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الخلفية: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="197"/>
         <source>Right: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">على اليمين: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="202"/>
         <source>Left: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">على اليسار: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="207"/>
         <source>Superior: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">أعلى: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="212"/>
         <source>Inferior: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">السفلي: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="218"/>
         <source>Target Model</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">نموذج الهدف</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="227"/>
         <source>Target model: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">نموذج الهدف: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="234"/>
         <source>This model be the center of rotation using 3DOF Viewpoint (e.g. tumour)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">يكون هذا النموذج مركز الدوران باستخدام نقطة الرؤية ذات 3 درجات حرية (مثل الورم)</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="239"/>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تكبير</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="247"/>
         <source>View angle (degrees): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">زاوية الرؤية (بالدرجات): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="254"/>
         <location filename="Viewpoint/Viewpoint.py" line="267"/>
         <source>Make the current viewing target look larger/smaller.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اجعل هدف العرض الحالي يبدو أكبر/أصغر.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="259"/>
         <source>View scale: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">مقياس العرض: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="273"/>
         <source>Translation</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الترجمة</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="280"/>
         <source>Left/Right (mm): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اليسار/اليمين (مم): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="290"/>
         <source>Down/Up (mm): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لأسفل/لأعلى (مم): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="300"/>
         <source>Front/Back (mm): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الأمام/الخلف (مم): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="311"/>
         <source>Parallel Projection</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الإسقاط المتوازي</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="314"/>
         <source>If checked, render with parallel projection (box-shaped view). Otherwise render with perspective projection (cone-shaped view).</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">في حالة تحديد هذا الخيار، يتم العرض باستخدام الإسقاط المتوازي (منظر على شكل صندوق). وإلا، يتم العرض باستخدام الإسقاط المنظوري (منظر على شكل مخروط).</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="319"/>
         <source>The camera will continuously update its position so that it follows the tool.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ستقوم الكاميرا بتحديث موقعها باستمرار بحيث تتبع الأداة.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="327"/>
         <source>Parameters for Auto-Center</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معلمات التوسيط التلقائي</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="335"/>
         <source>Followed model: </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">النموذج المتبع: </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="342"/>
         <source>Pick the model that the camera should follow, e.g. &apos;tumorModel&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اختر النموذج الذي يجب أن تتبعه الكاميرا، على سبيل المثال «tumorModel»</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="346"/>
         <source>Safe Zone (Viewport X percentage): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المنطقة الآمنة (نسبة مئوية من نافذة العرض X): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="355"/>
         <source>Safe Zone (Viewport Y percentage): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المنطقة الآمنة (النسبة المئوية لمحور Y في نافذة العرض): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="364"/>
         <source>Safe Zone (Viewport Z percentage): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المنطقة الآمنة (النسبة المئوية لمنطقة العرض Z): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="373"/>
         <source>Adjust Along Camera X</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الضبط على محور X للكاميرا</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="376"/>
         <source>If checked, adjust the camera so that it aligns with the target model along the x axis.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">في حالة تحديد هذه الخانة، قم بضبط الكاميرا بحيث تتوافق مع النموذج المستهدف على طول المحور x.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="380"/>
         <source>Adjust Along Camera Y</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الضبط على محور Y للكاميرا</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="383"/>
         <source>If checked, adjust the camera so that it aligns with the target model along the y axis.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">في حالة تحديد هذه الخانة، قم بضبط الكاميرا بحيث تتوافق مع النموذج المستهدف على طول المحور y.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="387"/>
         <source>Adjust Along Camera Z</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الضبط على محور Z للكاميرا</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="390"/>
         <source>If checked, adjust the camera so that it aligns with the target model along the z axis.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">في حالة تحديد هذه الخانة، قم بضبط الكاميرا بحيث تتوافق مع النموذج المستهدف على طول المحور z.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="394"/>
         <source>Update rate (seconds): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معدل التحديث (بالثواني): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="401"/>
         <source>The rate at which the view will be checked and updated.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معدل فحص العرض وتحديثه.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="405"/>
         <source>Time Unsafe to Adjust (seconds): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المدة التي يُمنع خلالها إجراء التعديل (بالثواني): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="412"/>
         <source>The length of time in which the model must be in the unsafe zone before the camera is adjusted.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المدة الزمنية التي يجب أن يظل فيها النموذج داخل المنطقة غير الآمنة قبل ضبط الكاميرا.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="416"/>
         <source>Time Adjust to Rest (seconds): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الوقت اللازم للتكيف مع الراحة (بالثواني): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="423"/>
         <source>The length of time an adjustment takes.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المدة التي يستغرقها إجراء التعديل.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="427"/>
         <source>Time Rest to Safe (seconds): </source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الوقت المتبقي حتى الوصول إلى منطقة الأمان (بالثواني): </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="434"/>
         <source>The length of time after an adjustment that the camera remains motionless.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المدة الزمنية التي تظل فيها الكاميرا ثابتة بعد إجراء تعديل.</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="438"/>
         <source>The camera will continuously update its position so that it follows the model.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ستقوم الكاميرا بتحديث موقعها باستمرار بحيث تتبع العارضة.</translation>
     </message>
 </context>
 <context>
@@ -804,7 +804,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
         <location filename="VolumeResliceDriver/qSlicerVolumeResliceDriverModule.cxx" line="63"/>
         <location filename="Watchdog/qSlicerWatchdogModule.cxx" line="148"/>
         <source>IGT</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">سأذهب إلى الحمام</translation>
     </message>
     <message>
         <location filename="Guidelet/GuideletLoadable.py" line="18"/>
@@ -814,7 +814,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="TextureModel/TextureModel.py" line="21"/>
         <source>Surface Models</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">نماذج السطح</translation>
     </message>
 </context>
 <context>
@@ -892,17 +892,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="BreachWarning/qSlicerBreachWarningModule.cxx" line="103"/>
         <source>This module can alert the user by color change and sound signal if a tool enters a restricted area. The restricted area is defined by a surface model, the tool position is defined by a linear transform. For help on how to use this module visit: &lt;a href=&apos;http://www.slicerigt.org/&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">يمكن لهذه الوحدة أن تنبه المستخدم عن طريق تغيير اللون وإصدار إشارة صوتية في حالة دخول أداة إلى منطقة محظورة. يتم تحديد المنطقة المحظورة بواسطة نموذج سطحي، بينما يتم تحديد موضع الأداة بواسطة تحويل خطي. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;http://www.slicerigt.org/&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="BreachWarning/qSlicerBreachWarningModule.cxx" line="111"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="BreachWarning/qSlicerBreachWarningModule.h" line="50"/>
         <source>Breach Warning</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحذير من اختراق</translation>
     </message>
 </context>
 <context>
@@ -1031,17 +1031,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="CollectPoints/qSlicerCollectPointsModule.cxx" line="73"/>
         <source>Record motion trajectory of a tracked tool into markups fiducial list, markups curve, or model node. For more information, visit &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT/#user-documentation&quot;&gt;SlicerIGT project website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">سجل مسار حركة أداة متتبعة في قائمة المعالم المرجعية للعلامات التوضيحية، أو منحنى العلامات التوضيحية، أو عقدة النموذج. لمزيد من المعلومات، تفضل بزيارة &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT/#user-documentation&quot;&gt;موقع مشروع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="CollectPoints/qSlicerCollectPointsModule.cxx" line="80"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="CollectPoints/qSlicerCollectPointsModule.h" line="44"/>
         <source>Collect Points</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اجمع النقاط</translation>
     </message>
 </context>
 <context>
@@ -1198,17 +1198,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="CreateModels/qSlicerCreateModelsModule.cxx" line="68"/>
         <source>Module for creating simple shapes, such as sphere, cylinder, prism, needle, and coordinate system axes.For help on how to use this module visit: &lt;a href=&apos;http://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">وحدة لإنشاء أشكال بسيطة، مثل الكرة، والأسطوانة، والمنشور، والإبرة، ومحاور نظام الإحداثيات. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;http://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="CreateModels/qSlicerCreateModelsModule.cxx" line="75"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="CreateModels/qSlicerCreateModelsModule.h" line="44"/>
         <source>Create Models</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">إنشاء نماذج</translation>
     </message>
 </context>
 <context>
@@ -1311,17 +1311,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModule.cxx" line="83"/>
         <source>Register images, models, or any other nodes to each other using manually placed landmark points. Rigid, affine, and warping transforms are supported. For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">قم بمطابقة الصور أو النماذج أو أي عقد أخرى مع بعضها البعض باستخدام نقاط مرجعية تم وضعها يدويًّا. يتم دعم التحويلات الصلبة والأفينية والتحويلات الانحرافية. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModule.cxx" line="91"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModule.h" line="49"/>
         <source>Fiducial Registration Wizard</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معالج تسجيل النقاط المرجعية</translation>
     </message>
 </context>
 <context>
@@ -1330,7 +1330,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="162"/>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="173"/>
         <source>Place fiducial corresponding to %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">ضع العلامة المرجعية المطابقة لـ %1</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="208"/>
@@ -1350,7 +1350,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="359"/>
         <source>No Fiducial Registration Wizard module node selected.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لم يتم تحديد أي عقدة من وحدات «معالج تسجيل النقاط المرجعية».</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="405"/>
@@ -1365,7 +1365,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="FiducialRegistrationWizard/qSlicerFiducialRegistrationWizardModuleWidget.cxx" line="449"/>
         <source>Status: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الحالة: %1</translation>
     </message>
 </context>
 <context>
@@ -1386,17 +1386,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="LandmarkDetection/qSlicerLandmarkDetectionModule.cxx" line="62"/>
         <source>This is a module for detecting landmarks by pivoting a tracked stylus. If you have questions, or encounter an problem, submit an issue on the &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT&quot;&gt;GitHub page&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">هذه وحدة برمجية مخصصة لاكتشاف المعالم من خلال تدوير قلم تتبع. إذا كانت لديك أي أسئلة، أو واجهت أي مشكلة، فيُرجى إرسال تقرير عن المشكلة على صفحة GitHub &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT&quot;&gt;&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="LandmarkDetection/qSlicerLandmarkDetectionModule.cxx" line="68"/>
         <source>This module was developed through support from CANARIE&apos;s Research Software Program, Cancer Care Ontario, OpenAnatomy, and Brigham and Women&apos;s Hospital through NIH grant R01MH112748.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تطوير هذه الوحدة بدعم من برنامج برمجيات الأبحاث التابع لـ«كاناري» (CANARIE)، ومنظمة «كانسر كير أونتاريو» (Cancer Care Ontario)، ومنظمة «أوبن أناتومي» (OpenAnatomy)، ومستشفى «بريغهام آند وومنز» (Brigham and Women&apos;s Hospital) من خلال منحة R01MH112748 المقدمة من المعهد الوطني للصحة (NIH).</translation>
     </message>
     <message>
         <location filename="LandmarkDetection/qSlicerLandmarkDetectionModule.h" line="46"/>
         <source>Landmark Detection</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الكشف عن المعالم البارزة</translation>
     </message>
 </context>
 <context>
@@ -1488,17 +1488,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="PathExplorer/qSlicerPathExplorerModule.cxx" line="72"/>
         <source>Path Explorer is a module designed to facilitate the creation of trajectory, and visualization of volumes along these trajectories For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">«Path Explorer» هي وحدة مصممة لتسهيل إنشاء المسارات، وعرض الأجسام ثلاثية الأبعاد على طول هذه المسارات. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="PathExplorer/qSlicerPathExplorerModule.cxx" line="79"/>
         <source>It is supported by grants 5P01CA067165, 5R01CA124377, 5R01CA138586, 2R44DE019322, 7R01CA124377,5R42CA137886, 8P41EB015898</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">وقد تم تمويله من خلال المنح التالية: 5P01CA067165، 5R01CA124377، 5R01CA138586، 2R44DE019322، 7R01CA124377، 5R42CA137886، 8P41EB015898</translation>
     </message>
     <message>
         <location filename="PathExplorer/qSlicerPathExplorerModule.h" line="45"/>
         <source>Path Explorer</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">مستكشف المسارات</translation>
     </message>
 </context>
 <context>
@@ -1536,12 +1536,12 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="PathExplorer/qSlicerPathExplorerModuleWidget.cxx" line="78"/>
         <source>Entry</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المدخل</translation>
     </message>
     <message>
         <location filename="PathExplorer/qSlicerPathExplorerModuleWidget.cxx" line="79"/>
         <source>Target</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الهدف</translation>
     </message>
 </context>
 <context>
@@ -1894,27 +1894,27 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModule.cxx" line="68"/>
         <source>Perform pivot calibration to determine the tool tip&apos;s position, by pivoting the tip of the tool about some fixed point. Perform spin calibration to determine the tool&apos;s orientation, by spinning the tool about its axis. The pivot and spin calibrations can be performed in any order. For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">قم بإجراء معايرة المحور لتحديد موضع طرف الأداة، وذلك عن طريق تدوير طرف الأداة حول نقطة ثابتة. قم بإجراء معايرة الدوران لتحديد اتجاه الأداة، عن طريق تدوير الأداة حول محورها. يمكن إجراء معايرات المحور والدوران بأي ترتيب. للحصول على مساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModule.cxx" line="77"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModule.cxx" line="84"/>
         <source>Franklin King (Queen&apos;s University)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">فرانكلين كينغ (جامعة كوينز)</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModule.cxx" line="85"/>
         <source>Tamas Ungi (Queen&apos;s University)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تاماس أونجي (جامعة كوينز)</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModule.h" line="44"/>
         <source>Pivot Calibration</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معايرة المحور</translation>
     </message>
 </context>
 <context>
@@ -1925,7 +1925,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="221"/>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="261"/>
         <source>%1 seconds until start</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">%1 ثانية حتى البدء</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="225"/>
@@ -1933,18 +1933,18 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="266"/>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="284"/>
         <source>Sampling time left: %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الوقت المتبقي لأخذ العينات: %1</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="247"/>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="288"/>
         <source>Sampling complete</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اكتملت عملية أخذ العينات</translation>
     </message>
     <message>
         <location filename="PivotCalibration/qSlicerPivotCalibrationModuleWidget.cxx" line="405"/>
         <source>Flipped.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">انقلب.</translation>
     </message>
 </context>
 <context>
@@ -2034,7 +2034,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="PathExplorer/SubjectHierarchyPlugins/qSlicerSubjectHierarchyPathExplorerPlugin.cxx" line="144"/>
         <source>Path Explorer trajectories</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">مسارات مستكشف المسار</translation>
     </message>
 </context>
 <context>
@@ -2291,17 +2291,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModule.cxx" line="92"/>
         <source>This module allows combining, inverting, stabilizing, termporal smoothing of transforms in real-time. For more information, visit &lt;a href=&apos;https://github.com/SlicerIGT/SlicerIGT/#user-documentation&apos;&gt;SlicerIGT project website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تتيح هذه الوحدة إجراء عمليات الجمع والعكس والتثبيت والتنعيم الزمني للتحويلات في الوقت الفعلي. لمزيد من المعلومات، يرجى زيارة &lt;a href=&apos;https://github.com/SlicerIGT/SlicerIGT/#user-documentation&apos;&gt;موقع مشروع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModule.cxx" line="99"/>
         <source>This work was partially funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO), and by National Institute of Health (grants 5P01CA067165, 5R01CA124377, 5R01CA138586, 2R44DE019322, 7R01CA124377, 5R42CA137886, 8P41EB015898).</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل جزئيًا من قبل مؤسسة «رعاية مرضى السرطان في أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)، وكذلك من قبل المعهد الوطني للصحة (المنح رقم 5P01CA067165، 5R01CA124377، 5R01CA138586، 2R44DE019322، 7R01CA124377، 5R42CA137886، 8P41EB015898).</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModule.h" line="48"/>
         <source>Transform Processor</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معالج التحويل</translation>
     </message>
 </context>
 <context>
@@ -2309,37 +2309,37 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="97"/>
         <source>Compute the quaternion average of all Source transforms provided.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب متوسط الكواترنيون لجميع تحويلات «Source» المقدمة.</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="99"/>
         <source>Compute a copy of the rotation from the Source to the Reference.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب نسخة من الدوران من «المصدر» إلى «المرجع».</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="101"/>
         <source>Compute a copy of the translation from the Source to the Reference.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب نسخة من الترجمة من «المصدر» إلى «المرجع».</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="103"/>
         <source>Compute a copy of the full transform from the Source to the Reference.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب نسخة من التحويل الكامل من «المصدر» إلى «المرجع».</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="105"/>
         <source>Compute the inverse of transform to parent, and store it in another node.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب معكوس التحويل إلى العنصر الأصلي، واحفظه في عقدة أخرى.</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="107"/>
         <source>Compute a constrained version of an Source transform, the translation and z direction are preserved but the other axes resemble the Target coordinate system.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب نسخة مقيدة من تحويل «المصدر»، حيث يتم الحفاظ على الإزاحة والاتجاه z، بينما تشبه المحاور الأخرى نظام إحداثيات «الهدف».</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="109"/>
         <source>Compute a stabilized transform by low-pass filtering.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">احسب تحويلًا مستقرًا عن طريق الترشيح المنخفض التردد.</translation>
     </message>
     <message>
         <location filename="TransformProcessor/qSlicerTransformProcessorModuleWidget.cxx" line="398"/>
@@ -2398,17 +2398,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="UltrasoundSnapshots/qSlicerUltrasoundSnapshotsModule.cxx" line="68"/>
         <source>Module for taking a snapshot of a position tracked ultrasound image and display it as a model node. For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">وحدة نمطية مخصصة لالتقاط لقطة من صورة الموجات فوق الصوتية التي يتم تتبع موضعها وعرضها كعقدة نموذجية. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="UltrasoundSnapshots/qSlicerUltrasoundSnapshotsModule.cxx" line="75"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="UltrasoundSnapshots/qSlicerUltrasoundSnapshotsModule.h" line="44"/>
         <source>Ultrasound Snapshots</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لقطات بالموجات فوق الصوتية</translation>
     </message>
 </context>
 <context>
@@ -2416,12 +2416,12 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="UltrasoundSnapshots/qSlicerUltrasoundSnapshotsModuleWidget.cxx" line="122"/>
         <source>This action will delete all snapshots.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">سيؤدي هذا الإجراء إلى حذف جميع اللقطات.</translation>
     </message>
     <message>
         <location filename="UltrasoundSnapshots/qSlicerUltrasoundSnapshotsModuleWidget.cxx" line="123"/>
         <source>Continue with this action?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">هل تريد متابعة هذا الإجراء؟</translation>
     </message>
 </context>
 <context>
@@ -2687,22 +2687,22 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModule.cxx" line="93"/>
         <source>This is a module for reconstructing image volumes from sequences. If you have questions, or encounter an problem, submit an issue on the &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT&quot;&gt;GitHub page&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">هذه وحدة برمجية مخصصة لإعادة بناء مجسمات الصور من التسلسلات. إذا كانت لديك أي أسئلة، أو واجهت أي مشكلة، فيُرجى إرسال تقرير عن المشكلة على صفحة GitHub &lt;a href=&quot;https://github.com/SlicerIGT/SlicerIGT&quot;&gt;&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModule.cxx" line="109"/>
         <source>This module was developed through support from CANARIE&apos;s Research Software Program, and Cancer Care Ontario.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تطوير هذه الوحدة بدعم من برنامج برمجيات الأبحاث التابع لـ«كاناري» (CANARIE)، ومنظمة «كانسر كير أونتاريو» (Cancer Care Ontario).</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModule.cxx" line="128"/>
         <source>Sequences</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">التسلسلات</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModule.h" line="49"/>
         <source>Volume Reconstruction</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">إعادة بناء الحجم</translation>
     </message>
 </context>
 <context>
@@ -2710,52 +2710,52 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="129"/>
         <source>Nearest neighbor</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الجار الأقرب</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="130"/>
         <source>Linear</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">خطي</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="132"/>
         <source>Full optimization</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">التحسين الكامل</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="133"/>
         <source>Partial optimization</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">التحسين الجزئي</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="134"/>
         <source>No optimization</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لا يوجد تحسين</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="137"/>
         <source>GPU acceleration (OpenCL)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">التسريع باستخدام وحدة معالجة الرسومات (OpenCL)</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="140"/>
         <source>Latest</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الأخبار الأخيرة</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="141"/>
         <source>Maximum</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الحد الأقصى</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="142"/>
         <source>Mean</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">المتوسط</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="143"/>
         <source>Importance mask</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">قناع الأهمية</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="213"/>
@@ -2765,7 +2765,7 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="215"/>
         <source>Reconstructing volume...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">جاري إعادة بناء الحجم...</translation>
     </message>
     <message>
         <location filename="VolumeReconstruction/qSlicerVolumeReconstructionModuleWidget.cxx" line="316"/>
@@ -2808,17 +2808,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="VolumeResliceDriver/qSlicerVolumeResliceDriverModule.cxx" line="75"/>
         <source>This module allows to set reslicing planes by using linear transforms nodes or positions/orientations in image nodes. For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تتيح هذه الوحدة تعيين مستويات إعادة التقطيع باستخدام عقد التحويلات الخطية أو المواضع/الاتجاهات في عقد الصور. للحصول على مساعدة حول كيفية استخدام هذه الوحدة، يرجى زيارة: &lt;a href=&apos;https://www.slicerigt.org&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="VolumeResliceDriver/qSlicerVolumeResliceDriverModule.cxx" line="84"/>
         <source>This work was supported by NIH National Center for Image Guided Therapy, and National Alliance for Medical Image Computing.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">وقد حظي هذا العمل بدعم من المركز الوطني للعلاج الموجه بالصور التابع للمعاهد الوطنية للصحة (NIH)، والتحالف الوطني لحوسبة الصور الطبية.</translation>
     </message>
     <message>
         <location filename="VolumeResliceDriver/qSlicerVolumeResliceDriverModule.h" line="44"/>
         <source>Volume Reslice Driver</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">برنامج تشغيل إعادة تقطيع المجلدات</translation>
     </message>
 </context>
 <context>
@@ -2826,17 +2826,17 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="Watchdog/qSlicerWatchdogModule.cxx" line="118"/>
         <source>Displays warning if selected transforms are not continuously updated. It is useful for detecting tracking errors, such as occluded marker or network connection error. For help on how to use this module visit: &lt;a href=&apos;http://www.slicerigt.org/&apos;&gt;SlicerIGT website&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">يعرض تحذيرًا في حالة عدم تحديث التحويلات المحددة بشكل مستمر. ويُعد هذا مفيدًا في الكشف عن أخطاء التتبع، مثل إخفاء العلامة أو حدوث خطأ في الاتصال بالشبكة. للحصول على المساعدة حول كيفية استخدام هذه الوحدة، تفضل بزيارة: &lt;a href=&apos;http://www.slicerigt.org/&apos;&gt;موقع SlicerIGT&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModule.cxx" line="126"/>
         <source>This work was was funded by Cancer Care Ontario and the Ontario Consortium for Adaptive Interventions in Radiation Oncology (OCAIRO)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تم تمويل هذا العمل من قبل مؤسسة «كانسر كير أونتاريو» (Cancer Care Ontario) واتحاد أونتاريو للتدخلات التكيفية في طب الأورام الإشعاعي (OCAIRO)</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModule.h" line="48"/>
         <source>Watchdog</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">هيئة الرقابة</translation>
     </message>
 </context>
 <context>
@@ -2929,42 +2929,42 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="119"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الاسم</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="119"/>
         <source>Message</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">رسالة</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="119"/>
         <source>Sound</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الصوت</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="119"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">الحالة</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="302"/>
         <source>Make list active</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تنشيط القائمة</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="303"/>
         <source>Delete highlighted row</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">حذف الصف المحدد</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="463"/>
         <source>valid</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">صالح</translation>
     </message>
     <message>
         <location filename="Watchdog/qSlicerWatchdogModuleWidget.cxx" line="468"/>
         <source>invalid</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">معاق</translation>
     </message>
 </context>
 <context>
@@ -2977,12 +2977,12 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="FiducialRegistrationWizard/MRML/vtkMRMLFiducialRegistrationWizardNode.cxx" line="391"/>
         <source>Automatic</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تلقائي</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/MRML/vtkMRMLFiducialRegistrationWizardNode.cxx" line="395"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">مجهول</translation>
     </message>
 </context>
 <context>
@@ -2990,88 +2990,89 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="223"/>
         <source>&apos;From&apos; fiducial list is not defined.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">قائمة المعالم المرجعية «من» غير محددة.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="230"/>
         <source>&apos;To&apos; fiducial list is not defined.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">قائمة المعالم المرجعية «To» غير محددة.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="237"/>
         <source>Output transform is not defined.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لم يتم تعريف تحويل المخرجات.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="243"/>
         <source>&apos;From&apos; fiducial list has too few fiducials (minimum 3 required).</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحتوي قائمة النقاط المرجعية «From» على عدد قليل جدًّا من النقاط المرجعية (يلزم وجود 3 نقاط على الأقل).</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="248"/>
         <source>&apos;To&apos; fiducial list has too few fiducials (minimum 3 required).</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحتوي قائمة النقاط المرجعية «To» على عدد قليل جدًا من النقاط المرجعية (يلزم وجود 3 نقاط على الأقل).</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="269"/>
         <source>Fiducial lists have unequal number of fiducials (&apos;From&apos; has %1, &apos;To&apos; has %2). Either adjust the lists, or use automatic point matching. Aborting registration.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحتوي قوائم النقاط المرجعية على عدد غير متساوٍ من النقاط المرجعية (تحتوي قائمة «من» على %1، وتحتوي قائمة «إلى» على %2). يرجى تعديل القوائم أو استخدام المطابقة التلقائية للنقاط. سيتم إيقاف عملية التسجيل.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="286"/>
         <source>Automatic point matching is currently supported only for rigid registration. Currently %1 registration is being used. Unexpected results may occur.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لا يتم دعم المطابقة التلقائية للنقاط حاليًا إلا في حالة التسجيل الصلب. ويجري حاليًا استخدام التسجيل %1. وقد تحدث نتائج غير متوقعة.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="298"/>
         <source>Too many points to compute point pairing %1. To avoid long computation time, there should be at most %2 points. Aborting registration.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">عدد النقاط أكبر من اللازم لحساب إقران النقاط %1. لتجنب طول مدة الحساب، يجب ألا يتجاوز عدد النقاط %2. يتم إيقاف عملية التسجيل.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="316"/>
         <source>Could not find a good mapping. Mean squared distance error was %1, but tolerance is %2. Results are not expected to be accurate.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تعذر العثور على تعيين مناسب. بلغ متوسط مربع خطأ المسافة %1، لكن الحد المسموح به هو %2. ولا يُتوقع أن تكون النتائج دقيقة.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="326"/>
         <source>The &apos;best&apos; point matching is reported as ambiguous and may be incorrect. This could happen because the point geometry is symmetric. Results are not necessarily expected to be accurate.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">يُشار إلى أن «أفضل» مطابقة للنقطة هي مطابقة غامضة وقد تكون غير صحيحة. وقد يحدث ذلك بسبب التماثل الهندسي للنقطة. ولا يُتوقع بالضرورة أن تكون النتائج دقيقة.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="337"/>
         <source>Unrecognized point matching method: %1. Aborting registration.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">طريقة مطابقة نقطة غير معترف بها: %1. سيتم إيقاف عملية التسجيل.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="347"/>
         <source>&apos;From&apos; fiducial list has strictly collinear or singular points.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحتوي قائمة النقاط المرجعية «من» على نقاط متوازية تمامًا أو نقاط فردية.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="354"/>
         <source>&apos;To&apos; fiducial list has strictly collinear or singular points.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">تحتوي قائمة النقاط المرجعية «إلى» على نقاط متوازية تمامًا أو نقاط فردية.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="400"/>
         <source>Warping transform cannot be stored
 in linear transform node</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">لا يمكن تخزين تحويل الالتواء
+في عقدة التحويل الخطي</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="452"/>
         <source>Invalid transform type.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">نوع التحويل غير صالح.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="460"/>
         <source>Failed to retreive transform from node. RMS Error could not be evaluated.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">فشل استرداد التحويل من العقدة. تعذر تقييم خطأ RMS.</translation>
     </message>
     <message>
         <location filename="FiducialRegistrationWizard/Logic/vtkSlicerFiducialRegistrationWizardLogic.cxx" line="466"/>
         <source>Registration Complete. RMS Error: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">اكتمل التسجيل. خطأ في نظام إدارة السجلات (RMS): %1.</translation>
     </message>
 </context>
 </TS>
