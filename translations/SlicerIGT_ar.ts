@@ -525,27 +525,27 @@ For help on how to use this module visit: &lt;a href=&apos;https://www.slicerigt
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="121"/>
         <source>Parameters for Bullseye View</source>
-        <translation type="unfinished"></translation>
+        <translation>معايير عرض بولز آي</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="129"/>
         <source>Camera positioning transform: </source>
-        <translation type="unfinished"></translation>
+        <translation>تحويل موضع الكامرا </translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="136"/>
         <source>Pick the transform that the camera should follow, e.g. &apos;cauteryCameraToCauteryTransform&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>اختر التحويل الذي يجب أن تتبعه الكاميرا، على سبيل المثال</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="141"/>
         <source>Camera Control</source>
-        <translation type="unfinished"></translation>
+        <translation>تحكم الكامرا</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="149"/>
         <source>Degrees of Freedom</source>
-        <translation type="unfinished"></translation>
+        <translation>درجات الحريه</translation>
     </message>
     <message>
         <location filename="Viewpoint/Viewpoint.py" line="159"/>
